@@ -1,4 +1,4 @@
-alsa-utils (1.0.7-1~unreleased1) unstable; urgency=low
+alsa-utils (1.0.7-1~unreleased2) unstable; urgency=low
 
   * Status: Ready for release
   * New upstream release
@@ -29,7 +29,7 @@ alsa-utils (1.0.7-1~unreleased1) unstable; urgency=low
     - /usr/lib/alsa/modprobe-post-install:
       + udev is active if /dev/.udevdb/ exists
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Wed, 20 Oct 2004 21:49:54 +0200
+ -- Thomas Hood <jdthood@yahoo.co.uk>  Sun, 21 Nov 2004 17:49:00 +0100
 
 alsa-utils (1.0.6-4) unstable; urgency=medium
 
