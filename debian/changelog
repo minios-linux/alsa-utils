@@ -5,29 +5,29 @@ alsa-utils (1.0.7-1~unreleased2) unstable; urgency=low
     - Closes: #219874  "alsamixer: Please make ? a synonym for h"
   * Thomas Hood
     - Patches:
-      + 10_move_asound_state_to_var: repair context
-      + 10_alsaconf_lspci_401: remove cuz applied upstream
-      + 15_amixer_doc_bug271556: remove cuz applied upstream
-      + 15_alsamixer_doc_space: remove cuz applied upstream
-      + 15_alsamixer_doc_keycase: remove cuz applied upstream
-      + 15_alsamixer_doc_mute: remove cuz applied upstream
-      + 15_arecord_doc_duration: remove cuz applied upstream
-      + 15_alsaconf_doc_config: leave as-is
-      + 20_alsaconf_lspci: remove cuz applied upstream
-      + 50_aconnect_betwen: remove cuz applied upstream
-      + 90_debian_alsaconf_paths: leave as-is
-      + 90_debian_alsaconf_idmode: leave as-is
-      + 90_debian_alsaconf_cfgfile: remove cuz applied upstream
-      + 90_debian_alsaconf_notouch: remove cuz applied upstream
-      + 91_debian_alsaconf_noclear: leave as-is
-      + 92_debian_alsaconf_restore: leave as-is
+      + 10_move_asound_state_to_var   Update
+      + 10_alsaconf_lspci_401         Remove
+      + 15_amixer_doc_bug271556       Remove
+      + 15_alsamixer_doc_space        Remove
+      + 15_alsamixer_doc_keycase      Remove
+      + 15_alsamixer_doc_mute         Remove
+      + 15_arecord_doc_duration       Remove
+      + 15_alsaconf_doc_config        Leave
+      + 20_alsaconf_lspci             Remove
+      + 50_aconnect_betwen            Remove
+      + 90_debian_alsaconf_paths      Leave
+      + 90_debian_alsaconf_idmode     Leave
+      + 90_debian_alsaconf_cfgfile    Remove
+      + 90_debian_alsaconf_notouch    Remove
+      + 91_debian_alsaconf_noclear    Leave
+      + 92_debian_alsaconf_restore    Leave
     - debian/postinst, prerm, postrm:
-      + Eliminate unnecessarily complex asound.state moving code
+      + Eliminate unnecessarily complex asound.state-moving code
     - debian/control:
       + Depend on alsa-base >= 1.0.6a
       + Tweak Description
     - /usr/lib/alsa/modprobe-post-install:
-      + udev is active if /dev/.udevdb/ exists
+      + Think udev is in use if /dev/.udevdb/ exists
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Sun, 21 Nov 2004 17:49:00 +0100
 
