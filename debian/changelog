@@ -12,7 +12,7 @@ alsa-utils (1.0.8-2) unstable; urgency=medium
         . Tweak so that alsaconf doesn't fail if
           /etc/mod(utils|probe.d)/alsa-base not present
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Tue,  8 Feb 2005 11:44:40 +0100
+ -- Jordi Mallach <jordi@sindominio.net>  Thu, 10 Feb 2005 22:49:09 +0100
 
 alsa-utils (1.0.8-1) unstable; urgency=low
 
