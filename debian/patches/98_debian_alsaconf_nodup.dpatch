@@ -9,7 +9,26 @@
 diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.UNVU30/alsa-utils-1.0.7/alsaconf/alsaconf.in
 --- alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:44.000000000 +0100
 +++ /tmp/dpep.UNVU30/alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:44.000000000 +0100
-@@ -617,11 +617,24 @@
+@@ -592,6 +592,7 @@
+ 	    have_alias="yes"
+ 	fi
+     fi
++if false; then
+     if [ -z "$have_alias" ]; then
+ echo "alias char-major-116 snd
+ alias char-major-14 $SOUND_CORE
+@@ -604,21 +605,41 @@
+     if [ -n "$alsa_device_opts" ]; then
+ 	echo "options snd $alsa_device_opts" >> $addcfg
+     fi
++fi
+ echo "alias snd-card-0 $CARD_DRIVER
+ alias sound-slot-0 $CARD_DRIVER" >> $addcfg
++if false; then
+     if [ -n "$CARD_OPTS" ]; then
+ 	echo "options $CARD_DRIVER $CARD_OPTS" >> $addcfg
+     fi
++fi
  
      if [ -n "$cfgout" ]; then
  	[ ! -r "$cfgfile" ] || cmp -s "$TMP" "$cfgfile" || cat "$TMP" > "$cfgfile"
@@ -23,9 +42,11 @@ diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.UNVU30/alsa-utils-1.
 +	fi
 +	cmp -s "$TMP" "$cfgout" || cat "$TMP" > "$cfgout"
      else
++if false; then
  	echo "$ACB
  # --- ALSACONF verion $version ---" >> $TMP
 -        cat "$addcfg" >> "$TMP"
++fi
 +	if [ "$kernel" = old ] ; then
 +	    # Don't duplicate any lines already in /etc/modutils/alsa-base
 +	    grep -Fv -f /etc/modutils/alsa-base "$addcfg" >> "$TMP"
@@ -33,6 +54,10 @@ diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.UNVU30/alsa-utils-1.
 +	    # Don't duplicate any lines already in /etc/modprobe.d/alsa-base
 +	    grep -Fv -f /etc/modprobe.d/alsa-base "$addcfg" >> "$TMP"
 +	fi
++if false; then
  	echo "$ACE
  " >> $TMP
++fi
          cmp -s "$TMP" "$cfgfile" || cat "$TMP" > "$cfgfile"
+     fi
+ 
