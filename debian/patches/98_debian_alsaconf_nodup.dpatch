@@ -6,9 +6,9 @@
 ## DP: already present in /etc/modutils/alsa-base
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.7.obsolete.0.362067607770772/alsaconf/alsaconf.in /tmp/dpep.ufpxPs/alsa-utils-1.0.7.obsolete.0.362067607770772/alsaconf/alsaconf.in
---- alsa-utils-1.0.7.obsolete.0.362067607770772/alsaconf/alsaconf.in	2005-01-12 01:05:13.000000000 +0100
-+++ /tmp/dpep.ufpxPs/alsa-utils-1.0.7.obsolete.0.362067607770772/alsaconf/alsaconf.in	2005-01-12 01:06:51.000000000 +0100
+diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.pEZjrq/alsa-utils-1.0.7/alsaconf/alsaconf.in
+--- alsa-utils-1.0.7/alsaconf/alsaconf.in	2005-01-12 09:02:01.000000000 +0100
++++ /tmp/dpep.pEZjrq/alsa-utils-1.0.7/alsaconf/alsaconf.in	2005-01-12 09:03:05.000000000 +0100
 @@ -592,6 +592,7 @@
  	    have_alias="yes"
  	fi
@@ -17,19 +17,14 @@ diff -urNad alsa-utils-1.0.7.obsolete.0.362067607770772/alsaconf/alsaconf.in /tm
      if [ -z "$have_alias" ]; then
  echo "alias char-major-116 snd
  alias char-major-14 $SOUND_CORE
-@@ -604,21 +605,45 @@
+@@ -604,21 +605,41 @@
      if [ -n "$alsa_device_opts" ]; then
  	echo "options snd $alsa_device_opts" >> $addcfg
      fi
--echo "alias snd-card-0 $CARD_DRIVER
++fi
+ echo "alias snd-card-0 $CARD_DRIVER
 -alias sound-slot-0 $CARD_DRIVER" >> $addcfg
-+fi
-+if [ "$kernel" = old ] ; then
-+echo "alias snd-card-0 $CARD_DRIVER" >> $addcfg
-+else
-+echo "install snd-card-0 modprobe --ignore-install $CARD_DRIVER index=0 && /lib/alsa/modprobe-post-install $CARD_DRIVER" >> $addcfg
-+echo "install sound-slot-0 modprobe --ignore-install $CARD_DRIVER index=0 && /lib/alsa/modprobe-post-install $CARD_DRIVER" >> $addcfg
-+fi
++options $CARD_DRIVER index=0" >> $addcfg
 +if false; then
      if [ -n "$CARD_OPTS" ]; then
  	echo "options $CARD_DRIVER $CARD_OPTS" >> $addcfg
