@@ -2,7 +2,7 @@
 ## 93_debian_alsaconf_rmmod_bl.dpatch by Thomas Hood <jdthood@yahoo.co.uk>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: rmmod blacklisted modules before beginning
+## DP: rmmod OSS modules before beginning
 
 if [ $# -lt 1 ]; then
     echo "`basename $0`: script expects -patch|-unpatch as argument" >&2
@@ -29,9 +29,9 @@ exit 0
    /sbin/rmmod dmasound dmasound_awacs 2>/dev/null
  fi
  
-+# Try to unload blacklisted modules (i.e., OSS modules)
-+if [ -f /usr/share/alsa-base/module-blacklist ] ; then
-+	for M in $(cat /usr/share/alsa-base/module-blacklist) ; do
++# Try to unload OSS modules
++if [ -f /usr/share/alsa-base/OSS-module-list ] ; then
++	for M in $(cat /usr/share/alsa-base/OSS-module-list) ; do
 +		/sbin/modprobe -r $M >/dev/null 2>&1 || :
 +	done
 +fi
