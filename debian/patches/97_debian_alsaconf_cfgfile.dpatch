@@ -23,9 +23,9 @@ esac
 exit 0
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.Zy0ONe/alsa-utils-1.0.7/alsaconf/alsaconf.in
---- alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-03 09:09:18.000000000 +0100
-+++ /tmp/dpep.Zy0ONe/alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-03 09:13:21.000000000 +0100
+diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.GUT4PF/alsa-utils-1.0.7/alsaconf/alsaconf.in
+--- alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:28.000000000 +0100
++++ /tmp/dpep.GUT4PF/alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:29.000000000 +0100
 @@ -165,7 +165,7 @@
    fi
    cfgfile="/etc/modprobe.conf"

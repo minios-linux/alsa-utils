@@ -6,10 +6,10 @@
 ## DP: already present in /etc/modutils/alsa-base
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.qij33g/alsa-utils-1.0.7/alsaconf/alsaconf.in
---- alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-03 16:40:30.000000000 +0100
-+++ /tmp/dpep.qij33g/alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-03 16:42:20.000000000 +0100
-@@ -630,11 +630,24 @@
+diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.UNVU30/alsa-utils-1.0.7/alsaconf/alsaconf.in
+--- alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:44.000000000 +0100
++++ /tmp/dpep.UNVU30/alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:44.000000000 +0100
+@@ -617,11 +617,24 @@
  
      if [ -n "$cfgout" ]; then
  	[ ! -r "$cfgfile" ] || cmp -s "$TMP" "$cfgfile" || cat "$TMP" > "$cfgfile"

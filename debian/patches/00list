@@ -3,7 +3,6 @@
 90_debian_alsaconf_idmode
 91_debian_alsaconf_noclear
 92_debian_alsaconf_restore
-93_debian_alsaconf_rmmod_oss
 94_debian_alsaconf_modprobe_driver
 95_debian_alsaconf_force_stop_driver
 96_debian_alsaconf_improve_intro

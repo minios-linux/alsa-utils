@@ -23,8 +23,9 @@ esac
 exit 0
 
 @DPATCH@
---- alsa-utils/alsaconf/alsaconf.in_ORIG	2004-12-02 15:34:14.000000000 +0100
-+++ alsa-utils/alsaconf/alsaconf.in	2004-12-02 15:35:21.000000000 +0100
+diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.PqggXX/alsa-utils-1.0.7/alsaconf/alsaconf.in
+--- alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:09.000000000 +0100
++++ /tmp/dpep.PqggXX/alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:09.000000000 +0100
 @@ -303,9 +303,7 @@
      Advanced Linux Sound Architecture (ALSA) driver.
  
