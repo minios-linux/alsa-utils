@@ -1,9 +1,10 @@
 alsa-utils (1.0.7-3) unstable; urgency=low
 
   * TODO
-    - Eliminate /usr/lib/alsa/modprobe-post-install and Conflict
-      with alsa-base 1.0.7-2 whose /etc/mod(utils|probe.d)/alsa-base
-      files include references to that script.
+    - Eliminate /usr/lib/alsa/modprobe-post-install and Depend on
+      alsa-base >> 1.0.7-2 since version 1.0.7-2 contains
+      /etc/mod(utils|probe.d)/alsa-base files that include references
+      to the latter script.
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Wed,  5 Jan 2005 17:44:39 +0100
 
