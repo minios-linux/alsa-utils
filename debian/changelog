@@ -1,4 +1,4 @@
-alsa-utils (1.0.7-1~unreleased2) unstable; urgency=low
+alsa-utils (1.0.7-1~unreleased3) unstable; urgency=low
 
   * Status: Ready for release
   * New upstream release
@@ -27,7 +27,8 @@ alsa-utils (1.0.7-1~unreleased2) unstable; urgency=low
       + Depend on alsa-base >= 1.0.6a
       + Tweak Description
     - /usr/lib/alsa/modprobe-post-install:
-      + Think udev is in use if /dev/.udevdb/ exists
+      + Judge udev to be in use if /dev/.udevdb/ exists and
+        only if kernel version >= 2.6
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Sun, 21 Nov 2004 17:49:00 +0100
 

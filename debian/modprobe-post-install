@@ -1,14 +1,19 @@
 #!/bin/sh
 # modprobe post-install script for alsa
 
+kernel_is_2_6_or_above()
+{
+	case "$(uname -r)" in
+		1.*|2.[012345]*) return 1 ;;
+		*) return 0 ;;
+	esac
+}
+
 udev_is_active()
 {
-	# The udev maintainer, Marco d'Itri, says in #273436 that the
-	# right way to tell whether udev is in use is to do:
-	#               test -e /dev/.udev.tdb
-	# However, as of udev 046, the database is in /dev/.udevdb/
-	# so we test for that too
-	test -e /dev/.udev.tdb || test -d /dev/.udevdb
+	test -e /dev/.udev.tdb || test -d /dev/.udevdb || return 1
+	kernel_is_2_6_or_above || return 1
+	return 0
 }
 
 if udev_is_active ; then
