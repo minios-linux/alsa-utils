@@ -69,8 +69,6 @@ binary-arch: build install
 	dh_installman debian/speaker-test.1
 	mv debian/alsa-utils/usr/share/doc/alsa-utils/patch-stamp debian/alsa-utils/usr/share/doc/alsa-utils/PATCHES
 	cp alsamixer/README debian/alsa-utils/usr/share/doc/alsa-utils/README.alsamixer
-	cp debian/modprobe-post-install debian/alsa-utils/usr/lib/alsa/modprobe-post-install
-	chmod ugo+x debian/alsa-utils/usr/lib/alsa/modprobe-post-install
 	dh_installchangelogs ChangeLog
 	dh_installmenu
 	dh_strip

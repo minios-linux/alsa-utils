@@ -2,7 +2,7 @@
 ## 92_debian_alsaconf_restore.dpatch by  <jdthood@yahoo.co.uk>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: Write post-install call to /usr/lib/alsa/modprobe-post-install
+## DP: Write post-install call to /lib/alsa/modprobe-post-install
 ## DP: into module loader configuration file
 
 if [ $# -lt 1 ]; then
@@ -32,9 +32,9 @@ diff -urNad /home/jdthood/src/pkg-alsa/debian/alsa-utils/alsaconf/alsaconf.in al
  	echo "options $CARD_DRIVER $CARD_OPTS" >> $addcfg
      fi
 +    if [ "$kernel" = old ] ; then
-+	echo "post-install $CARD_DRIVER /usr/lib/alsa/modprobe-post-install $CARD_DRIVER" >> $addcfg
++	echo "post-install $CARD_DRIVER /lib/alsa/modprobe-post-install $CARD_DRIVER" >> $addcfg
 +    else
-+	echo "install $CARD_DRIVER /sbin/modprobe --ignore-install $CARD_DRIVER && /usr/lib/alsa/modprobe-post-install $CARD_DRIVER" >> $addcfg
++	echo "install $CARD_DRIVER /sbin/modprobe --ignore-install $CARD_DRIVER && /lib/alsa/modprobe-post-install $CARD_DRIVER" >> $addcfg
 +    fi
  
      if [ -n "$cfgout" ]; then
