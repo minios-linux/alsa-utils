@@ -33,6 +33,7 @@ alsa-utils (1.0.6-1) unstable; urgency=low
   * Thomas Hood:
     - aconnect.c
       + 50_aconnect_betwen: 'betwen' -> 'between'
+        (Closes: #272319)
     - /usr/lib/alsa/modprobe-post-install
       + Add
     - alsaconf.in:
@@ -52,7 +53,7 @@ alsa-utils (1.0.6-1) unstable; urgency=low
           /usr/lib/alsa/modprobe-post-install (Closes: #268221)
     - amixer.1
       + Add 15_amixer_doc_bug271556:
-        . Fix formatting  (Closes #271556)
+        . Fix formatting  (Closes: #271556)
     - alsamixer.1
       + Add 15_alsamixer_doc_space which is nothing other than
         D. B. Harris's debian/patches/15_alsamixer_docfixes renamed
