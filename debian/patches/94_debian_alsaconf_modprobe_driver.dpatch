@@ -23,23 +23,25 @@ esac
 exit 0
 
 @DPATCH@
---- alsa-utils/alsaconf/alsaconf.in_ORIG	2004-12-02 14:24:51.000000000 +0100
-+++ alsa-utils/alsaconf/alsaconf.in	2004-12-02 14:25:20.000000000 +0100
+diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.z0qZdZ/alsa-utils-1.0.7/alsaconf/alsaconf.in
+--- alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-02 16:09:43.000000000 +0100
++++ /tmp/dpep.z0qZdZ/alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-02 16:11:09.000000000 +0100
 @@ -319,7 +319,7 @@
  
            will prepare the card for playing now.
  
 -     Now I'll run '`basename $rcalsasound` start', then I'll use
-+     Now I will load the ALSA sound drivers and use
++     Now I will load the ALSA sound driver and use
       amixer to raise the default volumes.
       You can change the volume later via a mixer
       program such as alsamixer or gamix.
-@@ -666,7 +666,7 @@
+@@ -666,7 +666,8 @@
        update-modules
      fi
      echo Loading driver...
 -    $rcalsasound start
 +    /sbin/modprobe $CARD_DRIVER
++    sleep 4   # Wait for automatic "alsactl restore" to finish
      echo Setting default volumes...
      if [ -x $bindir/set_default_volume ]; then
  	$bindir/set_default_volume -f
