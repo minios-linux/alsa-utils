@@ -1,4 +1,4 @@
-alsa-utils (1.0.7-1~unreleased4) unstable; urgency=low
+alsa-utils (1.0.7-1~unreleased5) unstable; urgency=low
 
   * Status: Ready for release
   * New upstream release
@@ -29,6 +29,7 @@ alsa-utils (1.0.7-1~unreleased4) unstable; urgency=low
     - /usr/lib/alsa/modprobe-post-install:
       + Judge udev to be in use if /dev/.udevdb/ exists and
         only if kernel version >= 2.6
+      + Only do "alsactl restore" if asound.state is present
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Sun, 21 Nov 2004 17:49:00 +0100
 
