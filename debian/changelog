@@ -1,6 +1,5 @@
-alsa-utils (1.0.7-1~unreleased5) unstable; urgency=low
+alsa-utils (1.0.7-1) unstable; urgency=low
 
-  * Status: Ready for release
   * New upstream release
     - Closes: #219874  "alsamixer: Please make ? a synonym for h"
   * Thomas Hood
@@ -31,7 +30,7 @@ alsa-utils (1.0.7-1~unreleased5) unstable; urgency=low
         only if kernel version >= 2.6
       + Only do "alsactl restore" if asound.state is present
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Sun, 21 Nov 2004 17:49:00 +0100
+ -- Jordi Mallach <jordi@debian.org>  Tue, 30 Nov 2004 14:56:54 +0100
 
 alsa-utils (1.0.6-4) unstable; urgency=medium
 
