@@ -1,6 +1,5 @@
 alsa-utils (1.0.6-4) unstable; urgency=medium
 
-  * Unreleased
   * Thomas Hood: 
     - Tweak Description
     - Fix up copyright file
@@ -9,7 +8,7 @@ alsa-utils (1.0.6-4) unstable; urgency=medium
     - /usr/lib/alsa/modprobe-post-install:
       + run-parts /etc/alsa/modprobe-post-install.d/
 
- -- Jordi Mallach <jordi@debian.org>  Sun, 18 Oct 2004 16:30:00 +0200
+ -- Jordi Mallach <jordi@debian.org>  Mon, 18 Oct 2004 19:12:03 +0200
 
 alsa-utils (1.0.6-3) unstable; urgency=medium
 
