@@ -3,7 +3,7 @@ Section: sound
 Priority: optional
 Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>
 Uploaders: Jordi Mallach <jordi@debian.org>, Steve Kowalik <stevenk@debian.org>, David B. Harris <dbharris@debian.org>, Thomas Hood <jdthood@aglu.demon.nl>
-Build-Depends: debhelper (>= 4.0.0), libncurses5-dev, autotools-dev, dpatch, libasound2-dev (>= 1.0.6)
+Build-Depends: debhelper (>= 4.0.0), libncurses5-dev, autotools-dev, dpatch, libasound2-dev (>= 1.0.5)
 Standards-Version: 3.6.1.0
 
 Package: alsa-utils

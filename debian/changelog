@@ -1,4 +1,4 @@
-alsa-utils (1.0.7-1~unreleased1) unstable; urgency=low
+alsa-utils (1.0.7-1~unreleased1) experimental; urgency=low
 
   * Ready for release (yes really!)
   * Thomas Hood: 
@@ -19,6 +19,8 @@ alsa-utils (1.0.7-1~unreleased1) unstable; urgency=low
       + 90_debian_alsaconf_notouch: remove cuz applied upstream
       + 91_debian_alsaconf_noclear: still needed
       + 92_debian_alsaconf_restore: still needed
+    - debian/postinst, prerm, postrm:
+      + Eliminate unnecessarily complex asound.state moving code
     - debian/control:
       + Depend on alsa-base >= 1.0.6a
       + Tweak Description
