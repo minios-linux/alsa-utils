@@ -13,6 +13,6 @@ Provides: audio-mixer, alsautils, alsaconf
 Conflicts: alsautils (<< 0.5), alsa-utils-0.5, alsaconf, alsa-base-0.4, alsaconf-0.4
 Replaces: alsautils, alsaconf
 Description: ALSA utilities
- This package contains utilities needed to configure and use ALSA.
+ This package contains utilities for configuring and using ALSA.
  .
  ALSA is the Advanced Linux Sound Architecture.
