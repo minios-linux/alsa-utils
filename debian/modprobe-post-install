@@ -3,12 +3,10 @@
 
 udev_is_active()
 {
-	[ -x /sbin/udev ] || return 1
-	[ -r /etc/udev/udev.conf ] || return 1
-	. /etc/udev/udev.conf || return 1
-	[ "$udev_db" ] || return 1
-	[ -e "$udev_db" ] || return 1
-	return 0
+	# The udev maintainer, Marco d'Itri, says in #273436 that
+	# "test -e /dev/.udev.tdb" is the right way to tell whether
+	# or not udev is in use.
+	test -e /dev/.udev.tdb
 }
 
 if udev_is_active ; then
