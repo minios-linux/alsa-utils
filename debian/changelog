@@ -1,8 +1,9 @@
-alsa-utils (1.0.6-5~unreleased1) unstable; urgency=high
+alsa-utils (1.0.7-1~unreleased1) unstable; urgency=low
 
-  * Ready for release
+  * Totally unready for release
   * Thomas Hood: 
-    - Update version of alsa-base dependency
+    - Started fixing patches
+    - Update version of alsa-base dependency to 1.0.7
     - Tweak Description
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Wed, 20 Oct 2004 21:49:54 +0200

@@ -43,19 +43,19 @@ diff -urNad /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsactl/alsactl.
 @@ -34,7 +34,7 @@
  
  .TP
- \fI-f, --file\fP
+ \fI\-f, \-\-file\fP
 -Select the configuration file to use. The default is /etc/asound.state
 +Select the configuration file to use. The default is /var/lib/alsa/asound.state
  
  .TP
- \fI-F, --force\fP
+ \fI\-F, \-\-force\fP
 @@ -50,7 +50,7 @@
  Print alsactl version number.
  
  .SH FILES
 -\fI/etc/asound.state\fP (or whatever file you specify with the
 +\fI/var/lib/alsa/asound.state\fP (or whatever file you specify with the
- \fB-f\fP flag) is used to store current settings for your
+ \fB\-f\fP flag) is used to store current settings for your
  soundcards. The settings include all the usual soundcard mixer
  settings.  More importantly, alsactl is
 diff -urNad /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsactl/alsactl.c alsa-utils-1.0.3/alsactl/alsactl.c
