@@ -6,20 +6,27 @@ alsa-utils (1.0.7-2~unreleased1) unstable; urgency=medium
       it into sarge.
   * Thomas Hood
     - Correct descriptions in patch headers
+    - debian/control
+      + alsa-utils Depends: alsa-base (>> 1.0.7-1) for
+        new initscript
     - Remove obsolete debian/patches/*
       + 15_alsaconf_doc_config
     - Add new debian/patches/*
       + 93_debian_alsaconf_rmmod_bl
-        . rmmod blacklisted (OSS) modules on entrance
+        . Rmmod blacklisted (OSS) modules on entrance
       + 94_debian_alsaconf_modprobe_driver
-        . modprobe snd card driver on exit
+        . Modprobe snd card driver on exit
       + 95_debian_alsaconf_force_stop_driver
-        . use initscript force-stop method on entrance
+        . Invoke initscript force-stop on entrance
       + 96_debian_alsaconf_improve_intro
-        . improve introductory message
+        . Improve introductory message
       + 97_debian_alsaconf_cfgfile
-        . change 2.4 config file to /etc/modutils/sound
-	  so as not to overwrite conffile /etc/modutils/alsa-base
+        . Change 2.4 config file to /etc/modutils/sound
+          so as not to overwrite /etc/modutils/alsa-base
+          which is our conffile
+      + 98_debian_alsaconf_nodup
+        . Do not add lines to /etc/mod(utils|probe.d)/sound
+          that duplicate lines in .../alsa-base
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Thu,  2 Dec 2004 08:59:49 +0100
 
