@@ -1,8 +1,8 @@
 #! /bin/sh -e
-## 95_debian_alsaconf_force_stop_driver.dpatch by Thomas Hood <jdthood@yahoo.co.uk>
+## 95_debian_alsaconf_unload_modules.dpatch by Thomas Hood <jdthood@yahoo.co.uk>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: Run initscript force-stop method rather than stop
+## DP: Run initscript force-unload method rather than stop
 ## DP: and do it after the intro rather than before
 
 if [ $# -lt 1 ]; then
@@ -48,7 +48,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.UKRJfN/alsa-utils-1.
  
 +intro
 +
-+/etc/init.d/alsa force-stop
++/etc/init.d/alsa force-unload
 +
 +if [ -d /proc/asound ]; then
 +  /sbin/rmmod dmasound dmasound_awacs 2>/dev/null

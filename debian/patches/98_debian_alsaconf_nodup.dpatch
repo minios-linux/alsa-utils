@@ -6,10 +6,10 @@
 ## DP: already present in /etc/modutils/alsa-base
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.pEZjrq/alsa-utils-1.0.7/alsaconf/alsaconf.in
---- alsa-utils-1.0.7/alsaconf/alsaconf.in	2005-01-12 09:02:01.000000000 +0100
-+++ /tmp/dpep.pEZjrq/alsa-utils-1.0.7/alsaconf/alsaconf.in	2005-01-12 09:03:05.000000000 +0100
-@@ -592,6 +592,7 @@
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.pFK7E1/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-08 11:51:14.000000000 +0100
++++ /tmp/dpep.pFK7E1/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-08 11:55:31.000000000 +0100
+@@ -633,6 +633,7 @@
  	    have_alias="yes"
  	fi
      fi
@@ -17,7 +17,7 @@ diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.pEZjrq/alsa-utils-1.
      if [ -z "$have_alias" ]; then
  echo "alias char-major-116 snd
  alias char-major-14 $SOUND_CORE
-@@ -604,21 +605,41 @@
+@@ -645,21 +646,49 @@
      if [ -n "$alsa_device_opts" ]; then
  	echo "options snd $alsa_device_opts" >> $addcfg
      fi
@@ -35,11 +35,19 @@ diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.pEZjrq/alsa-utils-1.
  	[ ! -r "$cfgfile" ] || cmp -s "$TMP" "$cfgfile" || cat "$TMP" > "$cfgfile"
 -	cmp -s "$addcfg" "$cfgout" || cat "$addcfg" > "$cfgout"
 +	if [ "$kernel" = old ] ; then
-+	    # Don't duplicate any lines already in /etc/modutils/alsa-base
-+	    grep -Fv -f /etc/modutils/alsa-base "$addcfg" > "$TMP"
++	    if [ -f /etc/modutils/alsa-base ] ; then
++		# Don't duplicate any lines already in /etc/modutils/alsa-base
++		grep -Fv -f /etc/modutils/alsa-base "$addcfg" > "$TMP"
++	    else
++		cat "$addcfg" > "$TMP"
++	    fi
 +	else
-+	    # Don't duplicate any lines already in /etc/modprobe.d/alsa-base
-+	    grep -Fv -f /etc/modprobe.d/alsa-base "$addcfg" > "$TMP"
++	    if [ -f /etc/modprobe.d/alsa-base ] ; then
++		# Don't duplicate any lines already in /etc/modprobe.d/alsa-base
++		grep -Fv -f /etc/modprobe.d/alsa-base "$addcfg" > "$TMP"
++	    else
++		cat "$addcfg" > "$TMP"
++	    fi
 +	fi
 +	cmp -s "$TMP" "$cfgout" || cat "$TMP" > "$cfgout"
      else
