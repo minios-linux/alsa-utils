@@ -3,13 +3,21 @@ alsa-utils (1.0.7-2~unreleased1) unstable; urgency=medium
   * Status: Releasable
   * Upload urgency: low
   * Thomas Hood
-    - debian/patches/
-      + Correct descriptions in patch headers
-      + 15_alsaconf_doc_config               Remove obsolete
-      + 93_debian_alsaconf_rmmod_bl          Add
-      + 94_debian_alsaconf_modprobe_driver   Add
-      + 95_debian_alsaconf_force_stop_driver Add
-      + 96_debian_alsaconf_improve_intro     Add
+    - Correct descriptions in patch headers
+    - Remove obsolete debian/patches/*
+      + 15_alsaconf_doc_config
+    - Add new debian/patches/*
+      + 93_debian_alsaconf_rmmod_bl
+        . rmmod blacklisted (OSS) modules on entrance
+      + 94_debian_alsaconf_modprobe_driver
+        . modprobe snd card driver on exit
+      + 95_debian_alsaconf_force_stop_driver
+        . use initscript force-stop method on entrance
+      + 96_debian_alsaconf_improve_intro
+        . improve introductory message
+      + 97_debian_alsaconf_cfgfile
+        . change 2.4 config file to /etc/modutils/sound
+	  so as not to overwrite conffile /etc/modutils/alsa-base
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Thu,  2 Dec 2004 08:59:49 +0100
 
