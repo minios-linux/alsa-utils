@@ -1,4 +1,5 @@
 10_move_asound_state_to_var
+10_alsaconf_lspci_401
 15_amixer_doc_bug271556
 15_alsamixer_doc_space
 15_alsamixer_doc_keycase

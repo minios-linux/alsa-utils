@@ -1,6 +1,8 @@
 alsa-utils (1.0.6-3) unstable; urgency=low
 
-  *** Unreleased *** 
+  * Thomas Hood: 
+    - Add 10_alsaconf_lspci_401.  Anticipates upstream change.
+      Adapt 20_alsaconf_lspci and 90_debian_alsaconf_paths accordingly
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Wed, 22 Sep 2004 00:21:22 +0200
 
