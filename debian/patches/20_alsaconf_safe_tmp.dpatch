@@ -3,12 +3,38 @@
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
 ## DP: Create alsaconf.cards temporary file safely
+## DP: Always run in modinfo mode
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.4gMRJd/alsa-utils-1.0.8/alsaconf/alsaconf.in
---- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-15 21:06:11.000000000 +0100
-+++ /tmp/dpep.4gMRJd/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-15 21:15:23.000000000 +0100
-@@ -398,10 +398,15 @@
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.8 /tmp/dpep.wXZo5a/alsa-utils-1.0.8/alsaconf/alsaconf.8
+--- alsa-utils-1.0.8/alsaconf/alsaconf.8	2004-10-08 18:15:34.000000000 +0200
++++ /tmp/dpep.wXZo5a/alsa-utils-1.0.8/alsaconf/alsaconf.8	2005-02-18 21:36:00.000000000 +0100
+@@ -33,9 +33,6 @@
+ .B \-l, \-\-legacy
+ Check only for legacy non-isapnp cards.
+ .TP
+-.B \-m, \-\-modinfo
+-Read module descriptions instead of reading a card database.
+-.TP
+ .B \-s, \-\-sound\-wav\-file
+ Use the specified wav file as a test sound.
+ .TP
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.wXZo5a/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:32:54.000000000 +0100
++++ /tmp/dpep.wXZo5a/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:35:28.000000000 +0100
+@@ -112,8 +112,9 @@
+     case "$1" in
+     -l|--legacy)
+ 	do_legacy_only=1; shift ;;
+-    -m|--modinfo)
+-	use_modinfo_db=1; shift ;;
++# In Debian the tool always operates in modinfo mode
++#    -m|--modinfo)
++#	use_modinfo_db=1; shift ;;
+     -s|--sound)
+ 	TESTSOUND=$2; shift 2;;
+     -h|--help)
+@@ -398,10 +399,15 @@
      killall -9 aplay arecord >/dev/null 2>&1
      /sbin/modprobe -r isapnp >/dev/null 2>&1
      /sbin/modprobe -r isa-pnp >/dev/null 2>&1
@@ -25,7 +51,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.4gMRJd/alsa-utils-1.
  TMP=`mktemp -q /tmp/alsaconf.XXXXXX`
  if [ $? -ne 0 ]; then
  	xecho "Can't create temp file, exiting..."
-@@ -503,6 +508,16 @@
+@@ -503,6 +509,16 @@
      else
  	echo -n >"$DUMP"
      fi
@@ -42,7 +68,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.4gMRJd/alsa-utils-1.
      CARDID_DB=/var/tmp/alsaconf.cards
      if [ ! -r $CARDID_DB ]; then
          use_modinfo_db=1
-@@ -520,6 +535,7 @@
+@@ -520,6 +536,7 @@
  	xecho "No card database is found.."
  	exit 1
      fi
