@@ -6,6 +6,8 @@ alsa-utils (1.0.6-4) unstable; urgency=medium
     - Fix up copyright file
     - 92_debian_alsaconf_restore:
       + Pass name of card driver to /usr/lib/alsa/modprobe-post-install
+    - /usr/lib/alsa/modprobe-post-install:
+      + run-parts /etc/alsa/modprobe-post-install.d/
 
  -- Jordi Mallach <jordi@debian.org>  Sun, 18 Oct 2004 16:30:00 +0200
 

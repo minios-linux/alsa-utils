@@ -63,7 +63,7 @@ binary-indep:
 binary-arch: build install
 	dh_testdir
 	dh_testroot
-	dh_installdirs usr/lib/alsa
+	dh_installdirs
 	dh_link
 	dh_installdocs
 	dh_installman debian/speaker-test.1

@@ -14,4 +14,8 @@ if udev_is_active ; then
 	exit 0
 fi
 
+if [ -d /etc/alsa/modprobe-post-install.d ] ; then
+	run-parts ${1:+--arg="$1"} /etc/alsa/modprobe-post-install.d
+fi
+
 alsactl restore
