@@ -68,7 +68,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.SLf7QC/alsa-utils-1.
 +    # CARDID_DB was set earlier
 +    xecho "Building card database..."
 +    build_card_db $CARDID_DB
-+    if [ ! -s $CARDID_DB ]; then
++    if [ ! -e $CARDID_DB ]; then
 +	xecho "No card database. Aborting."
 +	exit 1
 +    fi
