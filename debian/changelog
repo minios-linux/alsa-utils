@@ -1,6 +1,13 @@
-alsa-utils (1.0.7-3) unstable; urgency=low
+alsa-utils (1.0.8-1~alpha1) unstable; urgency=low
 
+  * New upstream release
+    (Closes: #222435 "alsamixer.1: explain the display")
+    (Closes: #285629 "alsa-utils: Line LiveDrive Capture gone since 1.0.7")
+    (Closes: #286192 "alsamixer: document new display modes")
+    (Closes: #283924 "alsa-utils: Please allow localisation of alsaconf")
+    (Closes: #286194 "alsamixer: add command-line control of startup mode")
   * Thomas Hood
+    - Update 10_move_asound_state_to_var.dpatch (context)
     - Replace /usr/lib/alsa/modprobe-post-install by a symlink
       (for backward compatibility) to /lib/alsa/modprobe-post-install
       and Depend on alsa-base >> 1.0.7-2 which contains the latter
@@ -10,7 +17,7 @@ alsa-utils (1.0.7-3) unstable; urgency=low
     - Remove /etc/alsa/modprobe-post-install.d from package
       (It is now in alsa-base.)
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Wed,  5 Jan 2005 17:44:39 +0100
+ -- Thomas Hood <jdthood@yahoo.co.uk>  Sun, 16 Jan 2005 13:21:35 +0100
 
 alsa-utils (1.0.7-2) unstable; urgency=medium
 

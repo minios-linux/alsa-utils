@@ -23,11 +23,11 @@ esac
 exit 0
 
 @DPATCH@
-diff -urNad /home/jdthood/src/pkg-alsa_NEWER/debian/alsa-utils/alsaconf/alsaconf.in alsa-utils/alsaconf/alsaconf.in
---- /home/jdthood/src/pkg-alsa_NEWER/debian/alsa-utils/alsaconf/alsaconf.in	2004-09-07 10:15:04.000000000 +0200
-+++ alsa-utils/alsaconf/alsaconf.in	2004-09-07 10:15:31.000000000 +0200
-@@ -317,10 +317,19 @@
- " 17 60 || acex 0
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.bLy6Ga/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:39:32.000000000 +0100
++++ /tmp/dpep.bLy6Ga/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:39:33.000000000 +0100
+@@ -365,10 +365,19 @@
+   $DIALOG --msgbox "$msg" 17 60 || acex 0
  }
  
 +clear() {

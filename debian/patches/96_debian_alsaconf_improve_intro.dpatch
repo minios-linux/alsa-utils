@@ -23,17 +23,17 @@ esac
 exit 0
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.PqggXX/alsa-utils-1.0.7/alsaconf/alsaconf.in
---- alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:09.000000000 +0100
-+++ /tmp/dpep.PqggXX/alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:09.000000000 +0100
-@@ -303,9 +303,7 @@
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.B45VDe/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:53:08.000000000 +0100
++++ /tmp/dpep.B45VDe/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:53:59.000000000 +0100
+@@ -340,9 +340,7 @@
      Advanced Linux Sound Architecture (ALSA) driver.
  
  
 -  If ALSA is already running, you should close all sound
 -  apps now and stop the sound driver.
--  alsaconf will try to do this, but it's not 100% sure.
+-  alsaconf will try to do this, but it's not 100%% sure." $version)
 +  You should stop all sound applications now.
- " 20 63 || acex 0
+   $DIALOG --msgbox "$msg" 20 63 || acex 0
  }
  

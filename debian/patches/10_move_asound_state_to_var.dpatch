@@ -23,23 +23,23 @@ esac
 exit 0
 
 @DPATCH@
-diff -urNad /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsaconf/alsaconf.in alsa-utils-1.0.3/alsaconf/alsaconf.in
---- /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsaconf/alsaconf.in	2004-02-29 19:58:41.000000000 -0500
-+++ alsa-utils-1.0.3/alsaconf/alsaconf.in	2004-02-29 19:59:16.000000000 -0500
-@@ -677,8 +677,8 @@
- 	  aplay $TESTSOUND
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.ztWGUs/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:38:42.000000000 +0100
++++ /tmp/dpep.ztWGUs/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:38:44.000000000 +0100
+@@ -705,8 +705,8 @@
+ 	  aplay -N $TESTSOUND
        fi
      fi
 -    if [ ! -r /etc/asound.state ]; then
--	echo "Saving the mixer setup used for this in /etc/asound.state."
+-	xecho "Saving the mixer setup used for this in /etc/asound.state."
 +    if [ ! -r /var/lib/alsa/asound.state ]; then
-+	echo "Saving the mixer setup used for this in /var/lib/alsa/asound.state."
++	xecho "Saving the mixer setup used for this in /var/lib/alsa/asound.state."
  	$sbindir/alsactl store
      fi
      clear
-diff -urNad /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsactl/alsactl.1 alsa-utils-1.0.3/alsactl/alsactl.1
---- /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsactl/alsactl.1	2004-02-29 19:58:41.000000000 -0500
-+++ alsa-utils-1.0.3/alsactl/alsactl.1	2004-02-29 19:58:57.000000000 -0500
+diff -urNad alsa-utils-1.0.8/alsactl/alsactl.1 /tmp/dpep.ztWGUs/alsa-utils-1.0.8/alsactl/alsactl.1
+--- alsa-utils-1.0.8/alsactl/alsactl.1	2005-01-16 13:38:42.000000000 +0100
++++ /tmp/dpep.ztWGUs/alsa-utils-1.0.8/alsactl/alsactl.1	2005-01-16 13:38:44.000000000 +0100
 @@ -34,7 +34,7 @@
  
  .TP
@@ -58,9 +58,9 @@ diff -urNad /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsactl/alsactl.
  \fB\-f\fP flag) is used to store current settings for your
  soundcards. The settings include all the usual soundcard mixer
  settings.  More importantly, alsactl is
-diff -urNad /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsactl/alsactl.c alsa-utils-1.0.3/alsactl/alsactl.c
---- /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsactl/alsactl.c	2004-02-29 19:58:41.000000000 -0500
-+++ alsa-utils-1.0.3/alsactl/alsactl.c	2004-02-29 19:58:57.000000000 -0500
+diff -urNad alsa-utils-1.0.8/alsactl/alsactl.c /tmp/dpep.ztWGUs/alsa-utils-1.0.8/alsactl/alsactl.c
+--- alsa-utils-1.0.8/alsactl/alsactl.c	2005-01-16 13:38:42.000000000 +0100
++++ /tmp/dpep.ztWGUs/alsa-utils-1.0.8/alsactl/alsactl.c	2005-01-16 13:38:44.000000000 +0100
 @@ -29,7 +29,7 @@
  #include <errno.h>
  #include <alsa/asoundlib.h>
