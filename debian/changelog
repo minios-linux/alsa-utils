@@ -1,7 +1,7 @@
 alsa-utils (1.0.7-2~unreleased2) unstable; urgency=medium
 
   * Status: Releasable
-  * Upload urgency:
+  * Upload urgency: medium
     - The changes made to alsaconf since 1.0.7-1 need to make
       it into sarge.
   * Thomas Hood
@@ -28,6 +28,7 @@ alsa-utils (1.0.7-2~unreleased2) unstable; urgency=medium
         . Do not add lines to /etc/mod(utils|probe.d)/sound
           that duplicate lines in .../alsa-base
     - debian/watch: update
+    - debian/postrm: Delete /etc/mod(probe.d|utils)/sound on purge
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Thu,  2 Dec 2004 08:59:49 +0100
 
