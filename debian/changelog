@@ -1,5 +1,6 @@
 alsa-utils (1.0.7-3~unreleased2) unstable; urgency=low
 
+  * Status: releasable along with alsa-driver 1.0.7-3
   * Thomas Hood
     - Replace /usr/lib/alsa/modprobe-post-install by a symlink
       (for backward compatibility) to /lib/alsa/modprobe-post-install
