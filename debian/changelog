@@ -1,9 +1,25 @@
 alsa-utils (1.0.7-1~unreleased1) unstable; urgency=low
 
-  * Totally unready for release
+  * Ready for release
   * Thomas Hood: 
-    - Started fixing patches
-    - Update version of alsa-base dependency to 1.0.7
+    - Started fixing patches:
+      + 10_move_asound_state_to_var: repair
+      + 10_alsaconf_lspci_401: remove cuz applied upstream
+      + 15_amixer_doc_bug271556: remove cuz applied upstream
+      + 15_alsamixer_doc_space: remove cuz applied upstream
+      + 15_alsamixer_doc_keycase: remove cuz applied upstream
+      + 15_alsamixer_doc_mute: remove cuz applied upstream
+      + 15_arecord_doc_duration: remove cuz applied upstream
+      + 15_alsaconf_doc_config: still needed
+      + 20_alsaconf_lspci: remove cuz applied upstream
+      + 50_aconnect_betwen: remove cuz applied upstream
+      + 90_debian_alsaconf_paths: still needed
+      + 90_debian_alsaconf_idmode: still needed
+      + 90_debian_alsaconf_cfgfile: remove cuz applied upstream
+      + 90_debian_alsaconf_notouch: remove cuz applied upstream
+      + 91_debian_alsaconf_noclear: still needed
+      + 92_debian_alsaconf_restore: still needed
+    - Update version of alsa-base dependency to 1.0.6
     - Tweak Description
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Wed, 20 Oct 2004 21:49:54 +0200
