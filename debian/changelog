@@ -1,4 +1,4 @@
-alsa-utils (1.0.8-1~alpha1) unstable; urgency=low
+alsa-utils (1.0.8-1~rc1) unstable; urgency=low
 
   * New upstream release
     (Closes: #222435 "alsamixer.1: explain the display")
