@@ -1,7 +1,7 @@
 alsa-utils (1.0.7-2~unreleased1) unstable; urgency=medium
 
-  * Importance of changes: trivial
-  * Status: ready for release
+  * Status: Releasable
+  * Upload urgency: low -- trivial changes
   * Thomas Hood
     - debian/patches/
       + Correct descriptions in patch headers
