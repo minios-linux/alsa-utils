@@ -64,14 +64,14 @@ diff -urNad alsa-utils-1.0.8+1.0.9rc2/alsaconf/alsaconf.in /tmp/dpep.CMl3CX/alsa
 +			# Don't duplicate any lines already in /etc/modutils/alsa-base
 +			grep -Fv -f /etc/modutils/alsa-base "$addcfg" >> "$TMP"
 +		else
-+			cat "$addcfg" > "$TMP"
++			cat "$addcfg" >> "$TMP"
 +		fi
 +	else
 +		if [ -f /etc/modprobe.d/alsa-base ] ; then
 +			# Don't duplicate any lines already in /etc/modprobe.d/alsa-base
 +			grep -Fv -f /etc/modprobe.d/alsa-base "$addcfg" >> "$TMP"
 +		else
-+			cat "$addcfg" > "$TMP"
++			cat "$addcfg" >> "$TMP"
 +		fi
 +	fi
 +fi
