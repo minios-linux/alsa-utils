@@ -1,8 +1,8 @@
 #!/bin/sh -e
-## 90_debian_alsaconf.dpatch by Jordi Mallach <jordi@debian.org>
+## 90_debian_alsaconf.dpatch by Thomas Hood <jdthood@yahoo.co.uk>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: Use hardcoded paths for lspci and lsmod
+## DP: Don't precompute paths for lspci and lsmod
 
 
 if [ $# -ne 1 ]; then

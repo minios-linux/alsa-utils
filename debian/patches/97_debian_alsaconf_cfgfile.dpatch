@@ -3,6 +3,7 @@
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
 ## DP: Change configuration file for Linux 2.4 to /etc/modutils/sound
+## DP: Fixed upstream for release after 1.0.8
 
 if [ $# -lt 1 ]; then
     echo "`basename $0`: script expects -patch|-unpatch as argument" >&2

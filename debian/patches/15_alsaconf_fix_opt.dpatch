@@ -2,7 +2,7 @@
 ## 15_alsaconf_fix_opt.dpatch by  <jdthood@yahoo.co.uk>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: No description.
+## DP: Fixed upstream for release after 1.0.8
 
 @DPATCH@
 diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.tAEnZS/alsa-utils-1.0.8/alsaconf/alsaconf.in

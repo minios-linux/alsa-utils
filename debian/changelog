@@ -1,6 +1,7 @@
 alsa-utils (1.0.8-4~alpha1) unstable; urgency=low
 
   * Thomas Hood
+    - Tweak patch descriptions
     - 20_alsaconf_safe_tmp:
       + Don't mention --modinfo in usage
 
