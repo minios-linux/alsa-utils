@@ -1,11 +1,12 @@
 alsa-utils (1.0.7-2~unreleased1) unstable; urgency=medium
 
   * Status: Releasable
-  * Upload urgency: low -- trivial changes
+  * Upload urgency: low
   * Thomas Hood
     - debian/patches/
       + Correct descriptions in patch headers
       + 15_alsaconf_doc_config        Remove obsolete
+      + 93_debian_alsaconf_rmmod_bl   Add
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Thu,  2 Dec 2004 08:59:49 +0100
 
