@@ -24,10 +24,10 @@ esac
 exit 0
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.UKRJfN/alsa-utils-1.0.8/alsaconf/alsaconf.in
---- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:51:18.000000000 +0100
-+++ /tmp/dpep.UKRJfN/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:51:18.000000000 +0100
-@@ -401,14 +401,6 @@
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.swNxRg/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:41:16.000000000 +0100
++++ /tmp/dpep.swNxRg/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:41:17.000000000 +0100
+@@ -402,14 +402,6 @@
      rcalsasound=rcalsasound
  fi
  
@@ -42,7 +42,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.UKRJfN/alsa-utils-1.
  cleanup () {
      killall -9 aplay arecord >/dev/null 2>&1
      /sbin/modprobe -r isapnp >/dev/null 2>&1
-@@ -1138,6 +1130,21 @@
+@@ -1155,6 +1147,21 @@
      date >> "$LOGFILE"
  fi
  
@@ -64,7 +64,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.UKRJfN/alsa-utils-1.
  if [ x"$legacy_probe_card" != x ]; then
      ac_opts=""
      if eval ac_try_card_$legacy_probe_card >/dev/null 2>&1; then
-@@ -1150,8 +1157,6 @@
+@@ -1167,8 +1174,6 @@
      fi
  fi
  

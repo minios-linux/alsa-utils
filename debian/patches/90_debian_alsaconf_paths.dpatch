@@ -24,9 +24,9 @@ esac
 exit 0
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.PLa2CI/alsa-utils-1.0.8/alsaconf/alsaconf.in
---- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:39:19.000000000 +0100
-+++ /tmp/dpep.PLa2CI/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:39:19.000000000 +0100
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.YzJVda/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:40:32.000000000 +0100
++++ /tmp/dpep.YzJVda/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:40:32.000000000 +0100
 @@ -62,12 +62,18 @@
    distribution="unknown"
  fi

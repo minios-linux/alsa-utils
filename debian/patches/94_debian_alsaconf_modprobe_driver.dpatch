@@ -23,10 +23,10 @@ esac
 exit 0
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.fBsYhA/alsa-utils-1.0.8/alsaconf/alsaconf.in
---- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:47:59.000000000 +0100
-+++ /tmp/dpep.fBsYhA/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:48:37.000000000 +0100
-@@ -356,7 +356,7 @@
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.nIqUeQ/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:41:03.000000000 +0100
++++ /tmp/dpep.nIqUeQ/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:41:03.000000000 +0100
+@@ -357,7 +357,7 @@
  
            will prepare the card for playing now.
  
@@ -35,7 +35,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.fBsYhA/alsa-utils-1.
       amixer to raise the default volumes.
       You can change the volume later via a mixer
       program such as alsamixer or gamix.
-@@ -696,7 +696,12 @@
+@@ -713,7 +713,12 @@
        update-modules
      fi
      echo Loading driver...

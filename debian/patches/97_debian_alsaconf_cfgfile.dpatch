@@ -23,10 +23,10 @@ esac
 exit 0
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.GUT4PF/alsa-utils-1.0.7/alsaconf/alsaconf.in
---- alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:28.000000000 +0100
-+++ /tmp/dpep.GUT4PF/alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:29.000000000 +0100
-@@ -165,7 +165,7 @@
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.iOqZeB/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:41:56.000000000 +0100
++++ /tmp/dpep.iOqZeB/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:41:57.000000000 +0100
+@@ -203,7 +203,7 @@
    fi
    cfgfile="/etc/modprobe.conf"
  elif [ "$distribution" = "debian" ]; then

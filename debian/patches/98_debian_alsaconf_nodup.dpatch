@@ -6,10 +6,10 @@
 ## DP: already present in /etc/modutils/alsa-base
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.pFK7E1/alsa-utils-1.0.8/alsaconf/alsaconf.in
---- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-08 11:51:14.000000000 +0100
-+++ /tmp/dpep.pFK7E1/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-08 11:55:31.000000000 +0100
-@@ -633,6 +633,7 @@
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.1qFXz8/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:42:15.000000000 +0100
++++ /tmp/dpep.1qFXz8/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:42:15.000000000 +0100
+@@ -650,6 +650,7 @@
  	    have_alias="yes"
  	fi
      fi
@@ -17,7 +17,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.pFK7E1/alsa-utils-1.
      if [ -z "$have_alias" ]; then
  echo "alias char-major-116 snd
  alias char-major-14 $SOUND_CORE
-@@ -645,21 +646,49 @@
+@@ -662,21 +663,49 @@
      if [ -n "$alsa_device_opts" ]; then
  	echo "options snd $alsa_device_opts" >> $addcfg
      fi

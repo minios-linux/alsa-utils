@@ -23,9 +23,9 @@ esac
 exit 0
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.L2SeU5/alsa-utils-1.0.8/alsaconf/alsaconf.in
---- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:39:06.000000000 +0100
-+++ /tmp/dpep.L2SeU5/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:39:06.000000000 +0100
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.YfAcTT/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:40:15.000000000 +0100
++++ /tmp/dpep.YfAcTT/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:40:15.000000000 +0100
 @@ -104,8 +104,8 @@
  do_legacy_only=0
  use_modinfo_db=0
