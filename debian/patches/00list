@@ -1,0 +1,15 @@
+10_move_asound_state_to_var
+15_amixer_doc_bug271556
+15_alsamixer_doc_space
+15_alsamixer_doc_keycase
+15_alsamixer_doc_mute
+15_arecord_doc_duration
+15_alsaconf_doc_config
+20_alsaconf_lspci
+50_aconnect_betwen
+90_debian_alsaconf_paths
+90_debian_alsaconf_idmode
+90_debian_alsaconf_cfgfile
+90_debian_alsaconf_notouch
+91_debian_alsaconf_noclear
+92_debian_alsaconf_restore

@@ -1,0 +1,72 @@
+#! /bin/sh -e
+## 10_move_asound_state_to_var.dpatch by David B. Harris <dbharris@debian.org>
+##
+## All lines beginning with `## DP:' are a description of the patch.
+## DP: No description.
+
+if [ $# -lt 1 ]; then
+    echo "`basename $0`: script expects -patch|-unpatch as argument" >&2
+    exit 1
+fi
+
+[ -f debian/patches/00patch-opts ] && . debian/patches/00patch-opts
+patch_opts="${patch_opts:--f --no-backup-if-mismatch} ${2:+-d $2}"
+
+case "$1" in
+    -patch) patch -p1 ${patch_opts} < $0;;
+    -unpatch) patch -R -p1 ${patch_opts} < $0;;
+    *)
+        echo "`basename $0`: script expects -patch|-unpatch as argument" >&2
+        exit 1;;
+esac
+
+exit 0
+
+@DPATCH@
+diff -urNad /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsaconf/alsaconf.in alsa-utils-1.0.3/alsaconf/alsaconf.in
+--- /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsaconf/alsaconf.in	2004-02-29 19:58:41.000000000 -0500
++++ alsa-utils-1.0.3/alsaconf/alsaconf.in	2004-02-29 19:59:16.000000000 -0500
+@@ -677,8 +677,8 @@
+ 	  aplay $TESTSOUND
+       fi
+     fi
+-    if [ ! -r /etc/asound.state ]; then
+-	echo "Saving the mixer setup used for this in /etc/asound.state."
++    if [ ! -r /var/lib/alsa/asound.state ]; then
++	echo "Saving the mixer setup used for this in /var/lib/alsa/asound.state."
+ 	$sbindir/alsactl store
+     fi
+     clear
+diff -urNad /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsactl/alsactl.1 alsa-utils-1.0.3/alsactl/alsactl.1
+--- /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsactl/alsactl.1	2004-02-29 19:58:41.000000000 -0500
++++ alsa-utils-1.0.3/alsactl/alsactl.1	2004-02-29 19:58:57.000000000 -0500
+@@ -34,7 +34,7 @@
+ 
+ .TP
+ \fI-f, --file\fP
+-Select the configuration file to use. The default is /etc/asound.state
++Select the configuration file to use. The default is /var/lib/alsa/asound.state
+ 
+ .TP
+ \fI-F, --force\fP
+@@ -50,7 +50,7 @@
+ Print alsactl version number.
+ 
+ .SH FILES
+-\fI/etc/asound.state\fP (or whatever file you specify with the
++\fI/var/lib/alsa/asound.state\fP (or whatever file you specify with the
+ \fB-f\fP flag) is used to store current settings for your
+ soundcards. The settings include all the usual soundcard mixer
+ settings.  More importantly, alsactl is
+diff -urNad /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsactl/alsactl.c alsa-utils-1.0.3/alsactl/alsactl.c
+--- /home/dbharris/source/debian/build/alsa-utils-1.0.3/alsactl/alsactl.c	2004-02-29 19:58:41.000000000 -0500
++++ alsa-utils-1.0.3/alsactl/alsactl.c	2004-02-29 19:58:57.000000000 -0500
+@@ -29,7 +29,7 @@
+ #include <errno.h>
+ #include <alsa/asoundlib.h>
+ 
+-#define SYS_ASOUNDRC "/etc/asound.state"
++#define SYS_ASOUNDRC "/var/lib/alsa/asound.state"
+ 
+ int debugflag = 0;
+ int force_restore = 0;

@@ -1,0 +1,19 @@
+Source: alsa-utils
+Section: sound
+Priority: optional
+Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>
+Uploaders: Jordi Mallach <jordi@debian.org>, Steve Kowalik <stevenk@debian.org>, David B. Harris <dbharris@debian.org>, Thomas Hood <jdthood@aglu.demon.nl>
+Build-Depends: debhelper (>= 4.0.0), libasound2-dev (>= 1.0.1), libncurses5-dev, autotools-dev, dpatch
+Standards-Version: 3.6.1.0
+
+Package: alsa-utils
+Architecture: any
+Depends: ${shlibs:Depends}, dialog | whiptail, modutils (>= 2.3.5-1) | module-init-tools, alsa-base (>= 1.0.4), pciutils (>= 1:2.1.11-4)
+Provides: audio-mixer, alsautils, alsaconf
+Conflicts: alsautils (<< 0.5), alsa-utils-0.5, alsaconf, alsa-base-0.4, alsaconf-0.4
+Replaces: alsautils, alsaconf
+Description: Advanced Linux Sound Architecture (utilities)
+ ALSA is an effort to create a modular sound system for Linux,
+ while maintaining full compatibility with OSS/Lite.
+ .
+ These are the utilities needed to configure and use the ALSA system.

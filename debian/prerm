@@ -1,0 +1,36 @@
+#!/bin/sh -e
+
+set -e
+
+if [ "$1" = "upgrade" ]; then
+    if [ "$#" -ge "2" ]; then
+	OLDVERSION="$2"
+	if dpkg --compare-versions "$OLDVERSION" '<<' '1.0.2-2'; then
+	    if [ -f /var/lib/alsa/asound.state ]; then
+		if [ -f /etc/asound.state ]; then
+		    if ! cmp /var/lib/alsa/asound.state /etc/asound.state; then
+			# /var/lib/alsa/asound.state and /etc/asound.state both exist,
+			# but differ.
+			echo "Warning, /var/lib/alsa/sound.state and /etc/asound.state both exist."
+			echo "Removing /var/lib/alsa/asound.conf. You may wish to run 'alsactl store'"
+			# We do need to remove this file, otherwise we'll have yet
+			# another maintainer script failure [the only reason we're here
+			# is because the upgrade was aborted]
+			rm -f /var/lib/alsa/asound.state
+		    else
+			# /var/lib/alsa/asound.state and /etc/asound.state both exist,
+			# but they're identical - remove /var/lib/alsa/asound.state
+			rm -f /var/lib/alsa/asound.state
+		    fi
+		else
+		    # /var/lib/alsa/asound.state exists, and /etc/asound.state doesn't.
+		    # Put asound.state back in /etc
+		    echo "Moving /var/lib/alsa/asound.state to /etc/asound.state"
+		    mv /var/lib/alsa/asound.state /etc/asound.state
+		fi
+	    fi
+	fi
+    fi
+fi
+
+#DEBHELPER#
