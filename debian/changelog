@@ -1,4 +1,4 @@
-alsa-utils (1.0.8-1~rc1) unstable; urgency=low
+alsa-utils (1.0.8-1) unstable; urgency=low
 
   * New upstream release
     (Closes: #222435 "alsamixer.1: explain the display")
@@ -19,7 +19,7 @@ alsa-utils (1.0.8-1~rc1) unstable; urgency=low
     - Remove /etc/alsa/modprobe-post-install.d from package
       (It is now in alsa-base.)
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Sun, 16 Jan 2005 13:21:35 +0100
+ -- Jordi Mallach <jordi@debian.org>  Mon, 17 Jan 2005 12:10:00 +0100
 
 alsa-utils (1.0.7-2) unstable; urgency=medium
 
