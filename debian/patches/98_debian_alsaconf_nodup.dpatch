@@ -6,9 +6,9 @@
 ## DP: already present in /etc/modutils/alsa-base
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.UNVU30/alsa-utils-1.0.7/alsaconf/alsaconf.in
---- alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:44.000000000 +0100
-+++ /tmp/dpep.UNVU30/alsa-utils-1.0.7/alsaconf/alsaconf.in	2004-12-05 10:42:44.000000000 +0100
+diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.VgjBVT/alsa-utils-1.0.7/alsaconf/alsaconf.in
+--- alsa-utils-1.0.7/alsaconf/alsaconf.in	2005-01-11 23:12:46.000000000 +0100
++++ /tmp/dpep.VgjBVT/alsa-utils-1.0.7/alsaconf/alsaconf.in	2005-01-11 23:15:19.000000000 +0100
 @@ -592,6 +592,7 @@
  	    have_alias="yes"
  	fi
@@ -17,7 +17,7 @@ diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.UNVU30/alsa-utils-1.
      if [ -z "$have_alias" ]; then
  echo "alias char-major-116 snd
  alias char-major-14 $SOUND_CORE
-@@ -604,21 +605,41 @@
+@@ -604,21 +605,43 @@
      if [ -n "$alsa_device_opts" ]; then
  	echo "options snd $alsa_device_opts" >> $addcfg
      fi
@@ -28,6 +28,8 @@ diff -urNad alsa-utils-1.0.7/alsaconf/alsaconf.in /tmp/dpep.UNVU30/alsa-utils-1.
      if [ -n "$CARD_OPTS" ]; then
  	echo "options $CARD_DRIVER $CARD_OPTS" >> $addcfg
      fi
++else
++    echo "options $CARD_DRIVER index=0" >> $addcfg
 +fi
  
      if [ -n "$cfgout" ]; then
