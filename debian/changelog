@@ -1,6 +1,7 @@
 alsa-utils (1.0.6-5) unstable; urgency=high
 
   * Unreleased
+  * Ready for release
   * Thomas Hood: 
     - Update version of alsa-base dependency
     - Tweak Description
