@@ -2,7 +2,7 @@
 ## 90_debian_alsaconf_idmode.dpatch by  <jdthood@yahoo.co.uk>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: No description.
+## DP: Set Debian-specific GID and permissions for ALSA devices.
 
 if [ $# -lt 1 ]; then
     echo "`basename $0`: script expects -patch|-unpatch as argument" >&2

@@ -2,9 +2,7 @@
 ## 90_debian_alsaconf.dpatch by Jordi Mallach <jordi@debian.org>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: Set Debian-specific GID and permissions for ALSA devices.
 ## DP: Use hardcoded paths for lspci and lsmod
-## DP: Write the configuration in the correct location.
 
 
 if [ $# -ne 1 ]; then

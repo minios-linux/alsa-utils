@@ -2,7 +2,8 @@
 ## 92_debian_alsaconf_restore.dpatch by  <jdthood@yahoo.co.uk>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: No description.
+## DP: Write call to modprobe-post-install into
+## DP: module loader configuration file
 
 if [ $# -lt 1 ]; then
     echo "`basename $0`: script expects -patch|-unpatch as argument" >&2

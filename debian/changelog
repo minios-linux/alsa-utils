@@ -2,6 +2,7 @@ alsa-utils (1.0.7-2) unstable; urgency=low
 
   * Thomas Hood
     - debian/patches/
+      + Correct descriptions in patch headers
       + 15_alsaconf_doc_config        Remove obsolete
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Thu,  2 Dec 2004 08:59:49 +0100
