@@ -1,4 +1,4 @@
-alsa-utils (1.0.6-3) unstable; urgency=low
+alsa-utils (1.0.6-3) unstable; urgency=medium
 
   * Thomas Hood: 
     - Add 10_alsaconf_lspci_401.  Anticipates upstream change.
