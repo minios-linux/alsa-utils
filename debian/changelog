@@ -1,11 +1,12 @@
-alsa-utils (1.0.7-3~unreleased1) unstable; urgency=low
+alsa-utils (1.0.7-3~unreleased2) unstable; urgency=low
 
   * Thomas Hood
-    - Eliminate /usr/lib/alsa/modprobe-post-install and Depend on
-      alsa-base >> 1.0.7-2 since version 1.0.7-2 contains references
-      to the latter script, whereas 1.0.7-3 no longer does.
+    - Replace /usr/lib/alsa/modprobe-post-install by a symlink
+      (for backward compatibility) to /lib/alsa/modprobe-post-install
+      and Depend on alsa-base >> 1.0.7-2 which contains the latter
     - debian/patches
-      + 92_debian_alsaconf_restore   Remove
+      + 92_debian_alsaconf_restore      Remove
+      + 92_debian_alsaconf_sound_slot   Add
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Wed,  5 Jan 2005 17:44:39 +0100
 
