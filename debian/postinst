@@ -2,7 +2,7 @@
 set -e
 
 case "$1" in
-configure)
+    configure)
 	# Move asound.state from old location to new location
 	if \
 		[ -f /etc/asound.state ] \
@@ -13,10 +13,11 @@ configure)
 	fi
 	rm -f /etc/asound.state
 	;;
-abort-upgrade|abort-remove|abort-deconfigure)
+    abort-upgrade|abort-remove|abort-deconfigure)
 	# Nothing to do because we didn't take any action in the prerm
+	:
 	;;
-*)
+    *)
 	echo "postinst called with unknown argument \`$1'" >&2
 	exit 1
 	;;
