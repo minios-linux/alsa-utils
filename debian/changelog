@@ -1,6 +1,8 @@
 alsa-utils (1.0.6-5) unstable; urgency=low
 
   * Unreleased
+  * Thomas Hood: 
+    - Update alsa-base dependency version
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Wed, 20 Oct 2004 21:49:54 +0200
 

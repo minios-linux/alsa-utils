@@ -8,7 +8,7 @@ Standards-Version: 3.6.1.0
 
 Package: alsa-utils
 Architecture: any
-Depends: ${shlibs:Depends}, dialog | whiptail, modutils (>= 2.3.5-1) | module-init-tools, alsa-base (>= 1.0.4), pciutils (>= 1:2.1.11-4)
+Depends: ${shlibs:Depends}, dialog | whiptail, modutils (>= 2.3.5-1) | module-init-tools, pciutils (>= 1:2.1.11-4), alsa-base (>= 1.0.6)
 Provides: audio-mixer, alsautils, alsaconf
 Conflicts: alsautils (<< 0.5), alsa-utils-0.5, alsaconf, alsa-base-0.4, alsaconf-0.4
 Replaces: alsautils, alsaconf
