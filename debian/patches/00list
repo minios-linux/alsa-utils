@@ -4,3 +4,4 @@
 91_debian_alsaconf_noclear
 92_debian_alsaconf_restore
 93_debian_alsaconf_rmmod_bl
+94_debian_alsaconf_modprobe_driver
