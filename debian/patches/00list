@@ -1,5 +1,4 @@
 10_move_asound_state_to_var
-15_alsaconf_doc_config
 90_debian_alsaconf_paths
 90_debian_alsaconf_idmode
 91_debian_alsaconf_noclear
