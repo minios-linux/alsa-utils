@@ -1,7 +1,9 @@
-alsa-utils (1.0.7-1~unreleased1) experimental; urgency=low
+alsa-utils (1.0.7-1~unreleased1) unstable; urgency=low
 
-  * Ready for release (yes really!)
-  * Thomas Hood: 
+  * Status: Ready for release
+  * New upstream release
+    - Closes: #219874  "alsamixer: Please make ? a synonym for h"
+  * Thomas Hood
     - Patches:
       + 10_move_asound_state_to_var: repair context
       + 10_alsaconf_lspci_401: remove cuz applied upstream
