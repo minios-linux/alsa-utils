@@ -1,0 +1,24 @@
+#! /bin/sh /usr/share/dpatch/dpatch-run
+## 20_write_tmp_file_safely.dpatch by  <jdthood@yahoo.co.uk>
+##
+## All lines beginning with `## DP:' are a description of the patch.
+## DP: Initialize card database file in /var/tmp/ safely
+
+@DPATCH@
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.LM8CdC/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-09 12:35:32.000000000 +0100
++++ /tmp/dpep.LM8CdC/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-09 13:54:19.000000000 +0100
+@@ -513,8 +513,11 @@
+ 	fi
+     fi
+     if [ $use_modinfo_db = 1 ]; then
+-	xecho "Building card database.."
+-	build_card_db $CARDID_DB
++	if CARDID_DB_TMP="$(mktemp -q ${CARDID_DB}.XXXXXX)" && [ "$CARDID_DB_TMP" ] ; then
++		xecho "Building card database..."
++		mv -f $CARDID_DB_TMP $CARDID_DB
++		build_card_db $CARDID_DB
++	fi
+     fi
+     if [ ! -r $CARDID_DB ]; then
+ 	xecho "No card database is found.."

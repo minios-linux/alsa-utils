@@ -1,4 +1,5 @@
 10_move_asound_state_to_var
+20_write_tmp_file_safely
 90_debian_alsaconf_paths
 90_debian_alsaconf_idmode
 91_debian_alsaconf_noclear
