@@ -1,4 +1,4 @@
-alsa-utils (1.0.7-2~unreleased1) unstable; urgency=medium
+alsa-utils (1.0.7-2~unreleased2) unstable; urgency=medium
 
   * Status: Releasable
   * Upload urgency:
@@ -16,6 +16,8 @@ alsa-utils (1.0.7-2~unreleased1) unstable; urgency=medium
         . Modprobe snd card driver on exit
       + 95_debian_alsaconf_force_stop_driver
         . Invoke initscript force-stop on entrance
+          and remove OSS modules _after_ printing
+          introductory message
       + 96_debian_alsaconf_improve_intro
         . Improve introductory message
       + 97_debian_alsaconf_cfgfile
