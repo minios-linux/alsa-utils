@@ -1,3 +1,15 @@
+alsa-utils (1.0.9rc1-1~alpha1) unstable; urgency=low
+
+  * New upstream release
+  * Thomas Hood
+    - Drop dpatches applied upstream:
+      + 15_alsaconf_fix_opt
+      + 97_debian_alsaconf_cfgfile
+    - Update dpatches:
+      + 20_alsaconf_safe_tmp
+
+ -- Thomas Hood <jdthood@yahoo.co.uk>  Mon, 14 Mar 2005 00:54:22 +0100
+
 alsa-utils (1.0.8-4) unstable; urgency=medium
 
   * Thomas Hood

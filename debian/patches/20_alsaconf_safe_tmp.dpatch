@@ -6,22 +6,22 @@
 ## DP: Always run in modinfo mode
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.8 /tmp/dpep.SLf7QC/alsa-utils-1.0.8/alsaconf/alsaconf.8
---- alsa-utils-1.0.8/alsaconf/alsaconf.8	2005-02-20 16:54:08.000000000 +0100
-+++ /tmp/dpep.SLf7QC/alsa-utils-1.0.8/alsaconf/alsaconf.8	2005-02-20 16:54:18.000000000 +0100
-@@ -33,9 +33,6 @@
+diff -urNad alsa-utils-1.0.9rc1/alsaconf/alsaconf.8 /tmp/dpep.bgzd37/alsa-utils-1.0.9rc1/alsaconf/alsaconf.8
+--- alsa-utils-1.0.9rc1/alsaconf/alsaconf.8	2005-01-20 19:06:10.000000000 +0100
++++ /tmp/dpep.bgzd37/alsa-utils-1.0.9rc1/alsaconf/alsaconf.8	2005-03-15 21:57:56.041126074 +0100
+@@ -54,9 +54,6 @@
  .B \-l, \-\-legacy
  Check only for legacy non-isapnp cards.
  .TP
 -.B \-m, \-\-modinfo
 -Read module descriptions instead of reading a card database.
 -.TP
- .B \-s, \-\-sound\-wav\-file
- Use the specified wav file as a test sound.
+ .B \-P, \-\-listprobe
+ List the supported legacy card modules.
  .TP
-diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.SLf7QC/alsa-utils-1.0.8/alsaconf/alsaconf.in
---- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-20 16:54:17.000000000 +0100
-+++ /tmp/dpep.SLf7QC/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-20 16:54:42.000000000 +0100
+diff -urNad alsa-utils-1.0.9rc1/alsaconf/alsaconf.in /tmp/dpep.bgzd37/alsa-utils-1.0.9rc1/alsaconf/alsaconf.in
+--- alsa-utils-1.0.9rc1/alsaconf/alsaconf.in	2005-02-22 18:06:59.000000000 +0100
++++ /tmp/dpep.bgzd37/alsa-utils-1.0.9rc1/alsaconf/alsaconf.in	2005-03-15 21:56:47.386118264 +0100
 @@ -74,7 +74,6 @@
      echo "  version $version"
      xecho "usage: alsaconf [options]
@@ -30,7 +30,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.SLf7QC/alsa-utils-1.
    -s|--sound wav-file
                   use the specified wav file as a test sound
    -u|--uid uid   set the uid for the ALSA devices (default = 0) [obsoleted]
-@@ -112,8 +111,9 @@
+@@ -111,8 +110,9 @@
      case "$1" in
      -l|--legacy)
  	do_legacy_only=1; shift ;;
@@ -42,7 +42,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.SLf7QC/alsa-utils-1.
      -s|--sound)
  	TESTSOUND=$2; shift 2;;
      -h|--help)
-@@ -398,10 +398,15 @@
+@@ -397,10 +397,15 @@
      killall -9 aplay arecord >/dev/null 2>&1
      /sbin/modprobe -r isapnp >/dev/null 2>&1
      /sbin/modprobe -r isa-pnp >/dev/null 2>&1
@@ -59,7 +59,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.SLf7QC/alsa-utils-1.
  TMP=`mktemp -q /tmp/alsaconf.XXXXXX`
  if [ $? -ne 0 ]; then
  	xecho "Can't create temp file, exiting..."
-@@ -503,6 +508,16 @@
+@@ -502,6 +507,16 @@
      else
  	echo -n >"$DUMP"
      fi
@@ -76,7 +76,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.SLf7QC/alsa-utils-1.
      CARDID_DB=/var/tmp/alsaconf.cards
      if [ ! -r $CARDID_DB ]; then
          use_modinfo_db=1
-@@ -520,6 +535,7 @@
+@@ -519,6 +534,7 @@
  	xecho "No card database is found.."
  	exit 1
      fi

@@ -1,5 +1,4 @@
 10_move_asound_state_to_var
-15_alsaconf_fix_opt
 20_alsaconf_safe_tmp
 90_debian_alsaconf_paths
 90_debian_alsaconf_idmode
@@ -7,5 +6,4 @@
 94_debian_alsaconf_modprobe_driver
 95_debian_alsaconf_unload_modules
 96_debian_alsaconf_improve_intro
-97_debian_alsaconf_cfgfile
 98_debian_alsaconf_nodup
