@@ -1,7 +1,9 @@
 alsa-utils (1.0.7-2~unreleased1) unstable; urgency=medium
 
   * Status: Releasable
-  * Upload urgency: low
+  * Upload urgency:
+    - The changes made to alsaconf since 1.0.7-1 need to make
+      it into sarge.
   * Thomas Hood
     - Correct descriptions in patch headers
     - Remove obsolete debian/patches/*
