@@ -1,4 +1,4 @@
-alsa-utils (1.0.8-3~alpha1) unstable; urgency=medium
+alsa-utils (1.0.8-3~alpha1) unstable; urgency=low
 
   * Thomas Hood
     - 20_alsaconf_safe_tmp:
