@@ -25,6 +25,15 @@ exit 0
 @DPATCH@
 --- alsa-utils/alsaconf/alsaconf.in_ORIG	2004-12-02 14:24:51.000000000 +0100
 +++ alsa-utils/alsaconf/alsaconf.in	2004-12-02 14:25:20.000000000 +0100
+@@ -319,7 +319,7 @@
+ 
+           will prepare the card for playing now.
+ 
+-     Now I'll run '`basename $rcalsasound` start', then I'll use
++     Now I will load the ALSA sound drivers and use
+      amixer to raise the default volumes.
+      You can change the volume later via a mixer
+      program such as alsamixer or gamix.
 @@ -666,7 +666,7 @@
        update-modules
      fi
