@@ -2,7 +2,7 @@
 ## 97_debian_alsaconf_cfgfile.dpatch by Thomas Hood <jdthood@yahoo.co.uk>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: Change configuration file for Linux 2.4
+## DP: Change configuration file for Linux 2.4 to /etc/modutils/sound
 
 if [ $# -lt 1 ]; then
     echo "`basename $0`: script expects -patch|-unpatch as argument" >&2

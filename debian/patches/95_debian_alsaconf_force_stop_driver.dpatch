@@ -2,7 +2,7 @@
 ## 95_debian_alsaconf_force_stop_driver.dpatch by Thomas Hood <jdthood@yahoo.co.uk>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: Run initscript force-stop rather than stop
+## DP: Run initscript force-stop method rather than stop
 ## DP: and do it after the intro rather than before
 
 if [ $# -lt 1 ]; then

@@ -2,7 +2,7 @@
 ## 10_move_asound_state_to_var.dpatch by David B. Harris <dbharris@debian.org>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: No description.
+## DP: Move asound.state location to /var/lib/alsa/
 
 if [ $# -lt 1 ]; then
     echo "`basename $0`: script expects -patch|-unpatch as argument" >&2

@@ -2,7 +2,7 @@
 ## 30_debian_alsaconf_noclear.dpatch by  <jdthood@yahoo.co.uk>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: Don't clear the screen.  Let the user see error messages.
+## DP: Don't clear the screen. (Let the user see error messages.)
 
 if [ $# -lt 1 ]; then
     echo "`basename $0`: script expects -patch|-unpatch as argument" >&2

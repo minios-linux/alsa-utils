@@ -2,7 +2,7 @@
 ## 94_debian_alsaconf_modprobe_driver.dpatch by Thomas Hood <jdthood@yahoo.co.uk>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: modprobe module before finishing
+## DP: modprobe sound card module before finishing
 
 if [ $# -lt 1 ]; then
     echo "`basename $0`: script expects -patch|-unpatch as argument" >&2

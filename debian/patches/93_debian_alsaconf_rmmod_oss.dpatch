@@ -2,7 +2,7 @@
 ## 93_debian_alsaconf_rmmod_bl.dpatch by Thomas Hood <jdthood@yahoo.co.uk>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: rmmod OSS modules before beginning
+## DP: Start by rmmod'ing OSS modules
 
 if [ $# -lt 1 ]; then
     echo "`basename $0`: script expects -patch|-unpatch as argument" >&2
