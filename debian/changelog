@@ -4,8 +4,6 @@ alsa-utils (1.0.8-2) unstable; urgency=medium
     - Depend on alsa-utils >= 1.0.8-4 so that alsaconf can safely
       run the initscript force-unload method
     - alsaconf:
-      + 20_write_tmp_file_safely.dpatch:
-        . Add  (Closes: #294128)
       + 95_debian_alsaconf_unload_modules.dpatch:
         . Run force-unload initscript method, not force-stop, which
           was removed  (Closes: #294112)
