@@ -1,4 +1,3 @@
-etc/alsa/modprobe-post-install.d
 usr/lib/alsa
 usr/share/alsa-base
 usr/sbin
