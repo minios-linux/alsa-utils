@@ -1,6 +1,8 @@
 alsa-utils (1.0.9rc1-1~alpha2) unstable; urgency=low
 
   * New upstream release
+    - Closes: #299458 "alsamixer, amixer cannot control Capture Volume
+                       and Capture Switch on azx"
   * Thomas Hood
     - Drop dpatches applied upstream:
       + 15_alsaconf_fix_opt
