@@ -1,7 +1,7 @@
 alsa-utils (1.0.8-2) unstable; urgency=medium
 
   * Thomas Hood
-    - Depend on alsa-utils >= 1.0.8-4 so that alsaconf can run the
+    - Depend on alsa-base >= 1.0.8-4 so that alsaconf can run the
       initscript force-unload method
     - alsaconf:
       + 95_debian_alsaconf_unload_modules.dpatch:
