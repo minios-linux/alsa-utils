@@ -67,8 +67,10 @@ binary-arch: build install
 	dh_link
 	dh_installdocs
 	dh_installman debian/speaker-test.1
-	mv debian/alsa-utils/usr/share/doc/alsa-utils/patch-stamp debian/alsa-utils/usr/share/doc/alsa-utils/PATCHES
-	cp alsamixer/README debian/alsa-utils/usr/share/doc/alsa-utils/README.alsamixer
+	mv debian/alsa-utils/usr/share/doc/alsa-utils/patch-stamp \
+		debian/alsa-utils/usr/share/doc/alsa-utils/PATCHES.Debian
+	cp alsamixer/README \
+		debian/alsa-utils/usr/share/doc/alsa-utils/README.alsamixer
 	dh_installchangelogs
 	dh_installmenu
 	dh_strip
