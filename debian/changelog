@@ -1,3 +1,11 @@
+alsa-utils (1.0.8-4~alpha1) unstable; urgency=low
+
+  * Thomas Hood
+    - 20_alsaconf_safe_tmp:
+      + Don't mention --modinfo in usage
+
+ -- Thomas Hood <jdthood@yahoo.co.uk>  Sun, 20 Feb 2005 19:27:14 +0100
+
 alsa-utils (1.0.8-3) unstable; urgency=low
 
   * Thomas Hood
