@@ -1,4 +1,4 @@
-alsa-utils (1.0.7-3) unstable; urgency=low
+alsa-utils (1.0.7-3~unreleased1) unstable; urgency=low
 
   * Thomas Hood
     - Eliminate /usr/lib/alsa/modprobe-post-install and Depend on
