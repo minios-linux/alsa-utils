@@ -6,19 +6,19 @@ alsa-utils (1.0.7-1~unreleased2) unstable; urgency=low
   * Thomas Hood
     - Patches:
       + 10_move_asound_state_to_var   Update
-      + 10_alsaconf_lspci_401         Remove
-      + 15_amixer_doc_bug271556       Remove
-      + 15_alsamixer_doc_space        Remove
-      + 15_alsamixer_doc_keycase      Remove
-      + 15_alsamixer_doc_mute         Remove
-      + 15_arecord_doc_duration       Remove
+      + 10_alsaconf_lspci_401         Remove obsolete
+      + 15_amixer_doc_bug271556       Remove obsolete
+      + 15_alsamixer_doc_space        Remove obsolete
+      + 15_alsamixer_doc_keycase      Remove obsolete
+      + 15_alsamixer_doc_mute         Remove obsolete
+      + 15_arecord_doc_duration       Remove obsolete
       + 15_alsaconf_doc_config        Leave
-      + 20_alsaconf_lspci             Remove
-      + 50_aconnect_betwen            Remove
+      + 20_alsaconf_lspci             Remove obsolete
+      + 50_aconnect_betwen            Remove obsolete
       + 90_debian_alsaconf_paths      Leave
       + 90_debian_alsaconf_idmode     Leave
-      + 90_debian_alsaconf_cfgfile    Remove
-      + 90_debian_alsaconf_notouch    Remove
+      + 90_debian_alsaconf_cfgfile    Remove obsolete
+      + 90_debian_alsaconf_notouch    Remove obsolete
       + 91_debian_alsaconf_noclear    Leave
       + 92_debian_alsaconf_restore    Leave
     - debian/postinst, prerm, postrm:
