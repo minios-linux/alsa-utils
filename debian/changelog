@@ -10,6 +10,7 @@ alsa-utils (1.0.8+1.0.9rc2-1~alpha1) experimental; urgency=low
     - Update dpatches:
       + 20_alsaconf_safe_tmp
       + 98_debian_alsaconf_nodup
+        . Don't omit card options for legacy cards
     - Don't ship obsolete upstream changelog.
       Please see the upstream changelog in alsa-base instead.
 

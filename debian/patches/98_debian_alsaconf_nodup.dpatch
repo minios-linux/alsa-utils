@@ -24,7 +24,7 @@ diff -urNad alsa-utils-1.0.8+1.0.9rc2/alsaconf/alsaconf.in /tmp/dpep.CMl3CX/alsa
 +else
 +    # For Debian
 +    echo "alias snd-card-0 $CARD_DRIVER
-+options $CARD_DRIVER index=0" >> $addcfg
++options $CARD_DRIVER index=0${CARD_OPTS:+ $CARD_OPTS}" >> $addcfg
 +fi
  
      if [ -n "$cfgout" ]; then
