@@ -3,14 +3,16 @@
 
 udev_is_active()
 {
-	# The udev maintainer, Marco d'Itri, says in #273436 that
-	# "test -e /dev/.udev.tdb" is the right way to tell whether
-	# or not udev is in use.
-	test -e /dev/.udev.tdb
+	# The udev maintainer, Marco d'Itri, says in #273436 that the
+	# right way to tell whether udev is in use is to do:
+	#               test -e /dev/.udev.tdb
+	# However, as of udev 046, the database is in /dev/.udevdb/
+	# so we test for that too
+	test -e /dev/.udev.tdb || test -d /dev/.udevdb
 }
 
 if udev_is_active ; then
-	# Stuff needs to be done in a udev hook script instead
+	# Stuff is done in a /etc/dev.d/ script instead
 	exit 0
 fi
 

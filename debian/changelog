@@ -2,7 +2,7 @@ alsa-utils (1.0.7-1~unreleased1) experimental; urgency=low
 
   * Ready for release (yes really!)
   * Thomas Hood: 
-    - Checked patches:
+    - Patches:
       + 10_move_asound_state_to_var: repair context
       + 10_alsaconf_lspci_401: remove cuz applied upstream
       + 15_amixer_doc_bug271556: remove cuz applied upstream
@@ -24,6 +24,8 @@ alsa-utils (1.0.7-1~unreleased1) experimental; urgency=low
     - debian/control:
       + Depend on alsa-base >= 1.0.6a
       + Tweak Description
+    - /usr/lib/alsa/modprobe-post-install:
+      + udev is active if /dev/.udevdb/ exists
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Wed, 20 Oct 2004 21:49:54 +0200
 
