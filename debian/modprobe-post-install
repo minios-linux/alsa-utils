@@ -1,2 +1,19 @@
 #!/bin/sh
+# modprobe post-install script for alsa
+
+udev_is_active()
+{
+	[ -x /sbin/udev ] || return 1
+	[ -r /etc/udev/udev.conf ] || return 1
+	. /etc/udev/udev.conf || return 1
+	[ "$udev_db" ] || return 1
+	[ -e "$udev_db" ] || return 1
+	return 0
+}
+
+if udev_is_active ; then
+	# Stuff needs to be done in a udev hook script instead
+	exit 0
+fi
+
 alsactl restore
