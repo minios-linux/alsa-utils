@@ -8,6 +8,8 @@ alsa-utils (1.0.8-1~rc1) unstable; urgency=low
     (Closes: #286194 "alsamixer: add command-line control of startup mode")
   * Thomas Hood
     - Update 10_move_asound_state_to_var.dpatch (context)
+    - debian/control
+      + Build-Depends: libasound2-dev (>= 1.0.8)
     - Replace /usr/lib/alsa/modprobe-post-install by a symlink
       (for backward compatibility) to /lib/alsa/modprobe-post-install
       and Depend on alsa-base >> 1.0.7-2 which contains the latter
