@@ -1,8 +1,9 @@
-alsa-utils (1.0.8-3~alpha1) unstable; urgency=low
+alsa-utils (1.0.8-3) unstable; urgency=low
 
   * Thomas Hood
     - 20_alsaconf_safe_tmp:
-      Generate card database temporary file safely  (Closes: #294128)
+      Generate card database temporary file safely and only run in
+      "modinfo" mode  (Closes: #294128)
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Tue, 15 Feb 2005 21:22:00 +0100
 
