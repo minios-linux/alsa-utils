@@ -10,15 +10,15 @@ alsa-utils (1.0.7-1~unreleased1) experimental; urgency=low
       + 15_alsamixer_doc_keycase: remove cuz applied upstream
       + 15_alsamixer_doc_mute: remove cuz applied upstream
       + 15_arecord_doc_duration: remove cuz applied upstream
-      + 15_alsaconf_doc_config: still needed
+      + 15_alsaconf_doc_config: leave as-is
       + 20_alsaconf_lspci: remove cuz applied upstream
       + 50_aconnect_betwen: remove cuz applied upstream
-      + 90_debian_alsaconf_paths: still needed
-      + 90_debian_alsaconf_idmode: still needed
+      + 90_debian_alsaconf_paths: leave as-is
+      + 90_debian_alsaconf_idmode: leave as-is
       + 90_debian_alsaconf_cfgfile: remove cuz applied upstream
       + 90_debian_alsaconf_notouch: remove cuz applied upstream
-      + 91_debian_alsaconf_noclear: still needed
-      + 92_debian_alsaconf_restore: still needed
+      + 91_debian_alsaconf_noclear: leave as-is
+      + 92_debian_alsaconf_restore: leave as-is
     - debian/postinst, prerm, postrm:
       + Eliminate unnecessarily complex asound.state moving code
     - debian/control:
