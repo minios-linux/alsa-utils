@@ -1,4 +1,4 @@
-alsa-utils (1.0.9rc1-1~alpha1) unstable; urgency=low
+alsa-utils (1.0.9rc1-1~alpha2) unstable; urgency=low
 
   * New upstream release
   * Thomas Hood
@@ -7,6 +7,8 @@ alsa-utils (1.0.9rc1-1~alpha1) unstable; urgency=low
       + 97_debian_alsaconf_cfgfile
     - Update dpatches:
       + 20_alsaconf_safe_tmp
+    - Don't ship obsolete upstream changelog.
+      Please see the upstream changelog in alsa-base instead.
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Mon, 14 Mar 2005 00:54:22 +0100
 
