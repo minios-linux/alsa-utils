@@ -1,0 +1,36 @@
+#! /bin/sh -e
+## 95_debian_alsaconf_force_stop_driver.dpatch by Thomas Hood <jdthood@yahoo.co.uk>
+##
+## All lines beginning with `## DP:' are a description of the patch.
+## DP: Run initscript force-stop rather than stop
+
+if [ $# -lt 1 ]; then
+    echo "`basename $0`: script expects -patch|-unpatch as argument" >&2
+    exit 1
+fi
+
+[ -f debian/patches/00patch-opts ] && . debian/patches/00patch-opts
+patch_opts="${patch_opts:--f --no-backup-if-mismatch} ${2:+-d $2}"
+
+case "$1" in
+    -patch) patch -p1 ${patch_opts} < $0;;
+    -unpatch) patch -R -p1 ${patch_opts} < $0;;
+    *)
+        echo "`basename $0`: script expects -patch|-unpatch as argument" >&2
+        exit 1;;
+esac
+
+exit 0
+
+@DPATCH@
+--- alsa-utils/alsaconf/alsaconf.in_ORIG	2004-12-02 15:25:45.000000000 +0100
++++ alsa-utils/alsaconf/alsaconf.in	2004-12-02 15:30:35.000000000 +0100
+@@ -366,7 +366,7 @@
+     
+ # MAIN
+ if [ -d /proc/asound ]; then
+-  $rcalsasound stop >/dev/null 2>&1
++  $rcalsasound force-stop >/dev/null 2>&1
+   /sbin/rmmod dmasound dmasound_awacs 2>/dev/null
+ fi
+ 

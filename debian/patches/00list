@@ -5,3 +5,5 @@
 92_debian_alsaconf_restore
 93_debian_alsaconf_rmmod_bl
 94_debian_alsaconf_modprobe_driver
+95_debian_alsaconf_force_stop_driver
+96_debian_alsaconf_improve_intro
