@@ -1,4 +1,4 @@
-alsa-utils (1.0.9rc1-1~alpha2) unstable; urgency=low
+alsa-utils (1.0.9rc1-1~alpha3) experimental; urgency=low
 
   * New upstream release
     - Closes: #299458 "alsamixer, amixer cannot control Capture Volume
