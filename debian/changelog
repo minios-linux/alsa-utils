@@ -1,9 +1,5 @@
-alsa-utils (1.0.7-2~unreleased2) unstable; urgency=medium
+alsa-utils (1.0.7-2) unstable; urgency=medium
 
-  * Status: Releasable
-  * Upload urgency: medium
-    - The changes made to alsaconf since 1.0.7-1 need to make
-      it into sarge.
   * Thomas Hood
     - Correct descriptions in patch headers
     - debian/control
@@ -30,7 +26,7 @@ alsa-utils (1.0.7-2~unreleased2) unstable; urgency=medium
     - debian/watch: update
     - debian/postrm: Delete /etc/mod(probe.d|utils)/sound on purge
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Thu,  2 Dec 2004 08:59:49 +0100
+ -- Jordi Mallach <jordi@debian.org>  Thu,  9 Dec 2004 13:08:32 +0100
 
 alsa-utils (1.0.7-1) unstable; urgency=low
 
