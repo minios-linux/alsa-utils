@@ -1,4 +1,4 @@
-alsa-utils (1.0.9rc1-1~alpha3) experimental; urgency=low
+alsa-utils (1.0.8+1.0.9rc2-1~alpha1) experimental; urgency=low
 
   * New upstream release
     - Closes: #299458 "alsamixer, amixer cannot control Capture Volume
@@ -9,6 +9,7 @@ alsa-utils (1.0.9rc1-1~alpha3) experimental; urgency=low
       + 97_debian_alsaconf_cfgfile
     - Update dpatches:
       + 20_alsaconf_safe_tmp
+      + 98_debian_alsaconf_nodup
     - Don't ship obsolete upstream changelog.
       Please see the upstream changelog in alsa-base instead.
 
