@@ -1,0 +1,52 @@
+#! /bin/sh /usr/share/dpatch/dpatch-run
+## 20_alsaconf_safe_tmp.dpatch by  <jdthood@yahoo.co.uk>
+##
+## All lines beginning with `## DP:' are a description of the patch.
+## DP: Create alsaconf.cards temporary file safely
+
+@DPATCH@
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.4gMRJd/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-15 21:06:11.000000000 +0100
++++ /tmp/dpep.4gMRJd/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-15 21:15:23.000000000 +0100
+@@ -398,10 +398,15 @@
+     killall -9 aplay arecord >/dev/null 2>&1
+     /sbin/modprobe -r isapnp >/dev/null 2>&1
+     /sbin/modprobe -r isa-pnp >/dev/null 2>&1
+-    rm -f "$TMP" "$addcfg" "$FOUND" "$DUMP"
++    rm -f "$CARDID_DB" "$TMP" "$addcfg" "$FOUND" "$DUMP"
+ }
+ trap cleanup 0 
+ 
++CARDID_DB=`mktemp -q /tmp/alsaconf.cards.XXXXXX`
++if [ $? -ne 0 ]; then
++	xecho "Can't create temp file, exiting..."
++        exit 1
++fi
+ TMP=`mktemp -q /tmp/alsaconf.XXXXXX`
+ if [ $? -ne 0 ]; then
+ 	xecho "Can't create temp file, exiting..."
+@@ -503,6 +508,16 @@
+     else
+ 	echo -n >"$DUMP"
+     fi
++if true; then
++    # Debian code
++    # CARDID_DB was set earlier
++    xecho "Building card database..."
++    build_card_db $CARDID_DB
++    if [ ! -s $CARDID_DB ]; then
++	xecho "No card database. Aborting."
++	exit 1
++    fi
++else
+     CARDID_DB=/var/tmp/alsaconf.cards
+     if [ ! -r $CARDID_DB ]; then
+         use_modinfo_db=1
+@@ -520,6 +535,7 @@
+ 	xecho "No card database is found.."
+ 	exit 1
+     fi
++fi
+     ncards=`grep '^snd-.*\.o$' $CARDID_DB | wc -w`
+ 
+     msg=$(gettext "Searching sound cards")

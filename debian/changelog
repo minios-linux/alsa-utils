@@ -1,3 +1,11 @@
+alsa-utils (1.0.8-3~alpha1) unstable; urgency=medium
+
+  * Thomas Hood
+    - 20_alsaconf_safe_tmp:
+      Generate card database temporary file safely  (Closes: #294128)
+
+ -- Thomas Hood <jdthood@yahoo.co.uk>  Tue, 15 Feb 2005 21:22:00 +0100
+
 alsa-utils (1.0.8-2) unstable; urgency=medium
 
   * Thomas Hood
