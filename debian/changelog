@@ -1,4 +1,4 @@
-alsa-utils (1.0.7-3~unreleased2) unstable; urgency=low
+alsa-utils (1.0.7-3~unreleased3) unstable; urgency=low
 
   * Status: releasable along with alsa-driver 1.0.7-3
   * Thomas Hood
@@ -7,7 +7,6 @@ alsa-utils (1.0.7-3~unreleased2) unstable; urgency=low
       and Depend on alsa-base >> 1.0.7-2 which contains the latter
     - debian/patches
       + 92_debian_alsaconf_restore      Remove
-      + 92_debian_alsaconf_sound_slot   Add
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Wed,  5 Jan 2005 17:44:39 +0100
 
