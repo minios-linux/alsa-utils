@@ -4,7 +4,7 @@ alsa-utils (1.0.7-1~unreleased2) unstable; urgency=low
   * New upstream release
     - Closes: #219874  "alsamixer: Please make ? a synonym for h"
   * Thomas Hood
-    - Patches:
+    - debian/patches/
       + 10_move_asound_state_to_var   Update
       + 10_alsaconf_lspci_401         Remove obsolete
       + 15_amixer_doc_bug271556       Remove obsolete
