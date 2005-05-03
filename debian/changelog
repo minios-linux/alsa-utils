@@ -1,8 +1,9 @@
-alsa-utils (1.0.8+1.0.9rc2-1~alpha1) experimental; urgency=low
+alsa-utils (1.0.8+1.0.9rc3-1~beta1) experimental; urgency=low
 
   * New upstream release
     - Closes: #299458 "alsamixer, amixer cannot control Capture Volume
                        and Capture Switch on azx"
+    - Closes: #302147 "man page typos"
   * Thomas Hood
     - Drop dpatches applied upstream:
       + 15_alsaconf_fix_opt
