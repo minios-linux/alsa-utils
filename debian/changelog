@@ -1,3 +1,11 @@
+alsa-utils (1.0.9-1) experimental; urgency=low
+
+  * New upstream release.
+  * Jordi Mallach:
+    - debian/control: bump libasound2-dev requirement to 1.0.9.
+
+ -- Jordi Mallach <jordi@debian.org>  Sat, 28 May 2005 01:07:21 +0200
+
 alsa-utils (1.0.8+1.0.9rc3-1) experimental; urgency=low
 
   * New upstream release
