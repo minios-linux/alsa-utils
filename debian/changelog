@@ -1,4 +1,4 @@
-alsa-utils (1.0.9-1) experimental; urgency=low
+alsa-utils (1.0.9-1~beta1) experimental; urgency=low
 
   * New upstream release.
   * Jordi Mallach:
