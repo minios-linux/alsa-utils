@@ -23,9 +23,9 @@ esac
 exit 0
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.ztWGUs/alsa-utils-1.0.8/alsaconf/alsaconf.in
---- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:38:42.000000000 +0100
-+++ /tmp/dpep.ztWGUs/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-01-16 13:38:44.000000000 +0100
+diff -urNad alsa-utils-1.0.9a/alsaconf/alsaconf.in /tmp/foo/alsa-utils-1.0.9a/alsaconf/alsaconf.in
+--- alsa-utils-1.0.9a/alsaconf/alsaconf.in	2005-03-24 09:24:52.000000000 +0100
++++ /tmp/foo/alsa-utils-1.0.9a/alsaconf/alsaconf.in	2005-06-03 16:01:48.000000000 +0200
 @@ -705,8 +705,8 @@
  	  aplay -N $TESTSOUND
        fi
@@ -37,19 +37,31 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.ztWGUs/alsa-utils-1.
  	$sbindir/alsactl store
      fi
      clear
-diff -urNad alsa-utils-1.0.8/alsactl/alsactl.1 /tmp/dpep.ztWGUs/alsa-utils-1.0.8/alsactl/alsactl.1
---- alsa-utils-1.0.8/alsactl/alsactl.1	2005-01-16 13:38:42.000000000 +0100
-+++ /tmp/dpep.ztWGUs/alsa-utils-1.0.8/alsactl/alsactl.1	2005-01-16 13:38:44.000000000 +0100
-@@ -34,7 +34,7 @@
+diff -urNad alsa-utils-1.0.9a/alsactl/alsactl.c /tmp/foo/alsa-utils-1.0.9a/alsactl/alsactl.c
+--- alsa-utils-1.0.9a/alsactl/alsactl.c	2005-06-03 16:02:46.000000000 +0200
++++ /tmp/foo/alsa-utils-1.0.9a/alsactl/alsactl.c	2005-06-03 16:02:14.000000000 +0200
+@@ -30,7 +30,7 @@
+ #include <alsa/asoundlib.h>
+ #include "alsactl.h"
+ 
+-#define SYS_ASOUNDRC "/etc/asound.state"
++#define SYS_ASOUNDRC "/var/lib/alsa/asound.state"
+ #define SYS_ASOUNDNAMES "/etc/asound.names"
+ 
+ int debugflag = 0;
+diff -urNad alsa-utils-1.0.9a/alsactl/alsactl.1 /tmp/foo/alsa-utils-1.0.9a/alsactl/alsactl.1
+--- alsa-utils-1.0.9a/alsactl/alsactl.1	2005-05-10 12:55:24.000000000 +0200
++++ /tmp/foo/alsa-utils-1.0.9a/alsactl/alsactl.1	2005-06-03 16:03:14.000000000 +0200
+@@ -39,7 +39,7 @@
  
  .TP
  \fI\-f, \-\-file\fP
--Select the configuration file to use. The default is /etc/asound.state
-+Select the configuration file to use. The default is /var/lib/alsa/asound.state
+-Select the configuration file to use. The default is /etc/asound.state or
++Select the configuration file to use. The default is /var/lib/alsa/asound.state or
+ /etc/asound.names (for the \fInames\fP command).
  
  .TP
- \fI\-F, \-\-force\fP
-@@ -50,7 +50,7 @@
+@@ -56,7 +56,7 @@
  Print alsactl version number.
  
  .SH FILES
@@ -58,15 +70,3 @@ diff -urNad alsa-utils-1.0.8/alsactl/alsactl.1 /tmp/dpep.ztWGUs/alsa-utils-1.0.8
  \fB\-f\fP flag) is used to store current settings for your
  soundcards. The settings include all the usual soundcard mixer
  settings.  More importantly, alsactl is
-diff -urNad alsa-utils-1.0.8/alsactl/alsactl.c /tmp/dpep.ztWGUs/alsa-utils-1.0.8/alsactl/alsactl.c
---- alsa-utils-1.0.8/alsactl/alsactl.c	2005-01-16 13:38:42.000000000 +0100
-+++ /tmp/dpep.ztWGUs/alsa-utils-1.0.8/alsactl/alsactl.c	2005-01-16 13:38:44.000000000 +0100
-@@ -29,7 +29,7 @@
- #include <errno.h>
- #include <alsa/asoundlib.h>
- 
--#define SYS_ASOUNDRC "/etc/asound.state"
-+#define SYS_ASOUNDRC "/var/lib/alsa/asound.state"
- 
- int debugflag = 0;
- int force_restore = 0;
