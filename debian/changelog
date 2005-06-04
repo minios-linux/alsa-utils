@@ -1,6 +1,8 @@
-alsa-utils (1.0.9a-1~beta2) unstable; urgency=low
+alsa-utils (1.0.9a-1~beta3) unstable; urgency=low
 
   * New upstream release
+    - Fix segfault on the device without capture controls when the
+      view is changed to capture mode  (Closes: #308090)
   * Thomas Hood:
     - Fix dpatch 10_move_asound_state_to_var
   * Jordi Mallach:
