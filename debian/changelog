@@ -1,6 +1,6 @@
 alsa-utils (1.0.9a-1~beta2) unstable; urgency=low
 
-  * New upstream release.
+  * New upstream release
   * Thomas Hood:
     - Fix dpatch 10_move_asound_state_to_var
   * Jordi Mallach:
