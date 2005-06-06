@@ -1,6 +1,7 @@
 alsa-utils (1.0.9a-2) unstable; urgency=low
 
-  * Supply upstream's speaker-test.1 rather than our own
+  * Thomas Hood
+    - Supply upstream's speaker-test.1 rather than our own
 
  -- Thomas Hood <jdthood@aglu.demon.nl>  Mon,  6 Jun 2005 10:47:01 +0200
 
