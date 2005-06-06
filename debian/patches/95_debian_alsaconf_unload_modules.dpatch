@@ -1,5 +1,6 @@
-#! /bin/sh -e
-## 95_debian_alsaconf_unload_modules.dpatch by Thomas Hood <jdthood@yahoo.co.uk>
+#!/bin/sh -e
+##
+## 95_debian_alsaconf_unload_modules.dpatch by Thomas Hood
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
 ## DP: Run initscript force-unload method rather than stop

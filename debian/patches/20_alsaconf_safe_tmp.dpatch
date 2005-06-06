@@ -1,5 +1,6 @@
-#! /bin/sh /usr/share/dpatch/dpatch-run
-## 20_alsaconf_safe_tmp.dpatch by  <jdthood@yahoo.co.uk>
+#!/bin/sh /usr/share/dpatch/dpatch-run
+##
+## 20_alsaconf_safe_tmp.dpatch by Thomas Hood
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
 ## DP: Create alsaconf.cards temporary file safely

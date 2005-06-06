@@ -1,5 +1,6 @@
-#! /bin/sh -e
-## 94_debian_alsaconf_modprobe_driver.dpatch by Thomas Hood <jdthood@yahoo.co.uk>
+#!/bin/sh -e
+##
+## 94_debian_alsaconf_modprobe_driver.dpatch by Thomas Hood
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
 ## DP: modprobe sound card module before finishing

@@ -1,5 +1,6 @@
-#! /bin/sh -e
-## 10_move_asound_state_to_var.dpatch by David B. Harris <dbharris@debian.org>
+#!/bin/sh -e
+##
+## 10_move_asound_state_to_var.dpatch by David B. Harris
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
 ## DP: Move asound.state location to /var/lib/alsa/

@@ -1,5 +1,6 @@
 #!/bin/sh -e
-## 90_debian_alsaconf.dpatch by Thomas Hood <jdthood@yahoo.co.uk>
+##
+## 90_debian_alsaconf.dpatch by Thomas Hood
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
 ## DP: Don't precompute paths for lspci and lsmod

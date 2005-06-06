@@ -1,5 +1,6 @@
-#! /bin/sh -e
-## 90_debian_alsaconf_idmode.dpatch by  <jdthood@yahoo.co.uk>
+#!/bin/sh -e
+##
+## 90_debian_alsaconf_idmode.dpatch by Thomas Hood
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
 ## DP: Use Debian-specified GID and mode for ALSA devices.

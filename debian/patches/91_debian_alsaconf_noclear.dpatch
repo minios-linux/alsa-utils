@@ -1,5 +1,6 @@
-#! /bin/sh -e
-## 91_debian_alsaconf_noclear.dpatch by  <jdthood@yahoo.co.uk>
+#!/bin/sh -e
+##
+## 91_debian_alsaconf_noclear.dpatch by Thomas Hood
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
 ## DP: Don't clear the screen. (Let the user see error messages.)
