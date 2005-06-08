@@ -6,7 +6,7 @@ alsa-utils (1.0.9a-2) unstable; urgency=low
     - Add 99_debian_alsaconf_modprobe_ignoreinstall.dpatch
       (Closes: #306177)
 
- -- Thomas Hood <jdthood@aglu.demon.nl>  Mon,  6 Jun 2005 10:47:01 +0200
+ -- Jordi Mallach <jordi@debian.org>  Wed, 08 Jun 2005 17:10:51 +0200
 
 alsa-utils (1.0.9a-1) unstable; urgency=low
 
