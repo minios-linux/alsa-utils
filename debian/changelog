@@ -1,4 +1,4 @@
-alsa-utils (1.0.9a-2~beta1) unstable; urgency=low
+alsa-utils (1.0.9a-2) unstable; urgency=low
 
   * Thomas Hood
     - Supply upstream's speaker-test.1 rather than our own
