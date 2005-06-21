@@ -1,7 +1,9 @@
-alsa-utils (1.0.9a-3~1) unstable; urgency=low
+alsa-utils (1.0.9a-3~2) unstable; urgency=low
 
   * Thomas Hood
     - Bump Standards-Version to 3.6.2.1; no changes required
+    - Reverse the order of dialog/whiptail dependency to prefer
+      whiptail, following Ubuntu's lead
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Fri, 17 Jun 2005 10:00:10 +0200
 
