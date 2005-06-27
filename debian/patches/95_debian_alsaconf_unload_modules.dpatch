@@ -25,10 +25,10 @@ esac
 exit 0
 
 @DPATCH@
-diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.swNxRg/alsa-utils-1.0.8/alsaconf/alsaconf.in
---- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:41:16.000000000 +0100
-+++ /tmp/dpep.swNxRg/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:41:17.000000000 +0100
-@@ -402,14 +402,6 @@
+diff -urNad --exclude=CVS --exclude=.svn ./alsaconf/alsaconf.in /tmp/dpep-work.HWOMFs/alsa-utils-1.0.9a/alsaconf/alsaconf.in
+--- ./alsaconf/alsaconf.in	2005-06-27 19:24:03.000000000 +0200
++++ /tmp/dpep-work.HWOMFs/alsa-utils-1.0.9a/alsaconf/alsaconf.in	2005-06-27 19:35:38.000000000 +0200
+@@ -401,14 +401,6 @@
      rcalsasound=rcalsasound
  fi
  
@@ -43,7 +43,7 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.swNxRg/alsa-utils-1.
  cleanup () {
      killall -9 aplay arecord >/dev/null 2>&1
      /sbin/modprobe -r isapnp >/dev/null 2>&1
-@@ -1155,6 +1147,21 @@
+@@ -1154,6 +1146,24 @@
      date >> "$LOGFILE"
  fi
  
@@ -55,17 +55,20 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.swNxRg/alsa-utils-1.
 +  /sbin/rmmod dmasound dmasound_awacs 2>/dev/null
 +fi
 +
-+# Try to unload OSS modules
-+if [ -f /usr/share/linux-sound-base/OSS-module-list ] ; then
-+	for M in $(cat /usr/share/linux-sound-base/OSS-module-list) ; do
-+		/sbin/modprobe -r $M >/dev/null 2>&1 || :
-+	done
-+fi
++# Try to unload all sound modules
++for S in OSS ALSA ; do
++	L="/usr/share/linux-sound-base/${S}-module-list"
++	if [ -r "$L" ] ; then
++		for M in $(sed -e 's/#.*//' -e '/^[[:space:]]*$/d' "$L") ; do
++			[ "$M" ] && /sbin/modprobe -r "$M" >/dev/null 2>&1 || :
++		done
++	fi
++done
 +
  if [ x"$legacy_probe_card" != x ]; then
      ac_opts=""
      if eval ac_try_card_$legacy_probe_card >/dev/null 2>&1; then
-@@ -1167,8 +1174,6 @@
+@@ -1166,8 +1176,6 @@
      fi
  fi
  
