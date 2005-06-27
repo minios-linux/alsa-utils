@@ -56,8 +56,8 @@ diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.swNxRg/alsa-utils-1.
 +fi
 +
 +# Try to unload OSS modules
-+if [ -f /usr/share/alsa-base/OSS-module-list ] ; then
-+	for M in $(cat /usr/share/alsa-base/OSS-module-list) ; do
++if [ -f /usr/share/linux-sound-base/OSS-module-list ] ; then
++	for M in $(cat /usr/share/linux-sound-base/OSS-module-list) ; do
 +		/sbin/modprobe -r $M >/dev/null 2>&1 || :
 +	done
 +fi
