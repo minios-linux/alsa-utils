@@ -9,6 +9,7 @@ alsa-utils (1.0.9a-3) unstable; urgency=low
       thus making the following change possible
     - Make alsa-utils Depend on linux-sound-base rather than
       alsa-base, thus eliminating the Dependency cycle
+    - Add upstream changelog
 
  -- Jordi Mallach <jordi@debian.org>  Tue, 28 Jun 2005 19:29:05 +0200
 

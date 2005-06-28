@@ -1,0 +1,93 @@
+(http://alsa-project.org/changes/v1-0-9--v1-0-9a.txt)
+Changelog between 1.0.9 and 1.0.9a releases
+*******************************************
+
+* alsa-utils
+  + Core
+    - release 1.0.9a
+  + alsamixer
+    - Comment out a section that causes an assert in alsamixer, until
+      this section of code works.
+    - Fix crash with enum controls
+
+(http://alsa-project.org/changes/v1-0-8--v1-0-9.txt)
+Changelog between 1.0.8 and 1.0.9 releases
+******************************************
+
+* alsa-utils
+  + Core
+    - move event dumping from arecordmidi to aseqdump
+    - release: 1.0.9rc1
+    - release: 1.0.9rc2
+    - Install sound samples to correct places.
+    - release: 1.0.9rc3
+    - alsa-lib 1.0.9 is required now
+    - release: 1.0.9rc4
+    - release: 1.0.9rc4a
+    - release: 1.0.9
+  + /seq/Makefile.am
+    - move event dumping from arecordmidi to aseqdump
+  + ALSA Control (alsactl)
+    - return error code on faillure
+    - Fix exit code
+    - split source per command and added command 'names'
+    - fix name of hw sequencer definition
+    - alsactl - probe rawmidi device for rawmidi definitions
+    - alsactl - add names for unique rawmidi subdevices
+    - Ignore -ENOTTY error
+    - Fix --force option
+    - Add alsactl.h
+  + ALSA RawMidi Utility (amidi)
+    - allow --send-hex data without quotes
+    - clarify options in man page
+    - fix buffer length calculation
+    - use non-breaking hyphens in man page
+    - fix amidi error handling
+    - detect attempts to play .mid files with amidi
+  + Speaker Test
+    - Update to speaker-tools 0.0.7
+    - adopt readme changes in manpage
+    - Minor updates. No functionallity changes.
+    - Implement Pink noise output.
+    - Add sound samples.
+    - Install sound samples to correct places.
+    - Implement order for 8-channel sound, arranged in 7.1 mode.
+    - Fix speaker-test with -FS32_LE format.
+    - Don't use max volume
+    - Add .cvsignore
+  + aconnect
+    - Fix typo
+  + alsaconf
+    - Fix make without NLS
+    - Sort options in alphabetic order
+    - Fix exit code
+    - Use -q option with grep
+    - Fix typo in alsaconf "modinfo" option
+    - Fix check of fedora and redhat distributions
+    - Change the Debian configuration file name
+    - Add alsaconf french man page
+    - Adjust Front volume as default
+    - fix typo
+    - Fix manpage installation
+  + alsamixer
+    - Fix compile warnings
+    - Show other view names
+    - Fix typo
+    - Improve display of long text for enums.
+    - Fix segfault with no-capture devices
+  + amixer
+    - exits with status 0 after -h option
+    - Fix exit status
+    - amixer no-range-checking option
+    - Added -a,--abstract switch for upcoming abstract mixer API
+    - Fixed basic astraction selection for simple mixer API
+    - Fix compile warnings
+  + aplay/arecord
+    - Added -n (--list-devnames) command
+  + aplaymidi/arecordmidi
+    - move event dumping from arecordmidi to aseqdump
+    - Remove unused variable
+  + aseqdump
+    - move event dumping from arecordmidi to aseqdump
+  + iecset
+    - Fix 32kHz sample rates
