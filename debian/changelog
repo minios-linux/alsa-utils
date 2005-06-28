@@ -1,4 +1,4 @@
-alsa-utils (1.0.9a-3~3) unstable; urgency=low
+alsa-utils (1.0.9a-3) unstable; urgency=low
 
   * Thomas Hood
     - Bump Standards-Version to 3.6.2.1; no changes required
@@ -10,7 +10,7 @@ alsa-utils (1.0.9a-3~3) unstable; urgency=low
     - Make alsa-utils Depend on linux-sound-base rather than
       alsa-base, thus eliminating the Dependency cycle
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Fri, 17 Jun 2005 10:00:10 +0200
+ -- Jordi Mallach <jordi@debian.org>  Tue, 28 Jun 2005 19:29:05 +0200
 
 alsa-utils (1.0.9a-2) unstable; urgency=low
 
