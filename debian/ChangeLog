@@ -91,3 +91,86 @@ Changelog between 1.0.8 and 1.0.9 releases
     - move event dumping from arecordmidi to aseqdump
   + iecset
     - Fix 32kHz sample rates
+
+(http://music.columbia.edu/pipermail/linux-audio-announce/2005-January/000522.html)
+1.0.8
+-----
+
+* alsa-utils
+  + Core
+    - release: 1.0.8-rc1
+    - release: 1.0.8rc1
+    - i18nize alsaconf
+    - Move m4 to the tail of SUBDIRS
+    - Require alsa-lib 1.0.8
+    - release: 1.0.8rc2
+    - release: 1.0.8
+  + ALSA Control (alsactl)
+    - Support user-defined controls
+    - Fix compilation
+  + Speaker Test
+    - Add man page of speaker-test
+  + alsaconf
+    - Start aplay/arecord in non-blocking mode
+    - i18nize alsaconf
+    - Misc clean up
+    - Fix installation
+    - Fix installation
+  + alsamixer
+    - Change the view toggle behavior
+    - Assign alternative keys for function keys
+    - Reinitialize the size calculation at view change
+    - Add -V option
+    - More descriptions about mixer views and view modes
+    - Usability improvement
+    - fix crashes when selecting an empty view
+    - Remove number key assignment
+    - Support quick volume change
+  + aplay/arecord
+    - Fix VU meter
+
+(http://music.columbia.edu/pipermail/linux-audio-announce/2004-November/000484.html)
+1.0.7
+-----
+
+* alsa-utils
+  - Fix hyphens in man pages
+  - aplay
+    - don't parse -X option because such an option doesn't exist
+    - allow argument for --sleep-min option
+    - fix handling of .voc magic string
+    - fix handling of .voc files on big-endian machines
+    - remove superfluous "size" parameter from check_wavefile_space macro
+    - reallocate buffer only if needed in check_wavefile_space
+    - fix playback of >2GB .wav files
+    - skip over padding bytes in .wav files
+    - fix memory leak when playing .voc silence blocks
+    - fix file length when recording >2GB .wav files
+    - fix recording of >4GB files
+  - alsamixer
+    - display 2 different views of the mixer controls (Playback, Capture)
+  - alsaconf
+    - some fixes
+    - fixed long options
+    - Now -L option requires the logfile argument
+    - corrected man page
+
+(http://music.columbia.edu/pipermail/linux-audio-announce/2004-August/000435.html)
+1.0.6a
+------
+
+* alsa-utils
+  - aplay
+    - Show warning if the format is changed due to the file type.
+      (e.g. WAV yields little-endian)
+
+
+(http://music.columbia.edu/pipermail/linux-audio-announce/2004-May/000396.html)
+1.0.5
+-----
+
+* alsa-utils
+   - arecordmidi enhancements by Pedro Lopez-Cabanillas
+   - arecord fix (timelimit)
+   - added speaker-test utility
+
