@@ -1,7 +1,5 @@
 alsa-utils (1.0.9a-3~3) unstable; urgency=low
 
-  * N.B. In the next upstream version the following bugs are fixed:
-    #311262, #302147
   * Thomas Hood
     - Bump Standards-Version to 3.6.2.1; no changes required
     - Reverse the order of dialog/whiptail dependency to prefer
@@ -10,7 +8,7 @@ alsa-utils (1.0.9a-3~3) unstable; urgency=low
       alsaconf use the OSS-module-list from linux-sound-base,
       thus making the following change possible
     - Make alsa-utils Depend on linux-sound-base rather than
-      alsa-base, thus eliminating the Dependency circle
+      alsa-base, thus eliminating the Dependency cycle
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Fri, 17 Jun 2005 10:00:10 +0200
 
