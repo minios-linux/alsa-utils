@@ -2,10 +2,9 @@
                      for alsa-utils
 
 
-TODO in next release
-~~~~~~~~~~~~~~~~~~~~
-* N.B. In the next upstream version (after 1.0.9a) the following bugs are fixed:
-    #311262, #302147
+TODO in release after 1.0.9a
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* Close: #311262, #302147
 
 TODO each time
 ~~~~~~~~~~~~~~
