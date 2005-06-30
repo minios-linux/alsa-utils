@@ -1,7 +1,7 @@
 alsa-utils (1.0.9a-4~1) unstable; urgency=low
 
   * Thomas Hood 
-    - Clean up dependencies
+    - Eliminate obsolete dependencies
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Tue, 28 Jun 2005 20:06:54 +0200
 

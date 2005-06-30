@@ -8,9 +8,9 @@ Standards-Version: 3.6.2.1
 
 Package: alsa-utils
 Architecture: any
+Provides: audio-mixer
 Depends: ${shlibs:Depends}, whiptail | dialog, modutils (>= 2.3.5-1) | module-init-tools, pciutils (>= 1:2.1.11-4), linux-sound-base (>= 1.0.9b-1)
 Recommends: alsa-base (>= 1.0.9b-1)
-Provides: audio-mixer
 Description: ALSA utilities
  This package contains utilities for configuring and using ALSA.
  .
