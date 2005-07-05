@@ -11,3 +11,7 @@ TODO each time
 * Check Ubuntu patches at http://people.ubuntulinux.org/~scott/patches/
 * Update debian/ChangeLog from release announcement
 
+aserver
+~~~~~~~
+If the aserver program, formerly shipped in libasound2, is needed then
+it should be added to this package
