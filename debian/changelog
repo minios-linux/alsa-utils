@@ -3,6 +3,7 @@ alsa-utils (1.0.9a-4~2) unstable; urgency=low
   * Thomas Hood 
     - Eliminate obsolete dependencies
     - Add set-default-soundcard from Ubuntu
+      and consequently add "python" to Depends list
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Tue, 28 Jun 2005 20:06:54 +0200
 
