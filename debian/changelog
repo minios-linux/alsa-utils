@@ -1,7 +1,8 @@
-alsa-utils (1.0.9a-4~2) unstable; urgency=low
+alsa-utils (1.0.9a-4~3) unstable; urgency=low
 
   * Thomas Hood 
     - Eliminate obsolete dependencies
+    - Eliminate obsolete symlink /usr/lib/alsa/modprobe-post-install
     - Add set-default-soundcard from Ubuntu
       and consequently add "python" to Depends list
 

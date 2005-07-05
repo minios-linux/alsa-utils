@@ -1,3 +1,2 @@
 /usr/bin/aplay /usr/bin/arecord
 /usr/share/man/man1/aplay.1.gz /usr/share/man/man1/arecord.1.gz
-/lib/alsa/modprobe-post-install /usr/lib/alsa/modprobe-post-install
