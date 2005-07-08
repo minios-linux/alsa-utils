@@ -1,0 +1,42 @@
+# Dutch translation of alsa-utils templates
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: alsa-driver 1.0.7-1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2005-07-08 21:50+0200\n"
+"PO-Revision-Date: 2004-09-06 15:52+0100\n"
+"Last-Translator: Bart Cornelis <cobaco@linux.be>\n"
+"Language-Team: debian-l10n-dutch <debian-l10n-dutch@lists.debian.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ISO-8859-15\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Type: select
+#. Choices
+#: ../templates:3
+msgid "always autosave, autosave once at next shutdown, never autosave"
+msgstr ""
+"altijd automatisch opslaan, bij eerstvolgend afsluiten automatisch opslaan, "
+"nooit automatisch opslaan"
+
+#. Type: select
+#. Description
+#: ../templates:5
+msgid "Store mixer settings before shutdown?"
+msgstr "Mixerinstellingen bewaren bij afsluiten?"
+
+#. Type: select
+#. Description
+#: ../templates:5
+msgid ""
+"The ALSA subsystem restores mixer settings from a file after the ALSA "
+"drivers are initialized. If you agree then the ALSA init script will write "
+"the current mixer settings into that file just before shutdown so that the "
+"settings will be restored to the same values after reboot."
+msgstr ""
+"Nadat de ALSA-stuurprogramma's zich initialiseren, worden de "
+"mixerinstellingen vanuit een bestand door het ALSA subsysteem hersteld. Als "
+"u toestemt dan zal het ALSA init script kort voor het afsluiten de "
+"mixerinstellingen in dit bestand bewaren, opdat de instellingen na herstart "
+"worden hersteld."

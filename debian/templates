@@ -1,0 +1,10 @@
+Template: alsa-base/alsactl_store_on_shutdown
+Type: select
+_Choices: always autosave, autosave once at next shutdown, never autosave
+Default: always autosave
+_Description: Store mixer settings before shutdown?
+ The ALSA subsystem restores mixer settings from a file
+ after the ALSA drivers are initialized. If you agree then
+ the ALSA init script will write the current mixer settings
+ into that file just before shutdown so that the settings
+ will be restored to the same values after reboot.

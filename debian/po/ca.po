@@ -1,0 +1,44 @@
+# Catalan translation of alsa-driver templates
+# Copyright © 2002, 2003, 2004, 2005 Software in the Public Interest, Inc.
+# Jordi Mallach <jordi@debian.org>, 2002, 2003, 2004, 2005.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: alsa-driver 1.0.9-2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2005-07-08 21:50+0200\n"
+"PO-Revision-Date: 2005-06-07 10:16+0200\n"
+"Last-Translator: Jordi Mallach <jordi@debian.org>\n"
+"Language-Team: Catalan <debian-l10n-catalan@lists.debian.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Type: select
+#. Choices
+#: ../templates:3
+msgid "always autosave, autosave once at next shutdown, never autosave"
+msgstr ""
+"desa automàticament sempre, desa automàticament una vegada en el següent "
+"reinici, no deses mai automàticament"
+
+#. Type: select
+#. Description
+#: ../templates:5
+msgid "Store mixer settings before shutdown?"
+msgstr "Voleu desar la configuració del mesclador abans d'aturar l'ordinador?"
+
+#. Type: select
+#. Description
+#: ../templates:5
+msgid ""
+"The ALSA subsystem restores mixer settings from a file after the ALSA "
+"drivers are initialized. If you agree then the ALSA init script will write "
+"the current mixer settings into that file just before shutdown so that the "
+"settings will be restored to the same values after reboot."
+msgstr ""
+"El subsistema ALSA restaura els paràmetres del mesclador des d'un fitxer "
+"després de la inicialització dels controladors ALSA. Si accepteu, el script "
+"d'init.d d'ALSA escriurà els paràmetres actuals del mesclador en aquest "
+"fitxer just abans d'aturar l'ordinador, per a que aquests paràmetres es "
+"restauren als mateixos valors després de l'arrencada."

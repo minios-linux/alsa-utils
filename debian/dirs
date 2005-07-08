@@ -1,4 +1,8 @@
+etc/alsa/modprobe-post-install.d
+etc/udev/rules.d
+lib/alsa-utils
 usr/lib/alsa
-usr/share/alsa-base
+usr/share/alsa-utils
 usr/sbin
 var/lib/alsa
+var/run/alsa

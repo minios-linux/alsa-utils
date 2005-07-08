@@ -1,0 +1,40 @@
+# Russian translation of alsa-utils templates
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: alsa-driver 1.0.7-1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2005-07-08 21:50+0200\n"
+"PO-Revision-Date: 2004-11-29 04:28:36-0800\n"
+"Last-Translator: Serge Winitzki <winitzki@yahoo.com>\n"
+"Language-Team: Russian <ru@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=KOI8-R\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Type: select
+#. Choices
+#: ../templates:3
+msgid "always autosave, autosave once at next shutdown, never autosave"
+msgstr ""
+"всегда записывать, записать в следующий раз (однажды), никогда не записывать"
+
+#. Type: select
+#. Description
+#: ../templates:5
+msgid "Store mixer settings before shutdown?"
+msgstr "Записать настройки микшера перед выходом?"
+
+#. Type: select
+#. Description
+#: ../templates:5
+msgid ""
+"The ALSA subsystem restores mixer settings from a file after the ALSA "
+"drivers are initialized. If you agree then the ALSA init script will write "
+"the current mixer settings into that file just before shutdown so that the "
+"settings will be restored to the same values after reboot."
+msgstr ""
+"Подсистема ALSA после инициализации драйверов может считывать настройки "
+"микшера из специального файла. Если вы скажете ДА, то текущие настройки "
+"микшера будут записываться в этот файл перед выключением компьютера, и тогда "
+"эти настройки будут восстановлены после перезагрузки."

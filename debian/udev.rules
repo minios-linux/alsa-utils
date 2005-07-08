@@ -1,0 +1,1 @@
+KERNEL=="controlC[0-7]", RUN+="/lib/alsa-utils/udev"

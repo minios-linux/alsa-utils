@@ -1,0 +1,37 @@
+#!/bin/bash
+# Bash required because /usr/share/debconf/confmodule uses "local" (#252094)
+
+set -e
+
+. /usr/share/debconf/confmodule
+db_version 2.0
+
+if [ -f /etc/default/alsa ] || [ -f /etc/default/alsa-utils ] ; then
+	if [ -f /etc/default/alsa ] ; then
+		alsactl_store_on_shutdown="$(
+			. /etc/default/alsa >/dev/null 2>&1
+			echo "$alsactl_store_on_shutdown"
+		)"
+	fi
+	if [ -f /etc/default/alsa-utils ] ; then
+		alsactl_store_on_shutdown="$(
+			. /etc/default/alsa-utils >/dev/null 2>&1
+			echo "$alsactl_store_on_shutdown"
+		)"
+	fi
+	case "$alsactl_store_on_shutdown" in
+		"")
+			: # Use debconf default
+			;;
+		"autosave once at next shutdown")
+			db_set alsa-base/alsactl_store_on_shutdown "never autosave" || :
+			;;
+		*)
+			db_set alsa-base/alsactl_store_on_shutdown "$alsactl_store_on_shutdown" || :
+			;;
+	esac
+fi
+
+db_input low alsa-base/alsactl_store_on_shutdown || :
+db_go || :
+db_stop || :

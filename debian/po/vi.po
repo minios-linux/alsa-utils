@@ -1,0 +1,45 @@
+# Vietnamese Translation for alsa-utils.
+# Copyright © 2005 Free Software Foundation, Inc.
+# Clytie Siddall <clytie@riverland.net.au>, 2005.
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: alsa-driver 1.0.9b-1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2005-07-08 21:50+0200\n"
+"PO-Revision-Date: 2005-06-11 19:04+0930\n"
+"Last-Translator: Clytie Siddall <clytie@riverland.net.au>\n"
+"Language-Team: Vietnamese <gnomevi-list@lists.sourceforge.net>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+
+#. Type: select
+#. Choices
+#: ../templates:3
+msgid "always autosave, autosave once at next shutdown, never autosave"
+msgstr ""
+"luôn luôn tự động lưu, tự động lưu một lần khi tắt máy lần kế, không bao giờ "
+"tự động lưu"
+
+#. Type: select
+#. Description
+#: ../templates:5
+msgid "Store mixer settings before shutdown?"
+msgstr "Cất giữ các thiết lập máy hoà tiếng trước khi tắt máy chứ?"
+
+#. Type: select
+#. Description
+#: ../templates:5
+msgid ""
+"The ALSA subsystem restores mixer settings from a file after the ALSA "
+"drivers are initialized. If you agree then the ALSA init script will write "
+"the current mixer settings into that file just before shutdown so that the "
+"settings will be restored to the same values after reboot."
+msgstr ""
+"Hệ thống con ALSA phục hồi các thiết lập máy hoà tiếng từ tập tin sau khi "
+"khởi động các trình hỗ trợ thiết bị ALSA. Nếu bạn hiệu lực tùy chọn này, tập "
+"lệnh khởi động ALSA sẽ ghi các thiết lập máy hoà tiếng hiện thời vào tập tin "
+"ấy đúng trước khi tắt máy, để mà sẽ phục hồi các giá trị ấy sau khi khởi "
+"động lại."
