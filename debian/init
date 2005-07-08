@@ -6,7 +6,7 @@
 set -e
 
 # Be a no-op unless alsa-utils is installed
-[ -d /lib/alsa ] || exit 0
+[ -d /lib/alsa-utils ] || exit 0
 
 #. /lib/lsb/init-functions
 
