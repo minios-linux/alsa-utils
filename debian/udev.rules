@@ -1,1 +1,1 @@
-KERNEL=="controlC[0-7]", RUN+="/lib/alsa-utils/udev"
+KERNEL=="controlC[0-7]", ACTION=="add", RUN+="/lib/alsa-utils/udev"

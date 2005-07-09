@@ -3,21 +3,19 @@ alsa-utils (1.0.9a-4~4) unstable; urgency=low
   * Thomas Hood 
     - Add set-default-soundcard from Ubuntu and consequently:
     - Add "python" to Dependencies
+    - Conflict with udev << 0.060 since mixer-level-restore feature
+      now uses the new udev mechanism.
     - Suggest udev >= 0.060
-    - Conflict with udev << 0.060 since mixer level restoration on
-      module load now uses the new udev mechanism.
     - Conflict with alsa-base <= 1.0.9b-2
-    - Take over alsa initscript (now called 'alsa-utils')
-      and /etc/alsa/modprobe-post-install.d/alsa-base (as alsa-utils)
-    - Add /etc/udev/alsa-base.rules
-    - Replace /etc/dev.d/snd/controlC*/alsa-base.dev, /lib/alsa/dev
-      and /etc/alsa/dev.d/alsa-base with /lib/alsa/udev which is
-      now called directly by udev obeying the alsa-base rules file.
-      This means that /etc/alsa/dev.d/ no longer functions as a
-      run-parts directory.  This means that new udev rules files
-      should be introduced for any local hook scripts that were
-      formerly in /etc/alsa/dev.d/.  (Closes: #316909)
-    - Eliminate obsolete symlink /usr/lib/alsa/modprobe-post-install
+    - Add alsa-utils initscript
+    - Add /etc/alsa/modprobe-post-install.d/alsa-utils
+    - Add /etc/udev/alsa-base.rules  (Closes: #316909)
+    - Add /lib/alsa-utils/udev which is called by udev obeying
+      the alsa-utils.rules file.
+      Note that /etc/alsa/dev.d/ no longer functions as a run-parts
+      directory.  This means that new udev rules files should be
+      introduced for any local hook scripts that were formerly in
+      /etc/alsa/dev.d/.
     - Eliminate obsolete dependencies
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Tue, 28 Jun 2005 20:06:54 +0200

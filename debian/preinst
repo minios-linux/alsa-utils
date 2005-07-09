@@ -4,7 +4,7 @@ set -e
 
 case "$1" in
   install|upgrade)
-	# Delete dev.d symlinks
+	# Delete obsolete alsa-base dev.d symlinks
 	for N in 0 1 2 3 4 5 6 7 ; do
 		D="/etc/dev.d/snd/controlC$N"
 		if [ -d "$D" ] ; then
@@ -12,7 +12,7 @@ case "$1" in
 			rm -fv "$L"
 		fi
 	done
-	# Delete dev.d script
+	# Delete obsolete alsa-base dev.d script
 	rm -fv /etc/alsa/dev.d/alsa-base
 	;;
 # abort-upgrade)

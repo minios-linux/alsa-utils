@@ -12,10 +12,9 @@ set -e
 
 PATH=/usr/local/sbin:/sbin:/usr/sbin:/usr/local/bin:/bin:/usr/bin
 
-# Default values of variables in /etc/default/alsa
+# Default values of variables in /etc/default/alsa-utils
 alsactl_store_on_shutdown="always autosave"
 runlevels_save='[2-5]'
-force_unload_modules_before_suspend=""
 
 # Other settings
 MYNAME=/etc/init.d/alsa-utils
@@ -39,8 +38,8 @@ warn()
 # $1 PROGRAM
 executable() {
 	# If which is not available then we must be running before
-	# /usr is mounted, on a system that has which in /usr/bin/.
-	# Conclude that $1 is not executable
+	# /usr is mounted, on a system that has which in /usr/bin/;
+	# conclude that $1 is not executable.
 	[ -x /bin/which ] || [ -x /usr/bin/which ] || return 1
 	which "$1" >/dev/null 2>&1
 }
@@ -374,7 +373,7 @@ case "$1" in
 	exit $EXITSTATUS
 	;;
   *)
-	echo "Usage: $MYNAME {start [CARD]|stop [CARD]|restart [CARD]|force-reload [CARD]}" >&2
+	echo "Usage: $MYNAME {start [CARD]|stop [CARD]|restart [CARD]}" >&2
 	exit 3
 	;;
 esac
