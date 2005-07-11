@@ -5,27 +5,20 @@
 
 set -e
 
-# Be a no-op unless alsa-utils is installed
-[ -d /lib/alsa-utils ] || exit 0
+PATH=/usr/local/sbin:/sbin:/usr/sbin:/usr/local/bin:/bin:/usr/bin
 
 #. /lib/lsb/init-functions
 
-PATH=/usr/local/sbin:/sbin:/usr/sbin:/usr/local/bin:/bin:/usr/bin
+# Exit if alsa-utils is not installed
+[ -d /lib/alsa-utils ] || exit 0
 
 # Default values of variables in /etc/default/alsa-utils
 alsactl_store_on_shutdown="always autosave"
 runlevels_save='[2-5]'
 
-# Other settings
-MYNAME=/etc/init.d/alsa-utils
-
 [ -f /etc/default/alsa-utils ] && . /etc/default/alsa-utils
 
-bugout()
-{
-	echo "${MYNAME}: Programming error" >&2
-	exit 123
-}
+MYNAME=/etc/init.d/alsa-utils
 
 # $* MESSAGE
 # Doesn't print a newline!
@@ -35,19 +28,17 @@ warn()
 	#log_warning_msg "${MYNAME}: Warning: $* "
 }
 
-# $1 PROGRAM
-executable() {
-	# If which is not available then we must be running before
-	# /usr is mounted, on a system that has which in /usr/bin/;
-	# conclude that $1 is not executable.
-	[ -x /bin/which ] || [ -x /usr/bin/which ] || return 1
-	which "$1" >/dev/null 2>&1
+[ "$(which amixer 2>/dev/null)" ] || { warn "amixer is not available" ; echo ; exit 1 ; }
+
+bugout()
+{
+	echo "${MYNAME}: Programming error" >&2
+	exit 123
 }
 
 # $1 CARD | "all"
 restore_levels()
 {
-	executable alsactl || { warn "No alsactl program available, so cannot restore mixer levels." ; return 1 ; }
 	[ -f /var/lib/alsa/asound.state ] || return 1
 	CARD="$1"
 	[ "$1" = all ] && CARD=""
@@ -69,7 +60,6 @@ restore_levels()
 # $1 CARD | "all"
 store_levels()
 {
-	executable alsactl || { warn "No alsactl program available, so cannot store mixer levels." ; return 1 ; }
 	CARD="$1"
 	[ "$1" = all ] && CARD=""
 	if MSG="$(alsactl store $CARD 2>&1)" ; then
@@ -163,7 +153,6 @@ switch_control()
 sanify_levels_on_card()
 {
 	# This code is based on code from the alsaconf program
-	executable amixer || { warn "No amixer program available, so cannot set mixer levels." ; return 1 ; }
 	CARDOPT="-c $1"
 
 	unmute_and_set_level "Master" "80%"
@@ -222,7 +211,6 @@ sanify_levels()
 # $1 CARD
 mute_and_zero_levels_on_card()
 {
-	executable amixer || { warn "No amixer program available, so cannot set mixer levels." ; return 1 ; }
 	CARDOPT="-c $1"
 	for CTL in \
 		Master \
