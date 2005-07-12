@@ -16,6 +16,7 @@ alsa-utils (1.0.9a-4~4) unstable; urgency=low
       directory.  This means that new udev rules files should be
       introduced for any local hook scripts that were formerly in
       /etc/alsa/dev.d/.
+    - Omit out-of-date French alsaconf(8)  (Closes: #316981)
     - Eliminate obsolete dependencies
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Tue, 28 Jun 2005 20:06:54 +0200
