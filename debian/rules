@@ -60,6 +60,8 @@ install: build
 	dh_clean -k
 	$(MAKE) install DESTDIR=$(CURDIR)/debian/alsa-utils
 	rm -f debian/alsa-utils/usr/share/man/fr/man8/alsaconf.8
+	rmdir debian/alsa-utils/usr/share/man/fr/man8
+	rmdir debian/alsa-utils/usr/share/man/fr
 
 
 binary-indep:
