@@ -1,4 +1,4 @@
-alsa-utils (1.0.9a-4~6) unstable; urgency=low
+alsa-utils (1.0.9a-4~7) unstable; urgency=low
 
   * Thomas Hood 
     - Add set-default-soundcard from Ubuntu and consequently:
@@ -13,8 +13,8 @@ alsa-utils (1.0.9a-4~6) unstable; urgency=low
     - Don't keep debconf question about saving mixer levels.
       Whether or not to save mixer levels should now be controlled
       using a runlevel editor: levels are saved when "stop" is run.
-    - "Start" alsa-utils in runlevels 1-5; "stop" in 0 and 6.
-    - The above allows massive simplification of the package.
+    - "Start" alsa-utils at S:S50; "stop" at [06]:K50
+    - The foregoing allows massive simplification of the package
     - Add /etc/alsa/modprobe-post-install.d/alsa-utils
     - Add /etc/udev/alsa-base.rules  (Closes: #316909)
     - Add /lib/alsa-utils/udev which is called by udev obeying
