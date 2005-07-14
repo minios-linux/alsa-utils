@@ -9,8 +9,14 @@ initializing mixer levels
 
 news
 ----
-Last updated 8 July 2005
+Last updated 14 July 2005
 
+
+storing mixer levels
+-------------------------
+By default mixer levels are stored before shutdown or reboot.
+To disable this behavior, if you are using sysv-rc, remove the
+"K40alsa-utils" symbolic links from /etc/rc0.d/ and /etc/rc6.d/.
 
 initializing mixer levels
 -------------------------
