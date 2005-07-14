@@ -1,8 +1,7 @@
 etc/alsa/modprobe-post-install.d
 etc/udev/rules.d
 lib/alsa-utils
-usr/lib/alsa
-usr/share/alsa-utils
+usr/bin
 usr/sbin
+usr/share/alsa-utils
 var/lib/alsa
-var/run/alsa

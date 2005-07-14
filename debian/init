@@ -12,12 +12,6 @@ PATH=/usr/local/sbin:/sbin:/usr/sbin:/usr/local/bin:/bin:/usr/bin
 # Exit if alsa-utils is not installed
 [ -d /lib/alsa-utils ] || exit 0
 
-# Default values of variables in /etc/default/alsa-utils
-alsactl_store_on_shutdown="always autosave"
-runlevels_save='[2-5]'
-
-[ -f /etc/default/alsa-utils ] && . /etc/default/alsa-utils
-
 MYNAME=/etc/init.d/alsa-utils
 
 # $* MESSAGE
@@ -69,36 +63,6 @@ store_levels()
 		warn "'alsactl store${CARD:+ $CARD}' failed with error message '$MSG'."
 		return 1
 	fi
-}
-
-# $1 CARD | "all" | "all-autosaving-once"
-# In case of "all-autosaving-once" check autosave-once flag
-store_levels_if_allowed()
-{
-	SMLIA_RETURNSTATUS=0
-	if \
-		[ "$alsactl_store_on_shutdown" = "always autosave" ] \
-		|| { [ "$1" = "all-autosaving-once" ] && [ -f /var/lib/alsa/autosave-once ] ; }
-	then
-		if 
-			runlevel | grep -E "^$runlevels_save " > /dev/null 2>&1 \
-			|| runlevel | grep -E " $runlevels_save\$" > /dev/null 2>&1
-		then
-			case "$1" in
-			  all-autosaving-once)
-				if store_levels all ; then
-					[ -f /var/lib/alsa/autosave-once ] && rm -f /var/lib/alsa/autosave-once
-				else
-					SMLIA_RETURNSTATUS=1
-				fi
-				;;
-			  *)
-				store_levels "$1" || SMLIA_RETURNSTATUS=1
-				;;
-			esac
-		fi
-	fi
-	return $SMLIA_RETURNSTATUS
 }
 
 echo_card_indices()
@@ -313,7 +277,7 @@ stop()
 			#log_end_msg $STOP_RETURNSTATUS
 			return $STOP_RETURNSTATUS
 		fi
-		store_levels_if_allowed "all-autosaving-once" || STOP_RETURNSTATUS=1
+		store_levels all || STOP_RETURNSTATUS=1
 		mute_and_zero_levels all || STOP_RETURNSTATUS=1
 		#log_end_msg $STOP_RETURNSTATUS
 		case "$STOP_RETURNSTATUS" in
@@ -325,7 +289,7 @@ stop()
 	  all)
 		echo -n "Shutting down ALSA..."
 		[ -d /proc/asound ] || { echo "done (not loaded)." ; return $STOP_RETURNSTATUS ; }
-		store_levels_if_allowed all || STOP_RETURNSTATUS=1
+		store_levels all || STOP_RETURNSTATUS=1
 		mute_and_zero_levels all || STOP_RETURNSTATUS=1
 		case "$STOP_RETURNSTATUS" in
 		  0) echo "done." ;;
@@ -336,7 +300,7 @@ stop()
 	  *)
 		echo -n "Shutting down ALSA card ${1}..."
 		[ -d "/proc/asound/card$1" ] || [ -d "/proc/asound/$1" ] || { echo "done (not loaded)." ; return $STOP_RETURNSTATUS ; }
-		store_levels_if_allowed "$1" || STOP_RETURNSTATUS=1
+		store_levels "$1" || STOP_RETURNSTATUS=1
 		mute_and_zero_levels "$1" || STOP_RETURNSTATUS=1
 		case "$STOP_RETURNSTATUS" in
 		  0) echo "done." ;;

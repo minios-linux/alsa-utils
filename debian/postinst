@@ -1,56 +1,16 @@
-#!/bin/bash
-# Bash required because /usr/share/debconf/confmodule uses "local" (#252094)
+#!/bin/sh
 
 set -e
 
-. /usr/share/debconf/confmodule
-db_version 2.0
-
 case "$1" in
 configure)
-	# Decide which conf file to read
-	conf_file=""
-	if [ -f /etc/default/alsa-utils ] ; then
-		conf_file=/etc/default/alsa-utils
-	elif [ -f /usr/share/alsa-utils/alsa-utils.default ] ; then
-		conf_file=/usr/share/alsa-utils/alsa-utils.default
-	else
-		report_error "No configuration file found"
-		exit 1
-	fi
-	# Read variables from conf file
-	runlevels_save="$(
-		. "$conf_file" >/dev/null 2>&1
-		echo "$runlevels_save"
-	)"
-	# Read alsactl_store_on_shutdown from debconf database (which is OK
-	# because the debconf value was initialized from the conf file.)
-	db_get alsa-base/alsactl_store_on_shutdown
-	case "$RET" in
-	"autosave always"|"always autosave")
-		alsactl_store_on_shutdown="always autosave"
-		;;
-	"autosave once at next shutdown")
-		alsactl_store_on_shutdown="never autosave"
-		db_set alsa-base/alsactl_store_on_shutdown "never autosave" || :
-		: > /var/lib/alsa/autosave-once || :
-		;;
-	*)
-		alsactl_store_on_shutdown="never autosave"
-		;;
-	esac
-	# Write new conf file
-	cat /usr/share/alsa-utils/alsa-utils.default | sed \
-		-e "s/alsactl_store_on_shutdown=.*/alsactl_store_on_shutdown=\"${alsactl_store_on_shutdown}\"/" \
-		-e "s/runlevels_save=.*/runlevels_save=\"${runlevels_save}\"/" \
-		> /etc/default/alsa-utils
 	# Set up udev rules symlink
 	L="/etc/udev/rules.d/z60_alsa-utils.rules"
 	[ -e "$L" ] || [ -L "$L" ] || ln -s ../alsa-utils.rules "$L"
 	;;
-abort-upgrade|abort-remove|abort-deconfigure)
+# abort-upgrade|abort-remove|abort-deconfigure)
 	# Nothing to do because we didn't take any action in the prerm
-	;;
+	# ;;
 *)
 	echo "postinst called with unknown argument \`$1'" >&2
 	exit 1
@@ -58,6 +18,4 @@ abort-upgrade|abort-remove|abort-deconfigure)
 esac
 
 #DEBHELPER#
-
-db_stop || :
 
