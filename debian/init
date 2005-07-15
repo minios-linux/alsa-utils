@@ -9,10 +9,11 @@ PATH=/usr/local/sbin:/sbin:/usr/sbin:/usr/local/bin:/bin:/usr/bin
 
 #. /lib/lsb/init-functions
 
-# Exit if alsa-utils is not installed
-[ -d /lib/alsa-utils ] || exit 0
 
 MYNAME=/etc/init.d/alsa-utils
+
+# Exit silently if package is no longer installed
+[ -d /lib/alsa-utils ] || exit 0
 
 # $* MESSAGE
 # Doesn't print a newline!
@@ -22,7 +23,17 @@ warn()
 	#log_warning_msg "${MYNAME}: Warning: $* "
 }
 
-[ "$(which amixer 2>/dev/null)" ] || { warn "amixer is not available" ; echo ; exit 1 ; }
+# $1 PROGRAM
+executable() {
+	# If which is not available then we must be running before
+	# /usr is mounted on a system that has which in /usr/bin/.
+	# Conclude that $1 is not executable.
+	[ -x /bin/which ] || [ -x /usr/bin/which ] || return 1
+	which "$1" >/dev/null 2>&1
+}
+
+# Exit with a warning if programs in /usr/ are not available
+executable amixer || { warn "No amixer program available." ; echo ; exit 1 ; }
 
 bugout()
 {
