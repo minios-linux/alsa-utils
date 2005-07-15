@@ -1,6 +1,5 @@
-alsa-utils (1.0.9a-4~7) unstable; urgency=low
+alsa-utils (1.0.9a-4) UNRELEASED; urgency=low
 
-  * TODO: Add executable checking back in  :(
   * Thomas Hood 
     - Add set-default-soundcard from Ubuntu and consequently:
     - Add "python" to Dependencies
