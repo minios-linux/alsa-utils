@@ -16,10 +16,10 @@ Last updated 14 July 2005
 
 Storing mixer levels
 -------------------------
-By default mixer levels are stored before shutdown or reboot.
+By default mixer levels are stored before shutdown.
 
-To disable this behavior, if you are using sysv-rc, hide or remove
-the "K50alsa-utils" symbolic links from /etc/rc0.d/ and /etc/rc6.d/
+To disable this behavior, if you are using sysv-rc, remove the
+"K50alsa-utils" symbolic links from /etc/rc0.d/ and /etc/rc6.d/.
 
 Restoring mixer levels
 ----------------------
@@ -39,14 +39,16 @@ For modular drivers on a udev system, the /lib/alsa/udev script runs
 the initscript "start" method after a driver has initialized and its
 associated control device has been created.
 
-For modular drivers on a non-udev system, the script
-/etc/alsa/modprobe-post-install.d/alsa-utils runs the initscript
-"start" method after any sound card driver module has finished
-loading.
+For modular drivers on a non-udev system, if alsa-base is installed
+then the script /etc/alsa/modprobe-post-install.d/alsa-utils runs the
+initscript "start" method after any sound card driver module has
+finished loading.
 
 For integral drivers and modular ones loaded very early in the boot
 process, the initscript is configured to be run as part of runlevel
-initialization.
+initialization.  To disable this behavior, if you are using sysv-rc,
+rename the "S50alsa-utils" symbolic link in /etc/rcS.d/ to
+"K50alsa-utils".
 
 Error messages
 --------------
