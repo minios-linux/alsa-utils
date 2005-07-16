@@ -9,5 +9,5 @@ TODO in release after 1.0.9a
 TODO each time
 ~~~~~~~~~~~~~~
 * Check Ubuntu patches at http://people.ubuntulinux.org/~scott/patches/
-* Update debian/ChangeLog from release announcement
+* Update debian/changelog.ALSA from release announcement
 

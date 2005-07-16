@@ -85,7 +85,7 @@ binary-arch: build install
 		debian/alsa-utils/usr/share/doc/alsa-utils/PATCHES.Debian
 	cp alsamixer/README \
 		debian/alsa-utils/usr/share/doc/alsa-utils/README.alsamixer
-	dh_installchangelogs debian/ChangeLog
+	dh_installchangelogs debian/changelog.ALSA
 	dh_installmenu
 	dh_strip
 	dh_compress
