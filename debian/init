@@ -251,7 +251,7 @@ reset()
 		RESET_RETURNSTATUS=0
 		if ! [ -d /proc/asound ] ; then
 			[ "$1" ] && RESET_RETURNSTATUS=1
-			print_end_msg "$RESET_RETURNSTATUS" "done (not loaded)." "failed (not loaded)."
+			print_end_msg "$RESET_RETURNSTATUS" "done (none loaded)." "failed (none loaded)."
 			return $RESET_RETURNSTATUS
 		fi
 		sanify_levels all || RESET_RETURNSTATUS=1
@@ -281,7 +281,7 @@ start()
 		START_RETURNSTATUS=0
 		if ! [ -d /proc/asound ] ; then
 			[ "$1" ] && START_RETURNSTATUS=1
-			print_end_msg "$START_RETURNSTATUS" "done (not loaded)." "failed (not loaded)."
+			print_end_msg "$START_RETURNSTATUS" "done (none loaded)." "failed (none loaded)."
 			return $START_RETURNSTATUS
 		fi
 		if ! restore_levels all >/dev/null 2>&1 ; then
@@ -317,7 +317,7 @@ stop()
 		STOP_RETURNSTATUS=0
 		if ! [ -d /proc/asound ] ; then
 			[ "$1" ] && STOP_RETURNSTATUS=1
-			print_end_msg "$STOP_RETURNSTATUS" "done (not loaded)." "failed (not loaded)."
+			print_end_msg "$STOP_RETURNSTATUS" "done (none loaded)." "failed (none loaded)."
 			return $STOP_RETURNSTATUS
 		fi
 		store_levels all || STOP_RETURNSTATUS=1
