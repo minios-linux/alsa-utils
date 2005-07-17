@@ -7,7 +7,8 @@ alsa-utils (1.0.9a-4) UNRELEASED; urgency=low
       now uses the new udev mechanism.
     - Suggest udev >= 0.060
     - Conflict with alsa-base <= 1.0.9b-2
-    - Add alsa-utils initscript
+    - Create alsa-utils initscript from part of old alsa initscrit;
+      add "reset" method
     - Don't keep runlevels_save feature
     - Don't keep default file
     - Don't keep debconf question about saving mixer levels.
