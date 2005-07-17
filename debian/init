@@ -11,22 +11,26 @@
 
 set -e
 
-PATH=/usr/local/sbin:/sbin:/usr/sbin:/usr/local/bin:/bin:/usr/bin
-
-#. /lib/lsb/init-functions
-
-
-MYNAME=/etc/init.d/alsa-utils
-
 # Exit silently if package is no longer installed
 [ -d /lib/alsa-utils ] || exit 0
 
+PATH=/usr/local/sbin:/sbin:/usr/sbin:/usr/local/bin:/bin:/usr/bin
+
+if [ -r /lib/lsb/init-functions ] ; then
+	. /lib/lsb/init-functions
+	print_warning_msg() { log_warning_msg "$@" ; }
+	print_begin_msg() { log_begin_msg "$@" ; }
+	print_end_msg() { log_end_msg "$1" ; }
+else
+	print_warning_msg() { echo -n "$*" >&2 ; }
+	print_begin_msg() { echo -n "$*" ; }
+	print_end_msg() { case "$1" in (0) echo "$2" ;; (*) echo "$3" ;; esac ; }
+fi
+
+MYNAME=/etc/init.d/alsa-utils
+
 # $* MESSAGE
-# Doesn't print a newline!
-warn()
-{
-	echo -n "${MYNAME}: Warning: $* " >&2
-}
+warn() { print_warning_msg "${MYNAME}: Warning: $* " ; }
 
 # $1 PROGRAM
 executable() {
@@ -37,14 +41,9 @@ executable() {
 	which "$1" >/dev/null 2>&1
 }
 
-# Exit with a warning if programs in /usr/ are not available
-executable amixer || { warn "No amixer program available." ; echo ; exit 1 ; }
+executable amixer || { echo "${MYNAME}: Error: No amixer program available." >&2 ; exit 1 ; }
 
-bugout()
-{
-	echo "${MYNAME}: Programming error" >&2
-	exit 123
-}
+bugout() { echo "${MYNAME}: Programming error" >&2 ; exit 123 ; }
 
 # $1 CARD | "all"
 restore_levels()
@@ -239,35 +238,35 @@ mute_and_zero_levels()
 }
 
 
+# If the card is specified in $2 then regard it as an error
+# if that card is not present.  If $2 is empty then don't
+# regard it as an error.
+
 # $1 [CARD | "" | "all"]
 reset()
 {
-	RESET_RETURNSTATUS=0
 	case "$1" in
 	  ""|all)
-		echo -n "Resetting ALSA..."
+		print_begin_msg "Resetting ALSA..."
+		RESET_RETURNSTATUS=0
 		if ! [ -d /proc/asound ] ; then
-			echo "done (not loaded)."
+			[ "$1" ] && RESET_RETURNSTATUS=1
+			print_end_msg "$RESET_RETURNSTATUS" "done (not loaded)." "failed (not loaded)."
 			return $RESET_RETURNSTATUS
 		fi
 		sanify_levels all || RESET_RETURNSTATUS=1
-		case "$RESET_RETURNSTATUS" in
-		  0) echo "done." ;;
-		  *) echo "failed." ;;
-		esac
+		print_end_msg "$RESET_RETURNSTATUS" "done." "failed."
 		return $RESET_RETURNSTATUS
 		;;
 	  *)
-		echo -n "Resetting ALSA card ${1}..."
+		print_begin_msg "Resetting ALSA card ${1}..."
 		if ! { [ -d "/proc/asound/card$1" ] || [ -d "/proc/asound/$1" ] ; } ; then
-			echo "done (not loaded)."
-			return $RESET_RETURNSTATUS
+			print_end_msg 1 "" "failed (not loaded)."
+			return 1
 		fi
+		RESET_RETURNSTATUS=0
 		sanify_levels "$1" || RESET_RETURNSTATUS=1
-		case "$RESET_RETURNSTATUS" in
-		  0) echo "done." ;;
-		  *) echo "failed." ;;
-		esac
+		print_end_msg "$RESET_RETURNSTATUS" "done." "failed."
 		return $RESET_RETURNSTATUS
 		;;
 	esac
@@ -276,38 +275,34 @@ reset()
 # $1 [CARD | "" | "all"]
 start()
 {
-	START_RETURNSTATUS=0
 	case "$1" in
 	  ""|all)
-		echo -n "Setting up ALSA..."
+		print_begin_msg "Setting up ALSA..."
+		START_RETURNSTATUS=0
 		if ! [ -d /proc/asound ] ; then
-			echo "done (not loaded)."
+			[ "$1" ] && START_RETURNSTATUS=1
+			print_end_msg "$START_RETURNSTATUS" "done (not loaded)." "failed (not loaded)."
 			return $START_RETURNSTATUS
 		fi
 		if ! restore_levels all >/dev/null 2>&1 ; then
 			sanify_levels all || START_RETURNSTATUS=1
 			restore_levels all || :
 		fi
-		case "$START_RETURNSTATUS" in
-		  0) echo "done." ;;
-		  *) echo "failed." ;;
-		esac
+		print_end_msg "$START_RETURNSTATUS" "done." "failed."
 		return $START_RETURNSTATUS
 		;;
 	  *)
-		echo -n "Setting up ALSA card ${1}..."
+		print_begin_msg "Setting up ALSA card ${1}..."
 		if ! { [ -d "/proc/asound/card$1" ] || [ -d "/proc/asound/$1" ] ; } ; then
-			echo "done (not loaded)."
-			return $START_RETURNSTATUS
+			print_end_msg 1 "" "failed (not loaded)."
+			return 1
 		fi
+		START_RETURNSTATUS=0
 		if ! restore_levels "$1" ; then
 			sanify_levels "$1" || START_RETURNSTATUS=1
 			restore_levels "$1" || :
 		fi
-		case "$START_RETURNSTATUS" in
-		  0) echo "done." ;;
-		  *) echo "failed." ;;
-		esac
+		print_end_msg "$START_RETURNSTATUS" "done." "failed."
 		return $START_RETURNSTATUS
 		;;
 	esac
@@ -316,42 +311,30 @@ start()
 # $1 [CARD | "" | "all" ]
 stop()
 {
-	STOP_RETURNSTATUS=0
 	case "$1" in
-	  "")
-		echo -n "Shutting down ALSA..."
+	  ""|all)
+		print_begin_msg "Shutting down ALSA..."
+		STOP_RETURNSTATUS=0
 		if ! [ -d /proc/asound ] ; then
-			echo "done (not loaded)."
+			[ "$1" ] && STOP_RETURNSTATUS=1
+			print_end_msg "$STOP_RETURNSTATUS" "done (not loaded)." "failed (not loaded)."
 			return $STOP_RETURNSTATUS
 		fi
 		store_levels all || STOP_RETURNSTATUS=1
 		mute_and_zero_levels all || STOP_RETURNSTATUS=1
-		case "$STOP_RETURNSTATUS" in
-		  0) echo "done." ;;
-		  *) echo "failed." ;;
-		esac
-		return $STOP_RETURNSTATUS
-		;;
-	  all)
-		echo -n "Shutting down ALSA..."
-		[ -d /proc/asound ] || { echo "done (not loaded)." ; return $STOP_RETURNSTATUS ; }
-		store_levels all || STOP_RETURNSTATUS=1
-		mute_and_zero_levels all || STOP_RETURNSTATUS=1
-		case "$STOP_RETURNSTATUS" in
-		  0) echo "done." ;;
-		  *) echo "failed." ;;
-		esac
+		print_end_msg "$STOP_RETURNSTATUS" "done." "failed."
 		return $STOP_RETURNSTATUS
 		;;
 	  *)
-		echo -n "Shutting down ALSA card ${1}..."
-		[ -d "/proc/asound/card$1" ] || [ -d "/proc/asound/$1" ] || { echo "done (not loaded)." ; return $STOP_RETURNSTATUS ; }
+		print_begin_msg "Shutting down ALSA card ${1}..."
+		if ! { [ -d "/proc/asound/card$1" ] || [ -d "/proc/asound/$1" ] ; } ; then
+			print_end_msg 1 "" "failed (not loaded)."
+			return 1
+		fi
+		STOP_RETURNSTATUS=0
 		store_levels "$1" || STOP_RETURNSTATUS=1
 		mute_and_zero_levels "$1" || STOP_RETURNSTATUS=1
-		case "$STOP_RETURNSTATUS" in
-		  0) echo "done." ;;
-		  *) echo "failed." ;;
-		esac
+		print_end_msg "$STOP_RETURNSTATUS" "done." "failed."
 		return $STOP_RETURNSTATUS
 		;;
 	esac

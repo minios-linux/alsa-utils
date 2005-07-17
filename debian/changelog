@@ -1,4 +1,4 @@
-alsa-utils (1.0.9a-4) UNRELEASED; urgency=low
+alsa-utils (1.0.9a-5) UNRELEASED; urgency=low
 
   * Thomas Hood 
     - Add set-default-soundcard from Ubuntu and consequently:
@@ -7,8 +7,11 @@ alsa-utils (1.0.9a-4) UNRELEASED; urgency=low
       now uses the new udev mechanism.
     - Suggest udev >= 0.060
     - Conflict with alsa-base <= 1.0.9b-2
-    - Create alsa-utils initscript from part of old alsa initscrit;
-      add "reset" method
+    - Create alsa-utils initscript
+      + Start with old alsa initscript
+      + Add "reset" method
+      + Make it use lib init functions if they are available (thus
+        rendering it unnecessary for Ubuntu to patch the script)
     - Don't keep runlevels_save feature
     - Don't keep default file
     - Don't keep debconf question about saving mixer levels.
