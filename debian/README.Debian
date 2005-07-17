@@ -35,6 +35,10 @@ they were saved (see above).  The levels are stored in the file
 program is not available then amixer is used to set mixer levels to
 "reasonable" default values.
 
+To set mixer levels to "reasonable" default values from the command
+line (without trying to restore saved values), run
+"/etc/init.d/alsa-utils reset".
+
 For modular drivers on a udev system, the /lib/alsa/udev script runs
 the initscript "start" method after a driver has initialized and its
 associated control device has been created.
