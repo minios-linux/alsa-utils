@@ -26,7 +26,6 @@ MYNAME=/etc/init.d/alsa-utils
 warn()
 {
 	echo -n "${MYNAME}: Warning: $* " >&2
-	#log_warning_msg "${MYNAME}: Warning: $* "
 }
 
 # $1 PROGRAM
@@ -241,24 +240,54 @@ mute_and_zero_levels()
 
 
 # $1 [CARD | "" | "all"]
+reset()
+{
+	RESET_RETURNSTATUS=0
+	case "$1" in
+	  ""|all)
+		echo -n "Resetting ALSA..."
+		if ! [ -d /proc/asound ] ; then
+			echo "done (not loaded)."
+			return $RESET_RETURNSTATUS
+		fi
+		sanify_levels all || RESET_RETURNSTATUS=1
+		case "$RESET_RETURNSTATUS" in
+		  0) echo "done." ;;
+		  *) echo "failed." ;;
+		esac
+		return $RESET_RETURNSTATUS
+		;;
+	  *)
+		echo -n "Resetting ALSA card ${1}..."
+		if ! { [ -d "/proc/asound/card$1" ] || [ -d "/proc/asound/$1" ] ; } ; then
+			echo "done (not loaded)."
+			return $RESET_RETURNSTATUS
+		fi
+		sanify_levels "$1" || RESET_RETURNSTATUS=1
+		case "$RESET_RETURNSTATUS" in
+		  0) echo "done." ;;
+		  *) echo "failed." ;;
+		esac
+		return $RESET_RETURNSTATUS
+		;;
+	esac
+}
+
+# $1 [CARD | "" | "all"]
 start()
 {
 	START_RETURNSTATUS=0
 	case "$1" in
 	  ""|all)
 		echo -n "Setting up ALSA..."
-		#log_begin_msg "Setting up ALSA..."
-		[ -d /proc/asound ] || { echo "done (not loaded)." ; return $START_RETURNSTATUS ; }
 		if ! [ -d /proc/asound ] ; then
 			echo "done (not loaded)."
-			#log_end_msg $START_RETURNSTATUS
 			return $START_RETURNSTATUS
 		fi
 		if ! restore_levels all >/dev/null 2>&1 ; then
 			sanify_levels all || START_RETURNSTATUS=1
 			restore_levels all || :
 		fi
-		#log_end_msg $START_RETURNSTATUS
 		case "$START_RETURNSTATUS" in
 		  0) echo "done." ;;
 		  *) echo "failed." ;;
@@ -267,7 +296,10 @@ start()
 		;;
 	  *)
 		echo -n "Setting up ALSA card ${1}..."
-		[ -d "/proc/asound/card$1" ] || [ -d "/proc/asound/$1" ] || { echo "done (not loaded)." ; return $START_RETURNSTATUS ; }
+		if ! { [ -d "/proc/asound/card$1" ] || [ -d "/proc/asound/$1" ] ; } ; then
+			echo "done (not loaded)."
+			return $START_RETURNSTATUS
+		fi
 		if ! restore_levels "$1" ; then
 			sanify_levels "$1" || START_RETURNSTATUS=1
 			restore_levels "$1" || :
@@ -288,15 +320,12 @@ stop()
 	case "$1" in
 	  "")
 		echo -n "Shutting down ALSA..."
-		#log_begin_msg "Shutting down ALSA..."
 		if ! [ -d /proc/asound ] ; then
 			echo "done (not loaded)."
-			#log_end_msg $STOP_RETURNSTATUS
 			return $STOP_RETURNSTATUS
 		fi
 		store_levels all || STOP_RETURNSTATUS=1
 		mute_and_zero_levels all || STOP_RETURNSTATUS=1
-		#log_end_msg $STOP_RETURNSTATUS
 		case "$STOP_RETURNSTATUS" in
 		  0) echo "done." ;;
 		  *) echo "failed." ;;
@@ -341,8 +370,11 @@ case "$1" in
 	start $2 || EXITSTATUS=1
 	exit $EXITSTATUS
 	;;
+  reset)
+	reset $2 || exit $?
+	;;
   *)
-	echo "Usage: $MYNAME {start [CARD]|stop [CARD]|restart [CARD]}" >&2
+	echo "Usage: $MYNAME {start [CARD]|stop [CARD]|restart [CARD]|reset [CARD]}" >&2
 	exit 3
 	;;
 esac
