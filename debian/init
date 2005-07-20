@@ -242,102 +242,65 @@ mute_and_zero_levels()
 # if that card is not present.  If $2 is empty then don't
 # regard it as an error.
 
+card_OK()
+{
+	[ "$1" ] || return 0
+	if [ "$1" = all ] ; then
+		[ -d /proc/asound ]
+		return $?
+	else
+		[ -d "/proc/asound/card$CARD" ] || [ -d "/proc/asound/$CARD" ]
+		return $?
+	fi
+}
+
 # $1 [CARD | "" | "all"]
 reset()
 {
-	case "$1" in
-	  ""|all)
-		print_begin_msg "Resetting ALSA..."
-		RESET_RETURNSTATUS=0
-		if ! [ -d /proc/asound ] ; then
-			[ "$1" ] && RESET_RETURNSTATUS=1
-			print_end_msg "$RESET_RETURNSTATUS" "done (none loaded)" "failed (none loaded)"
-			return $RESET_RETURNSTATUS
-		fi
-		sanify_levels all || RESET_RETURNSTATUS=1
-		print_end_msg "$RESET_RETURNSTATUS" "done" "failed"
-		return $RESET_RETURNSTATUS
-		;;
-	  *)
-		print_begin_msg "Resetting ALSA card ${1}..."
-		if ! { [ -d "/proc/asound/card$1" ] || [ -d "/proc/asound/$1" ] ; } ; then
-			print_end_msg 1 "" "failed (not loaded)"
-			return 1
-		fi
-		RESET_RETURNSTATUS=0
-		sanify_levels "$1" || RESET_RETURNSTATUS=1
-		print_end_msg "$RESET_RETURNSTATUS" "done" "failed"
-		return $RESET_RETURNSTATUS
-		;;
+	RESET_RETURNSTATUS=0
+	CARD="$1"
+	case "$CARD" in
+	  ""|all) CARD=all ; print_begin_msg "Resetting ALSA..." ;;
+	  *) print_begin_msg "Resetting ALSA card ${CARD}..." ;;
 	esac
+	card_OK "$CARD" || print_end_msg $( [ "$1" ] ; echo $? ; ) "done (none loaded)" "failed (none loaded)"
+	sanify_levels "$CARD" || RESET_RETURNSTATUS=1
+	print_end_msg "$RESET_RETURNSTATUS" "done" "failed"
+	return $RESET_RETURNSTATUS
 }
 
 # $1 [CARD | "" | "all"]
 start()
 {
-	case "$1" in
-	  ""|all)
-		print_begin_msg "Setting up ALSA..."
-		START_RETURNSTATUS=0
-		if ! [ -d /proc/asound ] ; then
-			[ "$1" ] && START_RETURNSTATUS=1
-			print_end_msg "$START_RETURNSTATUS" "done (none loaded)" "failed (none loaded)"
-			return $START_RETURNSTATUS
-		fi
-		if ! restore_levels all >/dev/null 2>&1 ; then
-			sanify_levels all || START_RETURNSTATUS=1
-			restore_levels all || :
-		fi
-		print_end_msg "$START_RETURNSTATUS" "done" "failed"
-		return $START_RETURNSTATUS
-		;;
-	  *)
-		print_begin_msg "Setting up ALSA card ${1}..."
-		if ! { [ -d "/proc/asound/card$1" ] || [ -d "/proc/asound/$1" ] ; } ; then
-			print_end_msg 1 "" "failed (not loaded)"
-			return 1
-		fi
-		START_RETURNSTATUS=0
-		if ! restore_levels "$1" ; then
-			sanify_levels "$1" || START_RETURNSTATUS=1
-			restore_levels "$1" || :
-		fi
-		print_end_msg "$START_RETURNSTATUS" "done" "failed"
-		return $START_RETURNSTATUS
-		;;
+	START_RETURNSTATUS=0
+	CARD="$1"
+	case "$CARD" in
+	  ""|all) CARD=all ; print_begin_msg "Setting up ALSA..." ;;
+	  *) print_begin_msg "Setting up ALSA card ${CARD}..." ;;
 	esac
+	card_OK "$CARD" || print_end_msg $( [ "$1" ] ; echo $? ; ) "done (none loaded)" "failed (none loaded)"
+	if ! restore_levels "$CARD" ; then
+		sanify_levels "$CARD" || START_RETURNSTATUS=1
+		restore_levels "$CARD" || :
+	fi
+	print_end_msg "$START_RETURNSTATUS" "done" "failed"
+	return $START_RETURNSTATUS
 }
 
 # $1 [CARD | "" | "all" ]
 stop()
 {
-	case "$1" in
-	  ""|all)
-		print_begin_msg "Shutting down ALSA..."
-		STOP_RETURNSTATUS=0
-		if ! [ -d /proc/asound ] ; then
-			[ "$1" ] && STOP_RETURNSTATUS=1
-			print_end_msg "$STOP_RETURNSTATUS" "done (none loaded)" "failed (none loaded)"
-			return $STOP_RETURNSTATUS
-		fi
-		store_levels all || STOP_RETURNSTATUS=1
-		mute_and_zero_levels all || STOP_RETURNSTATUS=1
-		print_end_msg "$STOP_RETURNSTATUS" "done" "failed"
-		return $STOP_RETURNSTATUS
-		;;
-	  *)
-		print_begin_msg "Shutting down ALSA card ${1}..."
-		if ! { [ -d "/proc/asound/card$1" ] || [ -d "/proc/asound/$1" ] ; } ; then
-			print_end_msg 1 "" "failed (not loaded)"
-			return 1
-		fi
-		STOP_RETURNSTATUS=0
-		store_levels "$1" || STOP_RETURNSTATUS=1
-		mute_and_zero_levels "$1" || STOP_RETURNSTATUS=1
-		print_end_msg "$STOP_RETURNSTATUS" "done" "failed"
-		return $STOP_RETURNSTATUS
-		;;
+	STOP_RETURNSTATUS=0
+	CARD="$1"
+	case "$CARD" in
+	  ""|all) CARD=all ; print_begin_msg "Shutting down ALSA..." ;;
+	  *) print_begin_msg "Shutting down ALSA card ${CARD}..." ;;
 	esac
+	card_OK "$CARD" || print_end_msg $( [ "$1" ] ; echo $? ; ) "done (none loaded)" "failed (none loaded)"
+	store_levels "$CARD" || STOP_RETURNSTATUS=1
+	mute_and_zero_levels "$CARD" || STOP_RETURNSTATUS=1
+	print_end_msg "$STOP_RETURNSTATUS" "done" "failed"
+	return $STOP_RETURNSTATUS
 }
 
 case "$1" in
