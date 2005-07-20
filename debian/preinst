@@ -17,3 +17,6 @@ case "$1" in
 	;;
 # abort-upgrade)
 esac
+
+#DEBHELPER#
+
