@@ -9,7 +9,7 @@
 # levels on bootup, rename the "S50alsa-utils" symbolic link in
 # /etc/rcS.d/ to "K50alsa-utils".
 
-set -e
+# Don't use set -e; check exit status instead
 
 # Exit silently if package is no longer installed
 [ -d /lib/alsa-utils ] || exit 0
@@ -18,13 +18,13 @@ PATH=/usr/local/sbin:/sbin:/usr/sbin:/usr/local/bin:/bin:/usr/bin
 
 if [ -r /lib/lsb/init-functions ] ; then
 	. /lib/lsb/init-functions
-	print_warning_msg() { log_warning_msg "$@" ; }
-	print_begin_msg() { log_begin_msg "$@" ; }
-	print_end_msg() { log_end_msg "$1" ; }
+	print_warning_msg() { log_warning_msg "$*" ; }
+	print_begin_msg() { log_begin_msg "$*" ; }
+	print_end_msg_and_exit() { log_end_msg "$1" ; exit $1 ; }
 else
 	print_warning_msg() { echo -n "$*" >&2 ; }
 	print_begin_msg() { echo -n "$*" ; }
-	print_end_msg() { case "$1" in (0) echo "${2}." ;; (*) echo "${3}." ;; esac ; }
+	print_end_msg_and_exit() { case "$1" in (0) echo "${2}." ;; (*) echo "${3}." ;; esac ; exit $1 ; }
 fi
 
 MYNAME=/etc/init.d/alsa-utils
@@ -45,7 +45,7 @@ executable amixer || { echo "${MYNAME}: Error: No amixer program available." >&2
 
 bugout() { echo "${MYNAME}: Programming error" >&2 ; exit 123 ; }
 
-# $1 CARD | "all"
+# $1 <card ID> | "all"
 restore_levels()
 {
 	[ -f /var/lib/alsa/asound.state ] || return 1
@@ -66,7 +66,7 @@ restore_levels()
 	fi
 }
 
-# $1 CARD | "all"
+# $1 <card ID> | "all"
 store_levels()
 {
 	CARD="$1"
@@ -99,8 +99,8 @@ filter_amixer_output()
 # No card has all the controls and so some of the attempts are bound to fail.
 # Because of this, the functions can't return useful status values.
 
-# $1 CONTROL
-# $2 LEVEL
+# $1 <control>
+# $2 <level>
 # $CARDOPT
 unmute_and_set_level()
 {
@@ -109,7 +109,7 @@ unmute_and_set_level()
 	return 0
 }
 
-# $1 CONTROL
+# $1 <control>
 # $CARDOPT
 mute_and_zero_level()
 {
@@ -118,7 +118,7 @@ mute_and_zero_level()
 	return 0
 }
 
-# $1 CONTROL
+# $1 <control>
 # $2 "on" | "off"
 # $CARDOPT
 switch_control()
@@ -128,7 +128,7 @@ switch_control()
 	return 0
 }
 
-# $1 CARD
+# $1 <card ID>
 sanify_levels_on_card()
 {
 	# This code is based on code from the alsaconf program
@@ -170,7 +170,7 @@ sanify_levels_on_card()
 	return 0
 }
 
-# $1 CARD | "all"
+# $1 <card ID> | "all"
 sanify_levels()
 {
 	TTSDML_RETURNSTATUS=0
@@ -187,7 +187,7 @@ sanify_levels()
 	return $TTSDML_RETURNSTATUS
 }
 
-# $1 CARD
+# $1 <card ID>
 mute_and_zero_levels_on_card()
 {
 	CARDOPT="-c $1"
@@ -220,7 +220,7 @@ mute_and_zero_levels_on_card()
 	return 0
 }
 
-# $1 CARD | "all"
+# $1 <card ID> | "all"
 mute_and_zero_levels()
 {
 	TTZML_RETURNSTATUS=0
@@ -242,82 +242,61 @@ mute_and_zero_levels()
 # if that card is not present.  If $2 is empty then don't
 # regard it as an error.
 
+# $1 <card ID> | "all"
 card_OK()
 {
-	[ "$1" ] || return 0
+	[ "$1" ] || bugout
 	if [ "$1" = all ] ; then
 		[ -d /proc/asound ]
 		return $?
 	else
-		[ -d "/proc/asound/card$CARD" ] || [ -d "/proc/asound/$CARD" ]
+		[ -d "/proc/asound/card$1" ] || [ -d "/proc/asound/$1" ]
 		return $?
 	fi
 }
 
-# $1 [CARD | "" | "all"]
-reset()
-{
-	RESET_RETURNSTATUS=0
-	CARD="$1"
-	case "$CARD" in
-	  ""|all) CARD=all ; print_begin_msg "Resetting ALSA..." ;;
-	  *) print_begin_msg "Resetting ALSA card ${CARD}..." ;;
-	esac
-	card_OK "$CARD" || print_end_msg $( [ "$1" ] ; echo $? ; ) "done (none loaded)" "failed (none loaded)"
-	sanify_levels "$CARD" || RESET_RETURNSTATUS=1
-	print_end_msg "$RESET_RETURNSTATUS" "done" "failed"
-	return $RESET_RETURNSTATUS
-}
-
-# $1 [CARD | "" | "all"]
-start()
-{
-	START_RETURNSTATUS=0
-	CARD="$1"
-	case "$CARD" in
-	  ""|all) CARD=all ; print_begin_msg "Setting up ALSA..." ;;
-	  *) print_begin_msg "Setting up ALSA card ${CARD}..." ;;
-	esac
-	card_OK "$CARD" || print_end_msg $( [ "$1" ] ; echo $? ; ) "done (none loaded)" "failed (none loaded)"
-	if ! restore_levels "$CARD" ; then
-		sanify_levels "$CARD" || START_RETURNSTATUS=1
-		restore_levels "$CARD" || :
-	fi
-	print_end_msg "$START_RETURNSTATUS" "done" "failed"
-	return $START_RETURNSTATUS
-}
-
-# $1 [CARD | "" | "all" ]
-stop()
-{
-	STOP_RETURNSTATUS=0
-	CARD="$1"
-	case "$CARD" in
-	  ""|all) CARD=all ; print_begin_msg "Shutting down ALSA..." ;;
-	  *) print_begin_msg "Shutting down ALSA card ${CARD}..." ;;
-	esac
-	card_OK "$CARD" || print_end_msg $( [ "$1" ] ; echo $? ; ) "done (none loaded)" "failed (none loaded)"
-	store_levels "$CARD" || STOP_RETURNSTATUS=1
-	mute_and_zero_levels "$CARD" || STOP_RETURNSTATUS=1
-	print_end_msg "$STOP_RETURNSTATUS" "done" "failed"
-	return $STOP_RETURNSTATUS
-}
-
 case "$1" in
   start)
-	start $2 || exit $?
+	EXITSTATUS=0
+	TARGET_CARD="$2"
+	case "$TARGET_CARD" in
+	  ""|all) TARGET_CARD=all ; print_begin_msg "Setting up ALSA..." ;;
+	  *) print_begin_msg "Setting up ALSA card ${TARGET_CARD}..." ;;
+	esac
+	card_OK "$TARGET_CARD" || print_end_msg_and_exit "$( [ "$2" ] ; echo $? ; )" "done (none loaded)" "failed (none loaded)"
+	if ! restore_levels "$TARGET_CARD" ; then
+		sanify_levels "$TARGET_CARD" || EXITSTATUS=1
+		restore_levels "$TARGET_CARD" >/dev/null 2>&1 || :
+	fi
+	print_end_msg_and_exit "$EXITSTATUS" "done" "failed"
 	;;
   stop)
-	stop $2 || exit $?
+	EXITSTATUS=0
+	TARGET_CARD="$2"
+	case "$TARGET_CARD" in
+	  ""|all) TARGET_CARD=all ; print_begin_msg "Shutting down ALSA..." ;;
+	  *) print_begin_msg "Shutting down ALSA card ${TARGET_CARD}..." ;;
+	esac
+	card_OK "$TARGET_CARD" || print_end_msg_and_exit "$( [ "$2" ] ; echo $? ; )" "done (none loaded)" "failed (none loaded)"
+	store_levels "$TARGET_CARD" || EXITSTATUS=1
+	mute_and_zero_levels "$TARGET_CARD" || EXITSTATUS=1
+	print_end_msg_and_exit "$EXITSTATUS" "done" "failed"
 	;;
   restart|force-reload)
 	EXITSTATUS=0
-	stop $2 || EXITSTATUS=1
-	start $2 || EXITSTATUS=1
+	$0 stop || EXITSTATUS=1
+	$0 start || EXITSTATUS=1
 	exit $EXITSTATUS
 	;;
   reset)
-	reset $2 || exit $?
+	TARGET_CARD="$2"
+	case "$TARGET_CARD" in
+	  ""|all) TARGET_CARD=all ; print_begin_msg "Resetting ALSA..." ;;
+	  *) print_begin_msg "Resetting ALSA card ${TARGET_CARD}..." ;;
+	esac
+	card_OK "$TARGET_CARD" || print_end_msg_and_exit "$( [ "$2" ] ; echo $? ; )" "done (none loaded)" "failed (none loaded)"
+	sanify_levels "$TARGET_CARD"
+	print_end_msg_and_exit "$?" "done" "failed"
 	;;
   *)
 	echo "Usage: $MYNAME {start [CARD]|stop [CARD]|restart [CARD]|reset [CARD]}" >&2
