@@ -263,7 +263,7 @@ case "$1" in
 	  ""|all) TARGET_CARD=all ; print_begin_msg "Setting up ALSA..." ;;
 	  *) print_begin_msg "Setting up ALSA card ${TARGET_CARD}..." ;;
 	esac
-	card_OK "$TARGET_CARD" || print_end_msg_and_exit "$( [ "$2" ] ; echo $? ; )" "done (none loaded)" "failed (none loaded)"
+	card_OK "$TARGET_CARD" || print_end_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" "done (none loaded)" "failed (none loaded)"
 	if ! restore_levels "$TARGET_CARD" ; then
 		sanify_levels "$TARGET_CARD" || EXITSTATUS=1
 		restore_levels "$TARGET_CARD" >/dev/null 2>&1 || :
@@ -277,7 +277,7 @@ case "$1" in
 	  ""|all) TARGET_CARD=all ; print_begin_msg "Shutting down ALSA..." ;;
 	  *) print_begin_msg "Shutting down ALSA card ${TARGET_CARD}..." ;;
 	esac
-	card_OK "$TARGET_CARD" || print_end_msg_and_exit "$( [ "$2" ] ; echo $? ; )" "done (none loaded)" "failed (none loaded)"
+	card_OK "$TARGET_CARD" || print_end_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" "done (none loaded)" "failed (none loaded)"
 	store_levels "$TARGET_CARD" || EXITSTATUS=1
 	mute_and_zero_levels "$TARGET_CARD" || EXITSTATUS=1
 	print_end_msg_and_exit "$EXITSTATUS" "done" "failed"
@@ -294,7 +294,7 @@ case "$1" in
 	  ""|all) TARGET_CARD=all ; print_begin_msg "Resetting ALSA..." ;;
 	  *) print_begin_msg "Resetting ALSA card ${TARGET_CARD}..." ;;
 	esac
-	card_OK "$TARGET_CARD" || print_end_msg_and_exit "$( [ "$2" ] ; echo $? ; )" "done (none loaded)" "failed (none loaded)"
+	card_OK "$TARGET_CARD" || print_end_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" "done (none loaded)" "failed (none loaded)"
 	sanify_levels "$TARGET_CARD"
 	print_end_msg_and_exit "$?" "done" "failed"
 	;;
