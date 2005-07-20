@@ -238,10 +238,6 @@ mute_and_zero_levels()
 }
 
 
-# If the card is specified in $2 then regard it as an error
-# if that card is not present.  If $2 is empty then don't
-# regard it as an error.
-
 # $1 <card ID> | "all"
 card_OK()
 {
@@ -254,6 +250,9 @@ card_OK()
 		return $?
 	fi
 }
+
+# If a card identifier is provided in $2 then regard it as an error
+# if that card is not present; otherwise don't regard it as an error.
 
 case "$1" in
   start)
@@ -303,3 +302,4 @@ case "$1" in
 	exit 3
 	;;
 esac
+
