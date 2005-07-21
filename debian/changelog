@@ -5,20 +5,19 @@ alsa-utils (1.0.9a-5) UNRELEASED; urgency=low
     - Add "python" to Dependencies
     - Conflict with udev << 0.060 since mixer-level-restore feature
       now uses the new udev mechanism.
-    - Suggest udev >= 0.060
+    - Suggest udev >= 0.063
     - Conflict with alsa-base <= 1.0.9b-2
     - Create alsa-utils initscript
       + Start with old alsa initscript
       + Add "reset" method
       + Make it use lib init functions if they are available (thus
         rendering it unnecessary for Ubuntu to patch the script)
-    - Don't keep runlevels_save feature
-    - Don't keep default file
-    - Don't keep debconf question about saving mixer levels.
+    - Don't keep runlevels_save feature or default file and
+      don't keep debconf question about saving mixer levels.
       Whether or not to save mixer levels should now be controlled
       using a runlevel editor: levels are saved when "stop" is run.
-    - "Start" alsa-utils at S:S50; "stop" at [06]:K50
-    - The foregoing allows massive simplification of the package
+      "Start" alsa-utils at S:S50; "stop" at [06]:K50
+      The foregoing allows massive simplification of the package
     - Add /etc/alsa/modprobe-post-install.d/alsa-utils
     - Add /etc/udev/alsa-base.rules  (Closes: #316909)
     - Add /lib/alsa-utils/udev which is called by udev obeying
