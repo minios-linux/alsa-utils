@@ -131,7 +131,6 @@ switch_control()
 # $1 <card ID>
 sanify_levels_on_card()
 {
-	# This code is based on code from the alsaconf program
 	CARDOPT="-c $1"
 
 	unmute_and_set_level "Master" "80%"
@@ -140,7 +139,7 @@ sanify_levels_on_card()
 	unmute_and_set_level "Headphone" "70%"
 	unmute_and_set_level "PCM" "80%"
 	unmute_and_set_level "PCM,1" "80%"   # E.g., ess1969
-	unmute_and_set_level "DAC" "80%"   # E.g., cs46xx, envy24
+	unmute_and_set_level "DAC" "80%"     # E.g., envy24, cs46xx
 	unmute_and_set_level "DAC,0" "80%"   # E.g., envy24
 	unmute_and_set_level "DAC,1" "80%"   # E.g., envy24
 	unmute_and_set_level "Synth" "80%"
@@ -148,24 +147,27 @@ sanify_levels_on_card()
 
 	mute_and_zero_level "Mic"
 
-	# Trident/YMFPCI/emu10k1
+	# Some machines need this to be on; others need it to be off:
+	# switch_control "External Amplifier" on
+
+	# Trident/YMFPCI/emu10k1:
 	unmute_and_set_level "Wave" "80%"
 	unmute_and_set_level "Music" "80%"
 	unmute_and_set_level "AC97" "80%"
 
-	# DRC
+	# DRC:
 	unmute_and_set_level "Dynamic Range Compression" "80%"
 
-	# Digital switches on Audigy and SB Live
+	# Digital switches on Audigy and SB Live:
 	switch_control "Audigy Analog/Digital Output Jack" on
-	# ... and "SB Live Analog/Digital Output Jack" ?
+	# What about  "SB Live Analog/Digital Output Jack" ?
+
+	# Required at least for Via 823x hardware on DFI K8M800-MLVF Motherboard with kernels 2.6.10-3/4 (see ubuntu #7286):
+	switch_control "IEC958 Capture Monitor" off
 
 	# Required on some notebooks with ICH4:
 	switch_control "Headphone Jack Sense" off
 	switch_control "Line Jack Sense" off
-
-	# Required at least for Via 823x hardware on DFI K8M800-MLVF Motherboard with kernels 2.6.10-3/4 (see ubuntu #7286)
-	switch_control "IEC958 Capture Monitor" off
 
 	return 0
 }
