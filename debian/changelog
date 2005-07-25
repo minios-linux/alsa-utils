@@ -1,4 +1,4 @@
-alsa-utils (1.0.9a-5) UNRELEASED; urgency=low
+alsa-utils (1.0.9a-4) UNRELEASED; urgency=low
 
   * Thomas Hood 
     - Add set-default-soundcard from Ubuntu and consequently:
