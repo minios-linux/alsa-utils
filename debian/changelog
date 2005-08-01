@@ -1,4 +1,4 @@
-alsa-utils (1.0.9a-4) UNRELEASED; urgency=low
+alsa-utils (1.0.9a-4) unstable; urgency=low
 
   * Thomas Hood 
     - Add set-default-soundcard from Ubuntu and consequently:
@@ -26,10 +26,10 @@ alsa-utils (1.0.9a-4) UNRELEASED; urgency=low
       directory.  This means that new udev rules files should be
       introduced for any local hook scripts that were formerly in
       /etc/alsa/dev.d/.
-    - Omit out-of-date French alsaconf(8)  (Closes: #316981)
+    - Omit out-of-date French alsaconf(8)  (see: #316981)
     - Eliminate obsolete dependencies
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Tue, 28 Jun 2005 20:06:54 +0200
+ -- Jordi Mallach <jordi@debian.org>  Mon,  1 Aug 2005 21:48:24 +0200
 
 alsa-utils (1.0.9a-3) unstable; urgency=low
 
@@ -54,7 +54,7 @@ alsa-utils (1.0.9a-2) unstable; urgency=low
     - Add 99_debian_alsaconf_modprobe_ignoreinstall.dpatch
       (Closes: #306177)
 
- -- Jordi Mallach <jordi@debian.org>  Wed, 08 Jun 2005 17:10:51 +0200
+ -- Jordi Mallach <jordi@debian.org>  Wed,  8 Jun 2005 17:10:51 +0200
 
 alsa-utils (1.0.9a-1) unstable; urgency=low
 
