@@ -3,6 +3,5 @@ etc/udev/rules.d
 lib/alsa-utils
 usr/bin
 usr/sbin
-usr/share/alsa-utils
 usr/share/lintian/overrides
 var/lib/alsa
