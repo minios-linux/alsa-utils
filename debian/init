@@ -18,12 +18,12 @@ PATH=/usr/local/sbin:/sbin:/usr/sbin:/usr/local/bin:/bin:/usr/bin
 
 if [ -r /lib/lsb/init-functions ] ; then
 	. /lib/lsb/init-functions
-	print_warning_msg() { log_warning_msg "$*" ; }
-	print_begin_msg() { log_begin_msg "$*" ; }
+	print_warning_msg() { log_warning_msg "$1" ; }
+	print_begin_msg() { log_daemon_msg "${1}..." ; }
 	print_end_msg_and_exit() { log_end_msg "$1" ; exit $1 ; }
 else
-	print_warning_msg() { echo -n "$*" >&2 ; }
-	print_begin_msg() { echo -n "$*" ; }
+	print_warning_msg() { echo -n "$1" >&2 ; }
+	print_begin_msg() { echo -n "${1}..." ; }
 	print_end_msg_and_exit() { case "$1" in (0) echo "${2}." ;; (*) echo "${3}." ;; esac ; exit $1 ; }
 fi
 
@@ -261,8 +261,8 @@ case "$1" in
 	EXITSTATUS=0
 	TARGET_CARD="$2"
 	case "$TARGET_CARD" in
-	  ""|all) TARGET_CARD=all ; print_begin_msg "Setting up ALSA..." ;;
-	  *) print_begin_msg "Setting up ALSA card ${TARGET_CARD}..." ;;
+	  ""|all) TARGET_CARD=all ; print_begin_msg "Setting up ALSA" ;;
+	  *) print_begin_msg "Setting up ALSA card ${TARGET_CARD}" ;;
 	esac
 	card_OK "$TARGET_CARD" || print_end_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" "done (none loaded)" "failed (none loaded)"
 	if ! restore_levels "$TARGET_CARD" ; then
@@ -275,8 +275,8 @@ case "$1" in
 	EXITSTATUS=0
 	TARGET_CARD="$2"
 	case "$TARGET_CARD" in
-	  ""|all) TARGET_CARD=all ; print_begin_msg "Shutting down ALSA..." ;;
-	  *) print_begin_msg "Shutting down ALSA card ${TARGET_CARD}..." ;;
+	  ""|all) TARGET_CARD=all ; print_begin_msg "Shutting down ALSA" ;;
+	  *) print_begin_msg "Shutting down ALSA card ${TARGET_CARD}" ;;
 	esac
 	card_OK "$TARGET_CARD" || print_end_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" "done (none loaded)" "failed (none loaded)"
 	store_levels "$TARGET_CARD" || EXITSTATUS=1
@@ -292,8 +292,8 @@ case "$1" in
   reset)
 	TARGET_CARD="$2"
 	case "$TARGET_CARD" in
-	  ""|all) TARGET_CARD=all ; print_begin_msg "Resetting ALSA..." ;;
-	  *) print_begin_msg "Resetting ALSA card ${TARGET_CARD}..." ;;
+	  ""|all) TARGET_CARD=all ; print_begin_msg "Resetting ALSA" ;;
+	  *) print_begin_msg "Resetting ALSA card ${TARGET_CARD}" ;;
 	esac
 	card_OK "$TARGET_CARD" || print_end_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" "done (none loaded)" "failed (none loaded)"
 	sanify_levels "$TARGET_CARD"
