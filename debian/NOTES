@@ -11,3 +11,13 @@ TODO each time
 * Check Ubuntu patches at http://people.ubuntulinux.org/~scott/patches/
 * Update debian/changelog.ALSA from release announcement
 
+TODO maybe
+----------
+* Switch on 'External Amplifier'?
+  I haven't done this yet because I fear that although some systems
+  need it to be on, others need it to be off.
+  + Reasons in favor:
+    https://bugtrack.alsa-project.org/alsa-bug/view.php?id=963
+    http://lists.debian.org/debian-kernel/2004/04/msg00020.html
+  + Reasons against:
+    http://www.seismo.ethz.ch/linux/sony_vaio_t1xp_linux.html
