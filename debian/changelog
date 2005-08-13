@@ -1,9 +1,10 @@
-alsa-utils (1.0.9a-5~2) UNRELEASED; urgency=low
+alsa-utils (1.0.9a-5~3) UNRELEASED; urgency=low
 
   * Thomas Hood
     - Use newfangled (>= 3.0-2) lsb-base init functions
-    - Suggest new (>= 3.0-3) lsb-base and conflict with old
+    - Suggest new (>= 3.0-3) lsb-base and Conflict with old
     - Drop unused /usr/share/alsa-utils dir
+    - Set "Master Playback Switch" on by default  (Closes: Ubuntu#5813)
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Wed,  3 Aug 2005 19:04:15 +0200
 
