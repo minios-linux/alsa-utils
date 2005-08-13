@@ -150,6 +150,9 @@ sanify_levels_on_card()
 	# Some machines need this to be on; others need it to be off:
 	# switch_control "External Amplifier" on
 
+	# Intel P4P800-MX  (Ubuntu bug #5813)
+	switch_control "Master Playback Switch" on
+
 	# Trident/YMFPCI/emu10k1:
 	unmute_and_set_level "Wave" "80%"
 	unmute_and_set_level "Music" "80%"
