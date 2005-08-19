@@ -298,7 +298,7 @@ alsa-utils (1.0.6-1) unstable; urgency=low
       + Add 15_arecord_doc_duration:
         . Note that the default duration is zero  (Closes: #243965)
   * Jordi Mallach:
-    - debian/control: add Thomas Hood <jdthood@aglu.demon.nl> to Uploaders.
+    - debian/control: add Thomas Hood to Uploaders.
 
  -- Jordi Mallach <jordi@debian.org>  Mon, 20 Sep 2004 18:22:44 +0200
 
