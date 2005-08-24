@@ -2,10 +2,6 @@
                      for alsa-utils
 
 
-TODO in release after 1.0.9a
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-* Close: #299458, #311262, #302147
-
 TODO for each new upstream release
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 * Check Ubuntu patches at http://people.ubuntulinux.org/~scott/patches/

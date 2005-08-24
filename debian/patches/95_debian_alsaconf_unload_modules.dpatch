@@ -25,25 +25,24 @@ esac
 exit 0
 
 @DPATCH@
-diff -urNad --exclude=CVS --exclude=.svn ./alsaconf/alsaconf.in /tmp/dpep-work.HWOMFs/alsa-utils-1.0.9a/alsaconf/alsaconf.in
---- ./alsaconf/alsaconf.in	2005-06-27 19:24:03.000000000 +0200
-+++ /tmp/dpep-work.HWOMFs/alsa-utils-1.0.9a/alsaconf/alsaconf.in	2005-06-27 19:35:38.000000000 +0200
-@@ -401,14 +401,6 @@
-     rcalsasound=rcalsasound
- fi
+diff -urNad --exclude=CVS --exclude=.svn ./alsaconf/alsaconf.in /tmp/dpep-work.CMIxLX/alsa-utils-1.0.10rc1/alsaconf/alsaconf.in
+--- ./alsaconf/alsaconf.in	2005-08-24 17:04:32.000000000 +0200
++++ /tmp/dpep-work.CMIxLX/alsa-utils-1.0.10rc1/alsaconf/alsaconf.in	2005-08-24 17:05:57.000000000 +0200
+@@ -512,11 +512,13 @@
  
--    
--# MAIN
--if [ -d /proc/asound ]; then
--  $rcalsasound stop >/dev/null 2>&1
--  /sbin/rmmod dmasound dmasound_awacs 2>/dev/null
--fi
--
--
+     
+ # MAIN
++if false; then # In Debian don't do this
+ if [ -d $PROCFS/asound ]; then
+   $rcalsasound stop >/dev/null 2>&1
+   $rcalsasound unload >/dev/null 2>&1
+   /sbin/rmmod dmasound dmasound_awacs 2>/dev/null
+ fi
++fi
+ 
+ 
  cleanup () {
-     killall -9 aplay arecord >/dev/null 2>&1
-     /sbin/modprobe -r isapnp >/dev/null 2>&1
-@@ -1154,6 +1146,24 @@
+@@ -1308,6 +1310,24 @@
      date >> "$LOGFILE"
  fi
  
@@ -68,7 +67,7 @@ diff -urNad --exclude=CVS --exclude=.svn ./alsaconf/alsaconf.in /tmp/dpep-work.H
  if [ x"$legacy_probe_card" != x ]; then
      ac_opts=""
      if eval ac_try_card_$legacy_probe_card >/dev/null 2>&1; then
-@@ -1166,8 +1176,6 @@
+@@ -1320,8 +1340,6 @@
      fi
  fi
  
