@@ -2,10 +2,6 @@
                      for alsa-utils
 
 
-TODO ASAP
-~~~~~~~~~
-* Update initscript to use new Debian lsb init functions
-
 TODO in release after 1.0.9a
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 * Close: #299458, #311262, #302147
