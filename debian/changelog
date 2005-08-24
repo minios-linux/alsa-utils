@@ -4,11 +4,11 @@ alsa-utils (1.0.10rc1-1~1) UNRELEASED; urgency=low
     - Closes: #299458 (cannot control 'Capture Volume')
     - Closes: #311262 (aplay does not use standard output)
     - Closes: #302147 (man page typos)
-    - Update upstream changelog
   * Thomas Hood
+    - Update upstream changelog
     - Update 20_alsaconf_safe_tmp, 94_debian_alsaconf_modprobe_driver,
       95_debian_alsaconf_unload_modules for new upstream release
-    - Use newfangled (>= 3.0-2) lsb-base init functions
+    - Use newfangled (>= 3.0-2) lsb-base init functions and accordingly...
     - Suggest new (>= 3.0-3) version of lsb-base and Conflict with old
     - Drop unused /usr/share/alsa-utils/
     - Set "Master Playback Switch" on by default  (Closes: Ubuntu#5813)
