@@ -4,6 +4,7 @@ alsa-utils (1.0.10rc1-1~1) UNRELEASED; urgency=low
     - Closes: #299458 (cannot control 'Capture Volume')
     - Closes: #311262 (aplay does not use standard output)
     - Closes: #302147 (man page typos)
+    - Closes: #317868 (alsamixer: unexpected quit)
   * Thomas Hood
     - Update upstream changelog
     - Update 20_alsaconf_safe_tmp, 94_debian_alsaconf_modprobe_driver,
