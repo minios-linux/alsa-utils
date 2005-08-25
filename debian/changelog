@@ -11,6 +11,7 @@ alsa-utils (1.0.10rc1-1~1) UNRELEASED; urgency=low
       95_debian_alsaconf_unload_modules for new upstream release
     - Use newfangled (>= 3.0-2) lsb-base init functions and accordingly...
     - Depend on new (>= 3.0-3) version of lsb-base
+    - Build-Depend on new libasound2-dev (otherwise build fails)
     - Drop unused /usr/share/alsa-utils/
     - Set "Master Playback Switch" on by default  (Closes: Ubuntu#5813)
 
