@@ -71,7 +71,7 @@ binary-arch: build install
 	dh_installdirs
 	install $(INSTALL_UAG) -m755 debian/modprobe-post-install-part \
 		debian/alsa-utils/etc/alsa/modprobe-post-install.d/alsa-utils
-	install $(INSTALL_UAG) -m755 debian/set-default-soundcard \
+	install $(INSTALL_UAG) -m755 debian/asoundconf \
 		debian/alsa-utils/usr/bin
 	install $(INSTALL_UAG) -m644 debian/udev.rules \
 		debian/alsa-utils/etc/udev/alsa-utils.rules

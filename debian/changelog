@@ -1,4 +1,4 @@
-alsa-utils (1.0.10rc1-1~1) UNRELEASED; urgency=low
+alsa-utils (1.0.10rc1-1~2) UNRELEASED; urgency=low
 
   * New upstream release
     - Closes: #299458 (cannot control 'Capture Volume')
@@ -10,10 +10,11 @@ alsa-utils (1.0.10rc1-1~1) UNRELEASED; urgency=low
     - Update 20_alsaconf_safe_tmp, 94_debian_alsaconf_modprobe_driver,
       95_debian_alsaconf_unload_modules for new upstream release
     - Use newfangled (>= 3.0-2) lsb-base init functions and accordingly...
+    - Set "Master Playback Switch" on by default  (Closes: Ubuntu#5813)
+    - Add Martin Pitt's asoundconf program; remove set-default-soundcard
     - Depend on new (>= 3.0-3) version of lsb-base
     - Build-Depend on new libasound2-dev (otherwise build fails)
     - Drop unused /usr/share/alsa-utils/
-    - Set "Master Playback Switch" on by default  (Closes: Ubuntu#5813)
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Wed, 24 Aug 2005 16:43:06 +0200
 
