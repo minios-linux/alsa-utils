@@ -1,4 +1,4 @@
-.TH asoundconf "1" "27 Aug 2005"
+.TH asoundconf "1" "29 Aug 2005"
 .SH NAME
 asoundconf \- Utility to read and change the user's ALSA library configuration
 .SH SYNOPSIS
@@ -18,26 +18,36 @@ The .asoundrc-asoundconf file should not be edited by hand!
 .PP
 The .asoundrc-asoundconf file only has an effect
 on the ALSA library
-if it is included by the user's .asoundrc file.
+if it is included by the user's .asoundrc file,
+also located in the user's home directory.
 When
 .B asoundconf
 is run and it finds either
-that the .asoundrc file does not exist
+that the ~/.asoundrc file does not exist
 or that the file exists and contains the markers
 of the obsolete
 .B set\-default\-soundcard
 program then
 .B asoundconf
-adds the required inclusion statement to .asoundrc.
-Otherwise
+adds the required inclusion statement to ~/.asoundrc;
+otherwise
 .B asoundconf
-does not change .asoundrc.
+does not change ~/.asoundrc.
 Hence, if you want to disable control
 of ALSA library configuration parameters by
 .B asoundconf
 then simply comment out this inclusion statement
-but do not delete the file.
-(It is OK for .asoundrc to be an empty file.)
+but do not delete the ~/.asoundrc file.
+(It is OK for ~/.asoundrc to be an empty file.)
+.SH FILES
+.TP
+.I ~/.asoundrc
+user-specific ALSA library configuration file
+.TP
+.I ~/.asoundrc-asoundconf
+file containing
+.BR asoundconf -managed
+parameter settings
 .SH AUTHOR
 This program was written by Martin Pitt <martin.pitt@ubuntu.com>
 for Ubuntu.
