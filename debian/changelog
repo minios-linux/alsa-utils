@@ -9,11 +9,10 @@ alsa-utils (1.0.10rc1-1~2) UNRELEASED; urgency=low
     - Update upstream changelog
     - Update 20_alsaconf_safe_tmp, 94_debian_alsaconf_modprobe_driver,
       95_debian_alsaconf_unload_modules for new upstream release
-    - Use newfangled (>= 3.0-2) lsb-base init functions and accordingly...
+    - Use newfangled (>= 3.0-2) lsb-base init functions if available
     - Set "Master Playback Switch" on by default  (Closes: Ubuntu#5813)
     - Add Martin Pitt's asoundconf program  (addresses #199226)
     - Remove obsolete set-default-soundcard program
-    - Depend on new (>= 3.0-3) version of lsb-base
     - Build-Depend on new libasound2-dev (otherwise build fails)
     - Drop unused /usr/share/alsa-utils/
 
