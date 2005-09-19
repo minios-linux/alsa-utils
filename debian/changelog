@@ -1,4 +1,4 @@
-alsa-utils (1.0.10rc1-1~3) UNRELEASED; urgency=low
+alsa-utils (1.0.9+1.0.10rc1-1) experimental; urgency=low
 
   * New upstream release
     - Closes: #299458 (cannot control 'Capture Volume')
@@ -18,7 +18,7 @@ alsa-utils (1.0.10rc1-1~3) UNRELEASED; urgency=low
     - initscript: Don't set "Audigy Analog/Digital Output Jack"
       The driver should set this up properly
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Wed, 24 Aug 2005 16:43:06 +0200
+ -- Jordi Mallach <jordi@debian.org>  Mon, 19 Sep 2005 21:39:08 +0200
 
 alsa-utils (1.0.9a-4) unstable; urgency=low
 
