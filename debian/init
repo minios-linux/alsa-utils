@@ -146,9 +146,6 @@ sanify_levels_on_card()
 
 	mute_and_zero_level "Mic"
 
-	# Some machines need this to be on; others need it to be off:
-	# switch_control "External Amplifier" on
-
 	# Intel P4P800-MX  (Ubuntu bug #5813)
 	switch_control "Master Playback Switch" on
 
@@ -160,16 +157,19 @@ sanify_levels_on_card()
 	# DRC:
 	unmute_and_set_level "Dynamic Range Compression" "80%"
 
-	# Digital switches on Audigy and SB Live:
-	switch_control "Audigy Analog/Digital Output Jack" on
-	# What about  "SB Live Analog/Digital Output Jack" ?
-
 	# Required at least for Via 823x hardware on DFI K8M800-MLVF Motherboard with kernels 2.6.10-3/4 (see ubuntu #7286):
 	switch_control "IEC958 Capture Monitor" off
 
 	# Required on some notebooks with ICH4:
 	switch_control "Headphone Jack Sense" off
 	switch_control "Line Jack Sense" off
+
+	# Some machines need one or more of these to be on;
+	# others need one or more of these to be off:
+	#
+	# switch_control "External Amplifier" on
+	# switch_control "Audigy Analog/Digital Output Jack" on
+	# switch_control "SB Live Analog/Digital Output Jack" on
 
 	return 0
 }
