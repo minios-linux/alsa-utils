@@ -1,7 +1,8 @@
-alsa-utils (1.0.9+1.0.10rc1-2~1) UNRELEASED; urgency=low
+alsa-utils (1.0.9+1.0.10rc1-2~2) UNRELEASED; urgency=low
 
   * Thomas Hood
     - debian/control: s/Architecture: any/Architecture: $LINUX_ARCHES/
+    - Remove z60_alsa-utils.rules on purge  (Closes: #330035)
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Fri, 23 Sep 2005 12:02:11 +0200
 
