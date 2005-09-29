@@ -23,6 +23,8 @@ mere "alsactl restore" it takes the following steps in the "start" method:
 This would run faster than the current code and might deal better with
 driver upgrades.
 
+See https://bugzilla.ubuntu.com/show_bug.cgi?id=15585
+
 
 TODO for each new upstream release
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
