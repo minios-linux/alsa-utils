@@ -1,8 +1,9 @@
-alsa-utils (1.0.9+1.0.10rc1-2~2) UNRELEASED; urgency=low
+alsa-utils (1.0.9+1.0.10rc1-2~3) UNRELEASED; urgency=low
 
   * Thomas Hood
     - debian/control: s/Architecture: any/Architecture: $LINUX_ARCHES/
     - Remove z60_alsa-utils.rules on purge  (Closes: #330035)
+    - Don't use /usr/bin/env in asoundconf shebang
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Fri, 23 Sep 2005 12:02:11 +0200
 
