@@ -1,3 +1,30 @@
+Changelog between 1.0.10rc1 and 1.0.10rc2 releases
+(http://alsa-project.org/changes/v1-0-10rc1--v1-0-10rc2.txt)
+***********************************************
+
+* alsa-utils
+  + Core
+    - release 1.0.10rc2
+  + ALSA Control (alsactl)
+    - Fix / clean up man pages
+    - Extend 'alsactl names' to show modem devices
+  + ALSA RawMidi Utility (amidi)
+    - Fix / clean up man pages
+  + Speaker Test
+    - speaker-test: Add support for testing FLOAT_LE format.
+  + alsaconf
+    - Allow separate build and source trees
+    - Fix hwcfg file name by alsaconf
+  + alsamixer
+    - Fix / clean up man pages
+    - Use strsignal()
+    - Implement dB gain level display.
+  + amixer
+    - Fix / clean up man pages
+    - Added more better error fault handling for sset toggle
+    - Fix for more better error fault handling for sset toggle
+
+
 Changelog between 1.0.9a and 1.0.10rc1 releases
 (http://alsa-project.org/changes/v1-0-9b--v1-0-10rc1.txt)
 ***********************************************
