@@ -17,41 +17,34 @@ else
 	CFLAGS += -O2
 endif
 
+clean: unpatch
+	dh_testdir
+	dh_clean
+	-$(MAKE) distclean
+	-rm -f version
+	-rm -f configure-stamp build-stamp
+	-rm -f config.cache config.log config.status Makefile.conf
+	-rm -f config.sub config.guess
+	-rm -f aplay/arecord
+	-rm -rf debian/patched
 
 configure: patch configure-stamp
 configure-stamp:
 	dh_testdir
-
 	-rm -f config.sub config.guess
 	ln -s /usr/share/misc/config.sub config.sub
 	ln -s /usr/share/misc/config.guess config.guess
-
 	./configure --prefix=/usr \
 		    --mandir=\$${prefix}/share/man \
 		    --infodir=\$${prefix}/share/info \
 		    --host=$(DEB_HOST_GNU_TYPE) \
 		    --build=$(DEB_BUILD_GNU_TYPE)
-
 	touch configure-stamp
 
 build: configure build-stamp
 build-stamp:
 	$(MAKE) CFLAGS='$(CFLAGS)'
 	touch build-stamp
-
-clean: unpatch
-	dh_testdir
-	dh_clean
-
-	-$(MAKE) distclean
-	-rm -f version
-
-	-rm -f configure-stamp build-stamp
-	-rm -f config.cache config.log config.status Makefile.conf
-	-rm -f config.sub config.guess
-
-	-rm -f aplay/arecord
-
 
 install: DH_OPTIONS=
 install: build
@@ -62,7 +55,6 @@ install: build
 	rm -f debian/alsa-utils/usr/share/man/fr/man8/alsaconf.8
 	rmdir debian/alsa-utils/usr/share/man/fr/man8
 	rmdir debian/alsa-utils/usr/share/man/fr
-
 
 binary-indep:
 binary-arch: build install
