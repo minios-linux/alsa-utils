@@ -1,15 +1,17 @@
-alsa-utils (1.0.9+1.0.10rc1-2~3) UNRELEASED; urgency=low
+alsa-utils (1.0.9+1.0.10rc2-1~1) UNRELEASED; urgency=low
 
+  * New upstream release candidate
+    - Closes: #325771 "aplay.1: two SYNOPSIS sections"
   * Thomas Hood
     - debian/control: s/Architecture: any/Architecture: $LINUX_ARCHES/
     - Remove z60_alsa-utils.rules on purge  (Closes: #330035)
     - Don't use /usr/bin/env in asoundconf shebang
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Fri, 23 Sep 2005 12:02:11 +0200
+ -- Thomas Hood <jdthood@yahoo.co.uk>  Wed, 12 Oct 2005 12:04:43 +0200
 
 alsa-utils (1.0.9+1.0.10rc1-1) experimental; urgency=low
 
-  * New upstream release
+  * New upstream release candidate
     - Closes: #299458 (cannot control 'Capture Volume')
     - Closes: #311262 (aplay does not use standard output)
     - Closes: #302147 (man page typos)
@@ -101,7 +103,7 @@ alsa-utils (1.0.9a-1) unstable; urgency=low
 
 alsa-utils (1.0.8+1.0.9rc3-1) experimental; urgency=low
 
-  * New upstream release
+  * New upstream release candidate
     - Fixes part of #299458 "alsamixer, amixer cannot control
                       Capture Volume and Capture Switch on azx"
     - Closes: #302147 "man page typos"
@@ -498,7 +500,7 @@ alsa-utils (0.9.1-1) unstable; urgency=low
 
 alsa-utils (0.9.0rc8a-1) unstable; urgency=low
 
-  * New upstream release.
+  * New upstream release
     + aplay segfaults should be fixed in this version, according to upstream
       (closes: #177522).
     + alsamixer should not fail anymore with ALI5451 South Bridge
