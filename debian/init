@@ -15,24 +15,21 @@
 [ -d /lib/alsa-utils ] || exit 0
 
 PATH=/usr/local/sbin:/sbin:/usr/sbin:/usr/local/bin:/bin:/usr/bin
-
-. /lib/lsb/init-functions
-print_warning_msg() { log_warning_msg "$1" ; }
-print_action_msg() { log_begin_msg "${1}..." ; }
-if grep -q log_progress_msg /lib/lsb/init-functions ; then
-	print_progress_msg() { log_progress_msg "$1" ; }
-else
-	print_progress_msg() { : ; }
-fi
-print_completion_msg_and_exit() { [ "$1" = "0" ] && print_progress_msg "done" ; log_end_msg "$1" ; exit $1 ; }
-
 MYNAME=/etc/init.d/alsa-utils
 
-# $* MESSAGE
-warn() { print_warning_msg "${MYNAME}: Warning: $* " ; }
+. /lib/lsb/init-functions
+
+# $1 EXITSTATUS
+# [$2 MESSAGE]
+log_action_end_msg_and_exit()
+{
+	log_action_end_msg "$1" ${2:+"$2"}
+	exit $1
+}
 
 # $1 PROGRAM
-executable() {
+executable()
+{
 	# If which is not available then we must be running before
 	# /usr is mounted on a system that has which in /usr/bin/.
 	# Conclude that $1 is not executable.
@@ -60,7 +57,7 @@ restore_levels()
 		# Retry with the "force" option.  This restores more levels
 		# but it results in much longer error messages.
 		alsactl -F restore $CARD >/dev/null 2>&1
-		warn "'alsactl restore${CARD:+ $CARD}' failed with error message '$MSG'."
+		log_action_cont_msg "warning: 'alsactl restore${CARD:+ $CARD}' failed with error message '$MSG'"
 		return 1
 	fi
 }
@@ -74,7 +71,7 @@ store_levels()
 		sleep 1
 		return 0
 	else
-		warn "'alsactl store${CARD:+ $CARD}' failed with error message '$MSG'."
+		log_action_cont_msg "warning: 'alsactl store${CARD:+ $CARD}' failed with error message '$MSG'"
 		return 1
 	fi
 }
@@ -263,27 +260,27 @@ case "$1" in
 	EXITSTATUS=0
 	TARGET_CARD="$2"
 	case "$TARGET_CARD" in
-	  ""|all) TARGET_CARD=all ; print_action_msg "Setting up ALSA" ;;
-	  *) print_action_msg "Setting up ALSA card ${TARGET_CARD}" ;;
+	  ""|all) TARGET_CARD=all ; log_action_begin_msg "Setting up ALSA" ;;
+	  *) log_action_begin_msg "Setting up ALSA card ${TARGET_CARD}" ;;
 	esac
-	card_OK "$TARGET_CARD" || { print_progress_msg "(none loaded)" ; print_completion_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" ; }
+	card_OK "$TARGET_CARD" || log_action_end_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" "none loaded"
 	if ! restore_levels "$TARGET_CARD" ; then
 		sanify_levels "$TARGET_CARD" || EXITSTATUS=1
 		restore_levels "$TARGET_CARD" >/dev/null 2>&1 || :
 	fi
-	print_completion_msg_and_exit "$EXITSTATUS"
+	log_action_end_msg_and_exit "$EXITSTATUS"
 	;;
   stop)
 	EXITSTATUS=0
 	TARGET_CARD="$2"
 	case "$TARGET_CARD" in
-	  ""|all) TARGET_CARD=all ; print_action_msg "Shutting down ALSA" ;;
-	  *) print_action_msg "Shutting down ALSA card ${TARGET_CARD}" ;;
+	  ""|all) TARGET_CARD=all ; log_action_begin_msg "Shutting down ALSA" ;;
+	  *) log_action_begin_msg "Shutting down ALSA card ${TARGET_CARD}" ;;
 	esac
-	card_OK "$TARGET_CARD" || { print_progress_msg "(none loaded)" ; print_completion_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" ; }
+	card_OK "$TARGET_CARD" || log_action_end_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" "none loaded"
 	store_levels "$TARGET_CARD" || EXITSTATUS=1
 	mute_and_zero_levels "$TARGET_CARD" || EXITSTATUS=1
-	print_completion_msg_and_exit "$EXITSTATUS"
+	log_action_end_msg_and_exit "$EXITSTATUS"
 	;;
   restart|force-reload)
 	EXITSTATUS=0
@@ -294,12 +291,12 @@ case "$1" in
   reset)
 	TARGET_CARD="$2"
 	case "$TARGET_CARD" in
-	  ""|all) TARGET_CARD=all ; print_action_msg "Resetting ALSA" ;;
-	  *) print_action_msg "Resetting ALSA card ${TARGET_CARD}" ;;
+	  ""|all) TARGET_CARD=all ; log_action_begin_msg "Resetting ALSA" ;;
+	  *) log_action_begin_msg "Resetting ALSA card ${TARGET_CARD}" ;;
 	esac
-	card_OK "$TARGET_CARD" || { print_progress_msg "(none loaded)" ; print_completion_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" ; }
+	card_OK "$TARGET_CARD" || log_action_end_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" "none loaded"
 	sanify_levels "$TARGET_CARD"
-	print_completion_msg_and_exit "$?"
+	log_action_end_msg_and_exit "$?"
 	;;
   *)
 	echo "Usage: $MYNAME {start [CARD]|stop [CARD]|restart [CARD]|reset [CARD]}" >&2
