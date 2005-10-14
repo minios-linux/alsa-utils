@@ -44,7 +44,8 @@ def ensure_our_conf_exists():
     '''If it does not exist then generate a default configuration
     file with no settings.
 
-    Return: True on success, False if the file could not be created.'''
+    Return: True on success, False if the file could not be created.
+    '''
 
     if os.path.exists(our_conf_file):
         return True
@@ -61,7 +62,8 @@ def ensure_asound_rc_exists():
     '''Generate a default user configuration file with only the
     inclusion line.
 
-    Return: True on success, False if the file could not be created.'''
+    Return: True on success, False if the file could not be created.
+    '''
 
     if os.path.exists(asoundrc_file):
         return True
@@ -77,7 +79,8 @@ def ensure_asound_rc_exists():
 def sds_transition():
     '''Replace the magic comments added to the user configuration file
     by the obsolete set-default-soundcard program with the standard
-    inclusion statement for our configuration file.'''
+    inclusion statement for our configuration file.
+    '''
 
     if not os.path.exists(asoundrc_file):
         return
@@ -145,7 +148,8 @@ def is_active():
 
     Also transition from the legacy set-default-soundcard program.
 
-    Return True if active, False if not.'''
+    Return True if active, False if not.
+    '''
 
     if not os.path.exists(asoundrc_file):
 	return False
@@ -165,7 +169,8 @@ def get(prmtr):
 
     Also transition from the legacy set-default-soundcard program.
 
-    Return True on success, and False if the value is not set.'''
+    Return True on success, and False if the value is not set.
+    '''
 
     sds_transition()
 
@@ -190,7 +195,8 @@ def delete(prmtr):
 
     Also transition from the legacy set-default-soundcard program.
 
-    Return True on success, and False on an error.'''
+    Return True on success, and False on an error.
+    '''
 
     sds_transition()
 
@@ -227,7 +233,8 @@ def set(prmtr, value):
 
     Also transition from the legacy set-default-soundcard program.
 
-    Return True on success, and False on an error.'''
+    Return True on success, and False on an error.
+    '''
 
     sds_transition()
 
@@ -270,7 +277,8 @@ def set(prmtr, value):
 
 def exit_code(result):
     '''Exit program with code 0 if result is True, otherwise exit with code
-    1.'''
+    1.
+    '''
 
     if result:
         sys.exit(0)
