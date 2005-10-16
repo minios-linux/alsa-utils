@@ -128,8 +128,8 @@ Changelog between 1.0.9a and 1.0.10rc1 releases
       Fixed the package to be autoreconf-able.
 
 
-(http://alsa-project.org/changes/v1-0-9--v1-0-9a.txt)
 Changelog between 1.0.9 and 1.0.9a releases
+(http://alsa-project.org/changes/v1-0-9--v1-0-9a.txt)
 *******************************************
 
 * alsa-utils
@@ -140,8 +140,8 @@ Changelog between 1.0.9 and 1.0.9a releases
       this section of code works.
     - Fix crash with enum controls
 
-(http://alsa-project.org/changes/v1-0-8--v1-0-9.txt)
 Changelog between 1.0.8 and 1.0.9 releases
+(http://alsa-project.org/changes/v1-0-8--v1-0-9.txt)
 ******************************************
 
 * alsa-utils
