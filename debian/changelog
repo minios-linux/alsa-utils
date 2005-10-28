@@ -1,4 +1,4 @@
-alsa-utils (1.0.9+1.0.10rc2-1~2) UNRELEASED; urgency=low
+alsa-utils (1.0.9+1.0.10rc2-1) experimental; urgency=low
 
   * New upstream release candidate
     - Closes: #325771 "aplay.1: two SYNOPSIS sections"
@@ -8,7 +8,7 @@ alsa-utils (1.0.9+1.0.10rc2-1~2) UNRELEASED; urgency=low
     - Don't use /usr/bin/env in asoundconf shebang
     - Use latest lsb init-functions in initscript
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Wed, 12 Oct 2005 12:04:43 +0200
+ -- Jordi Mallach <jordi@debian.org>  Fri, 28 Oct 2005 12:50:21 +0200
 
 alsa-utils (1.0.9+1.0.10rc1-1) experimental; urgency=low
 
