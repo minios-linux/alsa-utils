@@ -1,10 +1,11 @@
-alsa-utils (1.0.9+1.0.10rc2-2~1) experimental; urgency=low
+alsa-utils (1.0.9+1.0.10rc3-1~1) experimental; urgency=low
 
+  * New upstream release candidate
   * Thomas Hood
     - Add "armeb" to our static list of target architectures.
     - /etc/init.d/alsa-utils: Add LSB header
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Mon, 31 Oct 2005 11:25:52 +0100
+ -- Thomas Hood <jdthood@yahoo.co.uk>  Tue,  8 Nov 2005 22:26:46 +0100
 
 alsa-utils (1.0.9+1.0.10rc2-1) experimental; urgency=low
 
