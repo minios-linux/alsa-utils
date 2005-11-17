@@ -1,3 +1,24 @@
+Changelog between 1.0.10rc3 and 1.0.10 releases
+(http://www.alsa-project.org/changes/v1-0-10rc3--v1-0-10.txt)
+**************************************************
+
+* alsa-utils
+  + Core
+    - Add largefile support
+    - release 1.0.10
+  + Speaker Test
+    - Disable NLS support when --disable-nls is passed
+  + aconnect
+    - Disable NLS support when --disable-nls is passed
+  + alsaconf
+    - Add Sparc support in alsaconf
+  + aplay/arecord
+    - Disable NLS support when --disable-nls is passed
+    - aplay/arecord - show the default settings
+  + aseqnet
+    - Disable NLS support when --disable-nls is passed
+
+
 Changelog between 1.0.10rc1 and 1.0.10rc2 releases
 (http://alsa-project.org/changes/v1-0-10rc1--v1-0-10rc2.txt)
 ***********************************************
