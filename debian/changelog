@@ -1,3 +1,9 @@
+alsa-utils (1.0.10-1~1) unstable; urgency=low
+
+  * New upstream release
+
+ -- Thomas Hood <jdthood@yahoo.co.uk>  Thu, 17 Nov 2005 12:31:23 +0100
+
 alsa-utils (1.0.9+1.0.10rc3-1~1) experimental; urgency=low
 
   * New upstream release candidate
