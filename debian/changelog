@@ -1,3 +1,13 @@
+alsa-utils (1.0.10+1.0.11rc1-1~1) experimental; urgency=low
+
+  * New upstream release candidate
+  [ Elimar Riesebieter ]
+  * Introduced 80_alsa-utils-1.0.11_rc1-bigendian.dpatch. The patch adds
+    inclusion of byteswap.h header when building on big endian machines, which
+    was a powerbook in my case ;)
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Tue, 27 Dec 2005 20:56:31 +0100
+
 alsa-utils (1.0.10-1) unstable; urgency=low
 
   * New upstream release
