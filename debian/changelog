@@ -1,4 +1,4 @@
-alsa-utils (1.0.10+1.0.11rc1-1~1) experimental; urgency=low
+alsa-utils (1.0.10+1.0.11rc1-1) experimental; urgency=low
 
   * New upstream release candidate
 
@@ -7,7 +7,7 @@ alsa-utils (1.0.10+1.0.11rc1-1~1) experimental; urgency=low
     inclusion of byteswap.h header when building on big endian machines,
     which was a powerbook in my case ;)
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Tue, 27 Dec 2005 20:56:31 +0100
+ -- Jordi Mallach <jordi@debian.org>  Fri, 30 Dec 2005 14:21:44 +0100
 
 alsa-utils (1.0.10-1) unstable; urgency=low
 
