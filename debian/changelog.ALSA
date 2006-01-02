@@ -1,3 +1,23 @@
+Changelog between 1.0.11rc1 and 1.0.11rc2 releases
+(http://www.alsa-project.org/changes/v1-0-11rc1--v1-0-11rc2.txt)
+**************************************************
+
+* alsa-utils
+  + Core
+    - release 1.0.11rc2
+  + Speaker Test
+    - Fix compile on big-endian arch
+    - speaker-test: Fix version reporting.
+  + alsaconf
+    - Use amixer -s option
+  + alsamixer
+    - Fix compile warnings
+  + aplay/arecord
+    - Fix compile warnings
+  + aseqnet
+    - Fix compile warnings
+
+
 Changelog between 1.0.10 and 1.0.11rc1 releases
 (http://www.alsa-project.org/changes/v1-0-10--v1-0-11rc1.txt)
 **************************************************
