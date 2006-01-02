@@ -1,3 +1,12 @@
+alsa-utils (1.0.10+1.0.11rc2-1~1) experimental; urgency=low
+
+  * New upstream release candidate
+
+  [ Elimar Riesebieter ]
+  * Removed 80_alsa-utils-1.0.11_rc1-bigendian.dpatch. Done upstream
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Mon,  2 Jan 2006 23:45:31 +0100
+
 alsa-utils (1.0.10+1.0.11rc1-1) experimental; urgency=low
 
   * New upstream release candidate
