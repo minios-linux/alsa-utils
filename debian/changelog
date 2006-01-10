@@ -1,4 +1,4 @@
-alsa-utils (1.0.10+1.0.11rc2-1~1) experimental; urgency=low
+alsa-utils (1.0.10+1.0.11rc2-1) experimental; urgency=low
 
   * New upstream release candidate
 
@@ -6,7 +6,7 @@ alsa-utils (1.0.10+1.0.11rc2-1~1) experimental; urgency=low
   * Remove 80_alsa-utils-1.0.11_rc1-bigendian.dpatch which was
     applied upstream
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Mon,  2 Jan 2006 23:45:31 +0100
+ -- Jordi Mallach <jordi@debian.org>  Tue, 10 Jan 2006 01:03:09 +0100
 
 alsa-utils (1.0.10+1.0.11rc1-1) experimental; urgency=low
 
