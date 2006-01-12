@@ -1,3 +1,10 @@
+alsa-utils (1.0.10+1.0.11rc2-2~1) experimental; urgency=low
+
+  [ Thomas Hood ]
+  * Put module-init-tools before modutils in Depends
+
+ -- Thomas Hood <jdthood@yahoo.co.uk>  Thu, 12 Jan 2006 17:44:53 +0100
+
 alsa-utils (1.0.10+1.0.11rc2-1) experimental; urgency=low
 
   * New upstream release candidate
