@@ -2,7 +2,8 @@ alsa-utils (1.0.10+1.0.11rc2-2~2) experimental; urgency=low
 
   [ Thomas Hood ]
   * Depend on python-minimal rather than on python  (Closes: #325876)
-  * Put module-init-tools before modutils in Depends
+  * Put module-init-tools before modutils in Depends now that 2.6 is
+    the default kernel
 
  -- Thomas Hood <jdthood@yahoo.co.uk>  Thu, 12 Jan 2006 17:44:53 +0100
 
