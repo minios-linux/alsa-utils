@@ -5,7 +5,10 @@ alsa-utils (1.0.10+1.0.11rc2-2~2) experimental; urgency=low
   * Put module-init-tools before modutils in Depends now that 2.6 is
     the default kernel
 
- -- Thomas Hood <jdthood@yahoo.co.uk>  Thu, 12 Jan 2006 17:44:53 +0100
+  [ Jordi Mallach ]
+  * Build-depend on libasound2-dev (>= 1.0.10) instead of the very latest rc.
+
+ -- Jordi Mallach <jordi@debian.org>  Wed, 18 Jan 2006 16:00:18 +0100
 
 alsa-utils (1.0.10+1.0.11rc2-1) experimental; urgency=low
 
