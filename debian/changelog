@@ -1,4 +1,4 @@
-alsa-utils (1.0.10+1.0.11rc2-2~4) experimental; urgency=low
+alsa-utils (1.0.10+1.0.11rc2-2~5) experimental; urgency=low
 
   [ Thomas Hood ]
   * Depend on python-minimal rather than on python  (Closes: #325876)
@@ -10,7 +10,12 @@ alsa-utils (1.0.10+1.0.11rc2-2~4) experimental; urgency=low
   [ Jordi Mallach ]
   * Build-depend on libasound2-dev (>= 1.0.10) instead of the very latest rc.
 
- -- Jordi Mallach <jordi@debian.org>  Wed, 18 Jan 2006 16:00:18 +0100
+  [ Martin Pitt ]
+  * debian/asoundconf: Support string values.
+    - get/delete: Also match parameters prefixed with '!'.
+    - set: Prefix parameter with '!' if it is not a number.
+
+ -- Jordi Mallach <jordi@debian.org>  Tue, 24 Jan 2006 23:45:42 +0100
 
 alsa-utils (1.0.10+1.0.11rc2-1) experimental; urgency=low
 

@@ -13,7 +13,7 @@ import sys, re, os.path
 our_conf_file = os.path.expanduser('~/.asoundrc.asoundconf')
 asoundrc_file = os.path.expanduser('~/.asoundrc')
 
-setting_re_template = '%s\s*(?:=|\s)\s*([^;,]+)[;,]?$'
+setting_re_template = '!?\s*%s\s*(?:=|\s)\s*([^;,]+)[;,]?$'
 
 our_conf_header = '''# ALSA library configuration file managed by asoundconf(1).
 #
@@ -37,7 +37,7 @@ asoundconf set PARAMETER VALUE
 
 
 def help(): 
-	print usage
+        print usage
 
 
 def ensure_our_conf_exists():
@@ -152,7 +152,7 @@ def is_active():
     '''
 
     if not os.path.exists(asoundrc_file):
-	return False
+        return False
 
     sds_transition()
 
@@ -253,7 +253,10 @@ def set(prmtr, value):
     except IOError:
         return False
 
-    newsetting = '%s %s\n' % (prmtr, value)
+    if value.isdigit():
+        newsetting = '%s %s\n' % (prmtr, value)
+    else:
+        newsetting = '!%s %s\n' % (prmtr, value)
 
     # if setting is already present, change it
     found = 0
