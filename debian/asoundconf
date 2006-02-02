@@ -152,7 +152,7 @@ def is_active():
     '''
 
     if not os.path.exists(asoundrc_file):
-        return False
+        return True
 
     sds_transition()
 
