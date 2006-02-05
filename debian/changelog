@@ -1,11 +1,12 @@
-alsa-utils (1.0.10+1.0.11rc2-2~5) experimental; urgency=low
+alsa-utils (1.0.10+1.0.11rc2-2~6) experimental; urgency=low
 
   [ Thomas Hood ]
   * Depend on python-minimal rather than on python  (Closes: #325876)
   * Put module-init-tools before modutils in Depends now that 2.6 is
     the default kernel
-  * Correct license text quotations in the "copyright" file
   * /etc/init.d/alsa-utils: Use a more standard PATH
+  * Correct license text quotations in the "copyright" file
+  * debhelper compatibility level to 5 -- no changes required
 
   [ Jordi Mallach ]
   * Build-depend on libasound2-dev (>= 1.0.10) instead of the very latest rc.
