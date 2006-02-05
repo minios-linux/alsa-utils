@@ -1,7 +1,5 @@
 alsa-utils (1.0.10+1.0.11rc2-2~7) experimental; urgency=low
 
-  * New upstream release candidate
-
   [ Thomas Hood ]
   * Depend on python-minimal rather than on python  (Closes: #325876)
   * Put module-init-tools before modutils in Depends now that 2.6 is
