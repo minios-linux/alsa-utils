@@ -1,4 +1,6 @@
-alsa-utils (1.0.10+1.0.11rc2-2~6) experimental; urgency=low
+alsa-utils (1.0.10+1.0.11rc3-1~1) experimental; urgency=low
+
+  * New upstream release candidate
 
   [ Thomas Hood ]
   * Depend on python-minimal rather than on python  (Closes: #325876)
