@@ -143,12 +143,14 @@ def sds_transition():
 
 
 def is_active():
-    '''Check whether or not the user configuration file includes the
-    asoundconf configuration file (so that the latter is "active").
+    '''Check that the user configuration file is either absent, or,
+    if present, that it includifies the asoundconf configuration file;
+    in those cases asoundconf can be used to change the user's ALSA
+    library configuration.
 
     Also transition from the legacy set-default-soundcard program.
 
-    Return True if active, False if not.
+    Return True if the above condition is met, False if not.
     '''
 
     if not os.path.exists(asoundrc_file):
