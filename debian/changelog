@@ -1,4 +1,4 @@
-alsa-utils (1.0.10+1.0.11rc2-2~7) experimental; urgency=low
+alsa-utils (1.0.10+1.0.11rc2-2~8) experimental; urgency=low
 
   [ Thomas Hood ]
   * Depend on python-minimal rather than on python  (Closes: #325876)
@@ -6,13 +6,16 @@ alsa-utils (1.0.10+1.0.11rc2-2~7) experimental; urgency=low
     the default kernel
   * /etc/init.d/alsa-utils: Use a more standard PATH
   * Correct license text quotations in the "copyright" file
-  * debhelper compatibility level to 5 -- no changes required
+  * Don't require a particular debhelper compatibility level
+  * debian/asoundconf: Correct description of is-active to reflect
+    changed semantics (see Martin Pitt's changes)
 
   [ Jordi Mallach ]
   * Build-depend on libasound2-dev (>= 1.0.10) instead of the very latest rc.
 
   [ Martin Pitt ]
-  * debian/asoundconf: Support string values.
+  * debian/asoundconf:
+    Support string values.
     - get/delete: Also match parameters prefixed with '!'.
     - set: Prefix parameter with '!' if it is not a number.
     - is-active: Consider the absence of ~/.asoundrc as valid for handling
