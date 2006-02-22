@@ -12,7 +12,7 @@ kernel_is_2_6_or_above()
 
 udev_is_active()
 {
-	test -e /dev/.udev.tdb || test -d /dev/.udevdb || return 1
+	test -e /dev/.udev || test -d /dev/.udevdb || return 1
 	kernel_is_2_6_or_above || return 1
 	return 0
 }

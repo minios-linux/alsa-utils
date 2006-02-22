@@ -1,4 +1,4 @@
-alsa-utils (1.0.10+1.0.11rc2-2~9) experimental; urgency=low
+alsa-utils (1.0.10+1.0.11rc2-2~10) experimental; urgency=low
 
   [ Thomas Hood ]
   * Depend on python-minimal rather than on python  (Closes: #325876)
@@ -8,6 +8,9 @@ alsa-utils (1.0.10+1.0.11rc2-2~9) experimental; urgency=low
   * Correct license text quotations in the "copyright" file
   * debian/asoundconf: Correct description of is-active to reflect
     changed semantics (see Martin Pitt's changes)
+  * /lib/udev/alsa-utils (formerly /lib/alsa-utils/udev),
+    /etc/alsa/modprobe-post-install.d/alsa-utils:
+    Work with latest udev  (Closes: #353893)
 
   [ Jordi Mallach ]
   * Build-depend on libasound2-dev (>= 1.0.10) instead of the very latest rc.
@@ -116,7 +119,8 @@ alsa-utils (1.0.9a-4) unstable; urgency=low
     - Add /etc/alsa/modprobe-post-install.d/alsa-utils
     - Add /etc/udev/alsa-base.rules  (Closes: #316909)
     - Add /lib/alsa-utils/udev which is called by udev obeying
-      the alsa-utils.rules file.
+      the alsa-utils.rules file.  [Note added later: this file was
+      moved to /lib/udev/alsa-utils.]
       Note that /etc/alsa/dev.d/ no longer functions as a run-parts
       directory.  This means that new udev rules files should be
       introduced for any local hook scripts that were formerly in

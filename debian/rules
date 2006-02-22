@@ -68,7 +68,7 @@ binary-arch: build install
 	install $(INSTALL_UAG) -m644 debian/udev.rules \
 		debian/alsa-utils/etc/udev/alsa-utils.rules
 	install $(INSTALL_UAG) -m755 debian/udev.script \
-		debian/alsa-utils/lib/alsa-utils/udev
+		debian/alsa-utils/lib/udev/alsa-utils
 	install $(INSTALL_UAG) -m644 debian/lintian-overrides \
 		debian/alsa-utils/usr/share/lintian/overrides/alsa-utils
 	dh_link
