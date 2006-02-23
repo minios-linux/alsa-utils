@@ -1,15 +1,4 @@
-alsa-utils (1.0.10+1.0.11rc3-1~1) experimental; urgency=low
-
-  * New upstream release candidate
-
-  [Elimar Riesebieter]
-
-  * Switched /usr/sbin/su-to-root to su-to-root in debian/menu according to
-    lintian recommends.
-
- -- Elimar Riesebieter <riesebie@lxtec.de>  Thu, 23 Feb 2006 19:38:21 +0100
-
-alsa-utils (1.0.10+1.0.11rc2-2~10) experimental; urgency=low
+alsa-utils (1.0.10+1.0.11rc2-2~11) experimental; urgency=low
 
   [ Thomas Hood ]
   * Depend on python-minimal rather than on python  (Closes: #325876)
@@ -33,6 +22,10 @@ alsa-utils (1.0.10+1.0.11rc2-2~10) experimental; urgency=low
     - set: Prefix parameter with '!' if it is not a number.
     - is-active: Consider the absence of ~/.asoundrc as valid for handling
       with asoundconf.
+
+  [ Elimar Riesebieter ]
+  * Switched /usr/sbin/su-to-root to su-to-root in debian/menu. This is
+    according to lintian recommends.
 
  -- Jordi Mallach <jordi@debian.org>  Thu,  2 Feb 2006 12:38:48 +0000
 
