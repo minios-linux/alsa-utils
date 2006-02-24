@@ -1,11 +1,10 @@
-alsa-utils (1.0.10+1.0.11rc2-2~11) experimental; urgency=low
+alsa-utils (1.0.10+1.0.11rc2-2~12) experimental; urgency=low
 
   [ Thomas Hood ]
   * Depend on python-minimal rather than on python  (Closes: #325876)
-  * Put module-init-tools before modutils in Depends now that 2.6 is
-    the default kernel
+  * Put module-init-tools before modutils in Depends
   * /etc/init.d/alsa-utils: Use a more standard PATH
-  * Correct license text quotations in the "copyright" file
+  * Correct license text quotations in the copyright file
   * debian/asoundconf: Correct description of is-active to reflect
     changed semantics (see Martin Pitt's changes)
   * /lib/udev/alsa-utils (formerly /lib/alsa-utils/udev),
@@ -13,19 +12,19 @@ alsa-utils (1.0.10+1.0.11rc2-2~11) experimental; urgency=low
     Work with latest udev  (Closes: #353893)
 
   [ Jordi Mallach ]
-  * Build-depend on libasound2-dev (>= 1.0.10) instead of the very latest rc.
+  * Build-depend on libasound2-dev (>= 1.0.10) instead of the very latest rc
 
   [ Martin Pitt ]
   * debian/asoundconf:
-    Support string values.
-    - get/delete: Also match parameters prefixed with '!'.
-    - set: Prefix parameter with '!' if it is not a number.
+    - Support string values
+    - get/delete: Also match parameters prefixed with '!'
+    - set: Prefix parameter with '!' if it is not a number
     - is-active: Consider the absence of ~/.asoundrc as valid for handling
-      with asoundconf.
+      with asoundconf
 
   [ Elimar Riesebieter ]
-  * Switched /usr/sbin/su-to-root to su-to-root in debian/menu. This is
-    according to lintian recommends.
+  * Switch from /usr/sbin/su-to-root to su-to-root in debian/menu as
+    recommended by lintian
 
  -- Jordi Mallach <jordi@debian.org>  Thu,  2 Feb 2006 12:38:48 +0000
 
