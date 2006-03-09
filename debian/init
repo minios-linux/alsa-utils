@@ -200,6 +200,14 @@ sanify_levels()
 preinit_levels_on_card()
 {
 	CARDOPT="-c $1"
+
+        # Silly dance to activate internal speakers by default on PowerMac
+        # Snapper
+        if [ "`cat /proc/asound/card$1/id 2>/dev/null`" = "Snapper" ]; then
+                switch_control "Auto Mute" off
+                switch_control "PC Speaker" off
+                switch_control "Auto Mute" on
+        fi
 }
 
 # $1 <card ID> | "all"

@@ -27,12 +27,16 @@ alsa-utils (1.0.10+1.0.11rc2-2~12) experimental; urgency=low
     - Add new functions preinit_levels()/preinit_levels_on_card() which are
       executed everytime (sanify_levels() is only executed if there is no
       saved state).
+    - preinit_levels_on_card(): If card is a PowerMac Snapper, do a 'mute
+      "Auto Mute", mute "PC Speaker", unmute "Auto Mute" again' dance to set
+      the default output to the internal speakers. This makes powerpc sound
+      work out of the box again. (Closes: #355753)
 
   [ Elimar Riesebieter ]
   * Switch from /usr/sbin/su-to-root to su-to-root in debian/menu as
     recommended by lintian
 
- -- Martin Pitt <mpitt@debian.org>  Thu,  9 Mar 2006 09:23:47 +0100
+ -- Martin Pitt <mpitt@debian.org>  Thu,  9 Mar 2006 09:29:02 +0100
 
 alsa-utils (1.0.10+1.0.11rc2-1) experimental; urgency=low
 
