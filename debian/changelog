@@ -23,12 +23,16 @@ alsa-utils (1.0.10+1.0.11rc2-2~12) experimental; urgency=low
       with asoundconf
     - Add 'list' command to display available sound card names, update
       manpage.
+  * debian/init:
+    - Add new functions preinit_levels()/preinit_levels_on_card() which are
+      executed everytime (sanify_levels() is only executed if there is no
+      saved state).
 
   [ Elimar Riesebieter ]
   * Switch from /usr/sbin/su-to-root to su-to-root in debian/menu as
     recommended by lintian
 
- -- Martin Pitt <mpitt@debian.org>  Thu,  9 Mar 2006 09:16:57 +0100
+ -- Martin Pitt <mpitt@debian.org>  Thu,  9 Mar 2006 09:23:47 +0100
 
 alsa-utils (1.0.10+1.0.11rc2-1) experimental; urgency=low
 

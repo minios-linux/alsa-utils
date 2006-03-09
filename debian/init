@@ -197,6 +197,29 @@ sanify_levels()
 }
 
 # $1 <card ID>
+preinit_levels_on_card()
+{
+	CARDOPT="-c $1"
+}
+
+# $1 <card ID> | "all"
+preinit_levels()
+{
+	TTSDML_RETURNSTATUS=0
+	case "$1" in
+	  all)
+		for CARD in $(echo_card_indices) ; do
+			preinit_levels_on_card "$CARD" || TTSDML_RETURNSTATUS=1
+		done
+		;;
+	  *)
+		preinit_levels_on_card "$1" || TTSDML_RETURNSTATUS=1
+		;;
+	esac
+	return $TTSDML_RETURNSTATUS
+}
+
+# $1 <card ID>
 mute_and_zero_levels_on_card()
 {
 	CARDOPT="-c $1"
@@ -272,6 +295,7 @@ case "$1" in
 	  *) log_action_begin_msg "Setting up ALSA card ${TARGET_CARD}" ;;
 	esac
 	card_OK "$TARGET_CARD" || log_action_end_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" "none loaded"
+	preinit_levels "$TARGET_CARD" || EXITSTATUS=1
 	if ! restore_levels "$TARGET_CARD" ; then
 		sanify_levels "$TARGET_CARD" || EXITSTATUS=1
 		restore_levels "$TARGET_CARD" >/dev/null 2>&1 || :
@@ -303,6 +327,7 @@ case "$1" in
 	  *) log_action_begin_msg "Resetting ALSA card ${TARGET_CARD}" ;;
 	esac
 	card_OK "$TARGET_CARD" || log_action_end_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" "none loaded"
+	preinit_levels "$TARGET_CARD"
 	sanify_levels "$TARGET_CARD"
 	log_action_end_msg_and_exit "$?"
 	;;
