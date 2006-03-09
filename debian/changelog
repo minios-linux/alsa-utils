@@ -21,13 +21,14 @@ alsa-utils (1.0.10+1.0.11rc2-2~12) experimental; urgency=low
     - set: Prefix parameter with '!' if it is not a number
     - is-active: Consider the absence of ~/.asoundrc as valid for handling
       with asoundconf
-    - Add 'list' command to display available sound card names.
+    - Add 'list' command to display available sound card names, update
+      manpage.
 
   [ Elimar Riesebieter ]
   * Switch from /usr/sbin/su-to-root to su-to-root in debian/menu as
     recommended by lintian
 
- -- Martin Pitt <mpitt@debian.org>  Thu,  9 Mar 2006 09:11:38 +0100
+ -- Martin Pitt <mpitt@debian.org>  Thu,  9 Mar 2006 09:16:57 +0100
 
 alsa-utils (1.0.10+1.0.11rc2-1) experimental; urgency=low
 
