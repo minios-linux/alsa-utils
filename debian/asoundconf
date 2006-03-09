@@ -33,6 +33,7 @@ usage = '''Usage:
 asoundconf is-active
 asoundconf get|delete PARAMETER
 asoundconf set PARAMETER VALUE
+asoundconf list
 '''
 
 
@@ -191,6 +192,23 @@ def get(prmtr):
     except IOError:
         return False
 
+def list():
+	'''Get card names from /proc/asound/cards'''
+
+	cardspath = '/proc/asound/cards'
+	if not os.path.exists(cardspath):
+		return False
+	procfile = open(cardspath, 'rb')
+	cardline = re.compile('^\d+\s*\[')
+	card_lines = []
+	lines = procfile.readlines()
+	for l in lines:
+		if cardline.match(l):
+			card_lines.append(re.sub(r'^\d+\s*\[(\w+)\s*\].+','\\1',l))
+	print "Names of available sound cards:"
+	for cardname in card_lines:
+		print cardname.strip()
+	return True
 
 def delete(prmtr):
     '''Delete the given parameter.
@@ -319,6 +337,9 @@ if sys.argv[1] == 'set':
         help()
         sys.exit(1)
     exit_code(set(sys.argv[2], sys.argv[3]))
+
+if sys.argv[1] == 'list':
+	exit_code(list())
 
 help()
 sys.exit(1)
