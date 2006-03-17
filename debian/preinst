@@ -15,7 +15,9 @@ case "$1" in
 	# Delete obsolete alsa-base dev.d script
 	rm -fv /etc/alsa/dev.d/alsa-base
 	;;
-# abort-upgrade)
+  abort-upgrade)
+	# Nothing to do
+	;;
 esac
 
 #DEBHELPER#

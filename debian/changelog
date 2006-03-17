@@ -1,4 +1,4 @@
-alsa-utils (1.0.10+1.0.11rc2-2~12) experimental; urgency=low
+alsa-utils (1.0.10+1.0.11rc2-2~13) experimental; urgency=low
 
   [ Thomas Hood ]
   * Depend on python-minimal rather than on python  (Closes: #325876)
@@ -10,6 +10,7 @@ alsa-utils (1.0.10+1.0.11rc2-2~12) experimental; urgency=low
   * /lib/udev/alsa-utils (formerly /lib/alsa-utils/udev),
     /etc/alsa/modprobe-post-install.d/alsa-utils:
     Work with latest udev  (Closes: #353893)
+  * Make postinst handle abort-upgrade  (Closes: #357456)
 
   [ Jordi Mallach ]
   * Build-depend on libasound2-dev (>= 1.0.10) instead of the very latest rc
