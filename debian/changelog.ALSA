@@ -1,3 +1,24 @@
+Changelog between 1.0.11rc2 and 1.0.11rc4 releases
+(http://www.alsa-project.org/changes/v1-0-11rc3--v1-0-11rc4.txt)
+**************************************************
+
+* alsa-utils
+  + Core
+    - Change autoconf requirement to 2.59
+    - release 1.0.11rc4
+  + ALSA Control (alsactl)
+    - Remove obsolete power command from alsactl
+  + Speaker Test
+    - Tentative fix for speaker-test WAV with 5 or more channels
+    - Add --nloops option and fix manpage
+    - Add missing comma
+  + alsaconf
+    - Minor clean up of bashism
+    - Fix PCI class and name extraction in alsaconf
+  + aplay/arecord
+    - Fix a typo in manpage
+
+
 Changelog between 1.0.11rc1 and 1.0.11rc2 releases
 (http://www.alsa-project.org/changes/v1-0-11rc1--v1-0-11rc2.txt)
 **************************************************

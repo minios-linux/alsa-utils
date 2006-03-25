@@ -1,3 +1,13 @@
+alsa-utils (1.0.10+1.0.11rc4-1~1) experimental; urgency=low
+
+  [ Elimar Riesebieter ]
+  * New upstream release candidate
+  * bad handling of udev symlink: Applied patch from Julien Danjou, thanks.
+    (Closes: #357276)
+  * Reworked debian/patches/90_debian_alsaconf_paths.dpatch
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 25 Mar 2006 20:25:13 +0100
+
 alsa-utils (1.0.10+1.0.11rc2-2~13) experimental; urgency=low
 
   [ Thomas Hood ]
