@@ -1,3 +1,17 @@
+Changelog between 1.0.11rc4 and 1.0.11rc5 releases
+(http://www.alsa-project.org/changes/v1-0-11rc3--v1-0-11rc4.txt)
+**************************************************
+
+* alsa-utils
+  + Core
+    - release 1.0.11rc5
+  + Speaker Test
+    - Improve buffer/period set up in speaker-test
+    - Fix missing commas
+    - Fix a typo in speaker-test help text
+    - Remove loops after errors
+    - Avoid unnecessary drain/restart in speaker-test
+
 Changelog between 1.0.11rc2 and 1.0.11rc4 releases
 (http://www.alsa-project.org/changes/v1-0-11rc3--v1-0-11rc4.txt)
 **************************************************

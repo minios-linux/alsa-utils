@@ -1,4 +1,4 @@
-alsa-utils (1.0.10+1.0.11rc4-1~1) experimental; urgency=low
+alsa-utils (1.0.10+1.0.11rc5-1~1) experimental; urgency=low
 
   [ Elimar Riesebieter ]
   * New upstream release candidate
@@ -6,7 +6,7 @@ alsa-utils (1.0.10+1.0.11rc4-1~1) experimental; urgency=low
     (Closes: #357276)
   * Reworked debian/patches/90_debian_alsaconf_paths.dpatch
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 25 Mar 2006 20:25:13 +0100
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Wed, 19 Apr 2006 18:20:19 +0200
 
 alsa-utils (1.0.10+1.0.11rc2-2~13) experimental; urgency=low
 
