@@ -1,14 +1,14 @@
-alsa-utils (1.0.10+1.0.11rc5-1~1) experimental; urgency=low
+alsa-utils (1.0.11-1) UNRELEASED; urgency=low
 
   [ Elimar Riesebieter ]
-  * New upstream release candidate
+  * New upstream release
   * bad handling of udev symlink: Applied patch from Julien Danjou, thanks.
     (Closes: #357276)
   * Reworked debian/patches/90_debian_alsaconf_paths.dpatch
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Wed, 19 Apr 2006 18:20:19 +0200
+ -- Jordi Mallach <jordi@debian.org>  Wed, 19 Apr 2006 20:40:04 +0200
 
-alsa-utils (1.0.10+1.0.11rc2-2~13) experimental; urgency=low
+alsa-utils (1.0.10+1.0.11rc2-2) experimental; urgency=low
 
   [ Thomas Hood ]
   * Depend on python-minimal rather than on python  (Closes: #325876)

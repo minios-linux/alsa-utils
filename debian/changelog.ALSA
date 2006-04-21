@@ -1,78 +1,106 @@
-Changelog between 1.0.11rc4 and 1.0.11rc5 releases
-(http://www.alsa-project.org/changes/v1-0-11rc3--v1-0-11rc4.txt)
-**************************************************
+Changelog between 1.0.10 and 1.0.11 releases
+(http://www.alsa-project.org/changes/v1-0-10--v1-0-11.txt)
+********************************************
 
 * alsa-utils
   + Core
-    - release 1.0.11rc5
-  + Speaker Test
-    - Improve buffer/period set up in speaker-test
-    - Fix missing commas
-    - Fix a typo in speaker-test help text
-    - Remove loops after errors
-    - Avoid unnecessary drain/restart in speaker-test
-
-Changelog between 1.0.11rc2 and 1.0.11rc4 releases
-(http://www.alsa-project.org/changes/v1-0-11rc3--v1-0-11rc4.txt)
-**************************************************
-
-* alsa-utils
-  + Core
-    - Change autoconf requirement to 2.59
-    - release 1.0.11rc4
+    - Add WAV file playback support to speaker-test
+      
+      Add WAV file playback support to speaker-test.
+      The support is still limited to S16_LE, and doesn't refer to csv file yet.
   + ALSA Control (alsactl)
     - Remove obsolete power command from alsactl
+      
+      Remove obsolete power command from alsactl.
   + Speaker Test
-    - Tentative fix for speaker-test WAV with 5 or more channels
+    - Improve buffer/period set up in speaker-test
+      
+      Improve buffer/period set up in speaker-test.
+      
+      - Don't ignore -b and -p options but use them if specified
+      - Clean up and improvement of messy buffer/period setup codes
+      - Add -P option for specifying number of periods explicitly
+    - Fix missing commas
+      
+      Fixed missing commas in array elements (ALSA bug#1938).
     - Add --nloops option and fix manpage
-    - Add missing comma
-  + alsaconf
-    - Minor clean up of bashism
-    - Fix PCI class and name extraction in alsaconf
-  + aplay/arecord
-    - Fix a typo in manpage
-
-
-Changelog between 1.0.11rc1 and 1.0.11rc2 releases
-(http://www.alsa-project.org/changes/v1-0-11rc1--v1-0-11rc2.txt)
-**************************************************
-
-* alsa-utils
-  + Core
-    - release 1.0.11rc2
-  + Speaker Test
-    - Fix compile on big-endian arch
-    - speaker-test: Fix version reporting.
-  + alsaconf
-    - Use amixer -s option
-  + alsamixer
-    - Fix compile warnings
-  + aplay/arecord
-    - Fix compile warnings
-  + aseqnet
-    - Fix compile warnings
-
-
-Changelog between 1.0.10 and 1.0.11rc1 releases
-(http://www.alsa-project.org/changes/v1-0-10--v1-0-11rc1.txt)
-**************************************************
-
-* alsa-utils
-  + Core
-    - Add WAV file playback support to speaker-test
-    - release 1.0.11rc1
-  + Speaker Test
+      
+      - Added --nloops option to specify the number of loops
+      - Fixed man page of speaker-test
+    - Fix a typo in speaker-test help text
+      
+      Fix a typo in speaker-test help text.  Updated ja.po, too.
     - Make speaker-test compatible with dmix by default.
-    - Add WAV file playback support to speaker-test
+    - Avoid unnecessary drain/restart in speaker-test
+      
+      Avoid unnecessary drain/restart in speaker-test when the buffer
+      is enough small.
     - speaker-test - Fix missing i18n
+      
+      Add the gettext tags to newly added texts.
+    - speaker-test: Fix version reporting.
+    - Tentative fix for speaker-test WAV with 5 or more channels
+      
+      Fix the WAV file name for center/lfe.  Use the existing
+      "Rear_Center.wav" for LFE as a workaround.
+    - Add missing comma
+      
+      Add a missing comma in the last fix...
+    - Fix compile on big-endian arch
+      
+      Fix compile on big-endian arch.
+    - Remove loops after errors
+      
+      Don't retry after fatal errors.
+    - Add WAV file playback support to speaker-test
+      
+      Add WAV file playback support to speaker-test.
+      The support is still limited to S16_LE, and doesn't refer to csv file yet.
   + alsaconf
     - Fix a text in alsa-utils
+      
+      Fix a text in alsa-utils after proof-reading.
+    - Minor clean up of bashism
+      
+      Minor clean up of bashism, replaced with normal test.
+    - Fix PCI class and name extraction in alsaconf
+      
+      - Allow all PCI class 04xx, not only 040x
+      - Fix the extraction of device name from lspci output
+      
+      ALSA bug#1935
+    - Use amixer -s option
+      
+      Optimize to use amixer with -s option.
   + amixer
     - amixer - Add -s option
+      
+      - Add -s option to read from stdin the command sequentially.
+      - Suppress unneeded warnings in sset.
   + aplay/arecord
+    - Fix a typo in manpage
+      
+      Fix a typo in manpage of aplay.
+    - Don't show invalid plug example in the error message of aplay
+      
+      Don't show invalid examples of usage with plug prefix
+      in the error message of aplay/arecord.
     - alternative peak meter for aplay
+      From: Dirk Jagdmann <doj@cubic.org>
+      
+      This patch adds an alternative peak meter for aplay/arecord which is
+      enabled via three "-v" command line arguments. This new mode differs
+      from the old in a larger meter, no linefeeds for every meter update and
+      a static maximum peak (for 1s).
     - split interleaved files in arecord when reaching 2GB
-
+      From: Dirk Jagdmann <doj@cubic.org>
+      
+      This patch will split files in chunks of aprox. 2GB in the interleaved
+      recording mode of arecord. This is meant to overcome the 2GB filesize
+      limit of .wav files, which is easily reached when recording multiple
+      channels.
+  + cvscompile
+    - Add exec permission to cvscompile
 
 Changelog between 1.0.10rc3 and 1.0.10 releases
 (http://www.alsa-project.org/changes/v1-0-10rc3--v1-0-10.txt)
