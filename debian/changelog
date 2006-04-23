@@ -5,6 +5,8 @@ alsa-utils (1.0.11-1) UNRELEASED; urgency=low
   * bad handling of udev symlink: Applied patch from Julien Danjou, thanks.
     (Closes: #357276)
   * Reworked debian/patches/90_debian_alsaconf_paths.dpatch
+  * Removed lintian-overrides as starting with capital-letters in descr is
+    accepted now
 
  -- Jordi Mallach <jordi@debian.org>  Wed, 19 Apr 2006 20:40:04 +0200
 
