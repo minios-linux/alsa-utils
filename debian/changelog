@@ -1,12 +1,13 @@
-alsa-utils (1.0.11-2) UNRELEASED; urgency=low
+alsa-utils (1.0.11-2) unstable; urgency=low
 
+  [ Elimar Riesebieter ]
   * Adjusted the initscript:
     use [ -x /usr/sbin/alsactl ] || exit 0 instead of
     [ -d /lib/alsa-utils ] || exit 0
     as /lib/alsa-utils doesn't exist anymore. Thanks to Michael Setzer and Dan
     Chen. (Closes: #364593, #364583)
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Tue, 25 Apr 2006 06:49:31 +0200
+ -- Jordi Mallach <jordi@debian.org>  Tue, 25 Apr 2006 13:32:05 +0200
 
 alsa-utils (1.0.11-1) unstable; urgency=low
 
