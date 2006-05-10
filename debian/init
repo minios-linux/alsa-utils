@@ -87,7 +87,7 @@ store_levels()
 echo_card_indices()
 {
 	if [ -f /proc/asound/cards ] ; then
-		sed -n -e's/^\([0-7]\)[[:space:]].*/\1/p' /proc/asound/cards
+		sed -n -e's/^[[:space:]]*\([0-7]\)[[:space:]].*/\1/p' /proc/asound/cards
 	fi
 }
 

@@ -1,3 +1,12 @@
+alsa-utils (1.0.11-3) UNRELEASED; urgency=low
+
+  [ Martin Pitt ]
+  * debian/init, echo_card_indices(): Fix sed expression to accept leading
+    spaces in front of card numbers. Kernels 2.6.16+ write the card number
+    with '%2i'.
+
+ -- Jordi Mallach <jordi@debian.org>  Wed, 10 May 2006 14:34:05 +0200
+
 alsa-utils (1.0.11-2) unstable; urgency=low
 
   [ Elimar Riesebieter ]
