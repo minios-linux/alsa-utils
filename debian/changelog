@@ -3,7 +3,7 @@ alsa-utils (1.0.11-3) unstable; urgency=low
   [ Martin Pitt ]
   * debian/init, echo_card_indices(): Fix sed expression to accept leading
     spaces in front of card numbers. Kernels 2.6.16+ write the card number
-    with '%2i'.
+    with '%2i'. (Closes: #366883)
   * debian/asoundconf:
     - Remove the automatic prepending of '!' for non-numeric parameter values;
       this approach is flawed (see lengthy explanation in LP#31699).
