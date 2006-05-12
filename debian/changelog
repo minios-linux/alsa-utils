@@ -1,9 +1,18 @@
-alsa-utils (1.0.11-3) UNRELEASED; urgency=low
+alsa-utils (1.0.11-3) unstable; urgency=low
 
   [ Martin Pitt ]
   * debian/init, echo_card_indices(): Fix sed expression to accept leading
     spaces in front of card numbers. Kernels 2.6.16+ write the card number
     with '%2i'.
+  * debian/asoundconf:
+    - Remove the automatic prepending of '!' for non-numeric parameter values;
+      this approach is flawed (see lengthy explanation in LP#31699).
+    - Add two convenience functions set-default-card and reset-default-card
+      which care for the correct handling of !defaults.pcm.card,
+      defaults.ctl.card, defaults.pcm.device, and defaults.pcm.subdevice.
+      Doing it here in python is way easier and less error prone than handling
+      this in C in control-center. (Ubuntu#31699)
+  * debian/asoundconf.1: Describe set-default-card and reset-default-card.
 
  -- Jordi Mallach <jordi@debian.org>  Wed, 10 May 2006 14:34:05 +0200
 

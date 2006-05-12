@@ -34,6 +34,10 @@ asoundconf is-active
 asoundconf get|delete PARAMETER
 asoundconf set PARAMETER VALUE
 asoundconf list
+
+Convenience macro functions:
+asoundconf set-default-card CARD
+asoundconf reset-default-card
 '''
 
 
@@ -273,10 +277,7 @@ def set(prmtr, value):
     except IOError:
         return False
 
-    if value.isdigit():
-        newsetting = '%s %s\n' % (prmtr, value)
-    else:
-        newsetting = '!%s %s\n' % (prmtr, value)
+    newsetting = '%s %s\n' % (prmtr, value)
 
     # if setting is already present, change it
     found = 0
@@ -297,6 +298,17 @@ def set(prmtr, value):
     f.writelines(lines)
     return True
 
+def set_default_card(card):
+    return set ('!defaults.pcm.card', card) and \
+	set ('defaults.ctl.card', card) and \
+	set ('defaults.pcm.device', '0') and \
+	set ('defaults.pcm.subdevice', '-1')
+
+def reset_default_card():
+    return delete('defaults.pcm.card') and \
+	delete('defaults.ctl.card') and \
+	delete('defaults.pcm.device') and \
+	delete('defaults.pcm.subdevice')
 
 def exit_code(result):
     '''Exit program with code 0 if result is True, otherwise exit with code
@@ -340,6 +352,12 @@ if sys.argv[1] == 'set':
 
 if sys.argv[1] == 'list':
 	exit_code(list())
+
+if sys.argv[1] == 'set-default-card':
+	exit_code(set_default_card(sys.argv[2]))
+
+if sys.argv[1] == 'reset-default-card':
+	exit_code(reset_default_card())
 
 help()
 sys.exit(1)
