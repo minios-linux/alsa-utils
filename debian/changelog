@@ -19,7 +19,7 @@ alsa-utils (1.0.11-3) unstable; urgency=low
   * Added ppc Tumbler card to preinit_levels_on_card() in debian/init.
     (Closes: #367953) Thanks to Markus Koller.
 
- -- Jordi Mallach <jordi@debian.org>  Wed, 10 May 2006 14:34:05 +0200
+ -- Jordi Mallach <jordi@debian.org>  Fri, 19 May 2006 21:25:08 +0200
 
 alsa-utils (1.0.11-2) unstable; urgency=low
 
