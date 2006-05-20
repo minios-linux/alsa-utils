@@ -204,7 +204,7 @@ preinit_levels_on_card()
 	# Silly dance to activate internal speakers by default on PowerMac
 	# Snapper and Tumbler
 	id=`cat /proc/asound/card$1/id 2>/dev/null`
-	if [ "$id" = "Snapper" -o "$id" = "Tumbler"]; then
+	if [ "$id" = "Snapper" -o "$id" = "Tumbler" ]; then
 		switch_control "Auto Mute" off
 		switch_control "PC Speaker" off
 		switch_control "Auto Mute" on
