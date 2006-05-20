@@ -1,3 +1,9 @@
+alsa-utils (1.0.11-5) UNRELEASED; urgency=low
+
+  * NOT RELEASED YET
+
+ -- Jordi Mallach <jordi@debian.org>  Sat, 20 May 2006 02:47:12 +0200
+
 alsa-utils (1.0.11-4) unstable; urgency=low
 
   * debian/init: fix a typo in Tumbler test (closes: #368114).
