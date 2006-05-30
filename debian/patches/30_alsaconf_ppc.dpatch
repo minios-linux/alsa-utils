@@ -1,0 +1,21 @@
+#!/bin/sh /usr/share/dpatch/dpatch-run
+##
+## 20_alsaconf_ppc.dpatch by Elimar Riesebieter
+##
+## All lines beginning with `## DP:' are a description of the patch.
+## DP: Create alsaconf.cards temporary file safely
+## DP: Always run in modinfo mode
+
+@DPATCH@
+diff -urNad alsa-utils-1.0.11.orig/alsaconf/alsaconf.in alsa-utils-1.0.11/alsaconf/alsaconf.in
+--- alsa-utils-1.0.11.orig/alsaconf/alsaconf.in	2006-03-21 17:52:15.000000000 +0100
++++ alsa-utils-1.0.11/alsaconf/alsaconf.in	2006-05-30 11:07:57.000000000 +0200
+@@ -686,7 +686,7 @@
+     #
+     if grep -q MacRISC $PROCFS/cpuinfo; then
+ 	MODDIR=/lib/modules/`uname -r`
+-	find $MODDIR -name 'snd-powermac' -print | \
++	find $MODDIR -name 'snd-powermac*' -print | \
+ 	while read i; do
+ 	    i=${i##*/}
+ 	    i=${i%%.o}
