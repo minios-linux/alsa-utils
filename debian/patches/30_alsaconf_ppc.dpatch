@@ -1,6 +1,6 @@
 #!/bin/sh /usr/share/dpatch/dpatch-run
 ##
-## 20_alsaconf_ppc.dpatch by Elimar Riesebieter
+## 30_alsaconf_ppc.dpatch by Elimar Riesebieter
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
 ## DP: Create alsaconf.cards temporary file safely

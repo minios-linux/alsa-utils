@@ -1,6 +1,7 @@
 10_move_asound_state_to_var
 20_alsaconf_safe_tmp
 30_alsaconf_ppc
+35_speaker-test_1
 90_debian_alsaconf_paths
 90_debian_alsaconf_idmode
 91_debian_alsaconf_noclear
