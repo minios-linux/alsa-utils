@@ -4,7 +4,7 @@ alsa-utils (1.0.11-5) UNRELEASED; urgency=low
 
   [ Elimar Riesebieter ]
   * Added versioned Build Depends libasound2-dev (>= 1.0.11-7), to prevent using
-    Jordi's data-dir out of 1.0.11-6
+    Jordi's data-dir out of 1.0.11-6 (closes: #375296)
   * Switched alsa-utils dependency from python-minimal to python.
     (closes: #368462)
   * Introduced 30_alsaconf_ppc.dpatch. Now snd-powermac should be found by the
