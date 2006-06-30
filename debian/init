@@ -3,8 +3,7 @@
 # alsa-utils initscript
 #
 ### BEGIN INIT INFO
-# Required-Start:    $syslog $remote_fs
-# Required-Stop:     $syslog $remote_fs
+# Required-Start:    mountall
 # Default-Start:     S
 # Default-Stop       0 6
 # Short-Description: Restore and store ALSA driver settings
