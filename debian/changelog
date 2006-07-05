@@ -2,7 +2,7 @@ alsa-utils (1.0.11-5) unstable; urgency=low
 
   [ Elimar Riesebieter ]
   * Adjusted Required-(Start|Stop) in the initscript. (closes: #375388)
-  * Switched alsa-utils dependency from python-minimal to python.
+  * Switched alsa-utils dependency from python-minimal to python for now.
     (closes: #368462)
   * Introduced 30_alsaconf_ppc.dpatch. Now snd-powermac should be found by the
     deprecated alsaconf tool. Thanks to Juan A. Diaz. (closes: #344008)
