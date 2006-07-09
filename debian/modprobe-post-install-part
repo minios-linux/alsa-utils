@@ -2,18 +2,9 @@
 #
 # modprobe post-install script for alsa
 
-kernel_is_2_6_or_above()
-{
-	case "$(uname -r)" in
-		1.*|2.[012345].*) return 1 ;;
-		*) return 0 ;;
-	esac
-}
-
 udev_is_active()
 {
 	test -e /dev/.udev || test -d /dev/.udevdb || return 1
-	kernel_is_2_6_or_above || return 1
 	return 0
 }
 
