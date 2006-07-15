@@ -3,18 +3,22 @@
 # alsa-utils initscript
 #
 ### BEGIN INIT INFO
+# Provides:          alsa-utils
 # Required-Start:    mountall
+# Required-Stop:     mountall
+# Should-Start:
+# Should-Stop:
 # Default-Start:     S
-# Default-Stop       0 6
+# Default-Stop:      0 6
 # Short-Description: Restore and store ALSA driver settings
+# Description:       This script stores and restores mixer levels on
+#                    shutdown and bootup.On sysv-rc systems: to
+#                    disable storing of mixer levels on shutdown,
+#                    remove /etc/rc[06].d/K50alsa-utils.  To disable
+#                    restoring of mixer levels on bootup, rename the
+#                    "S50alsa-utils" symbolic link in /etc/rcS.d/ to
+#                    "K50alsa-utils".
 ### END INIT INFO
-#
-# This script stores and restores mixer levels on shutdown and bootup.
-# Normally it should be started in runlevel S and stopped in 0 and 6.
-# On sysv-rc systems: to disable storing of mixer levels on shutdown,
-# remove /etc/rc[06].d/K50alsa-utils.  To disable restoring of mixer
-# levels on bootup, rename the "S50alsa-utils" symbolic link in
-# /etc/rcS.d/ to "K50alsa-utils".
 
 # Don't use set -e; check exit status instead
 

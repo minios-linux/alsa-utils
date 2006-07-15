@@ -3,6 +3,8 @@ alsa-utils (1.0.11-6) UNRELEASED; urgency=low
   [ Elimar Riesebieter ]
   * Adjusted debian/modprobe-post-install-part. We have only to check for udev
     and not for kernel-version >= 2.5. (closes: #377514) Thanks Marco d'Itri.
+  * Use lsb init-functions in init script. Thanks Carlos Villegas
+    (closes: #377717)
 
  -- Jordi Mallach <jordi@debian.org>  Wed,  5 Jul 2006 10:54:08 +0200
 
