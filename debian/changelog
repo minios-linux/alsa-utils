@@ -1,4 +1,4 @@
-alsa-utils (1.0.11-6) UNRELEASED; urgency=low
+alsa-utils (1.0.11-6) unstable; urgency=low
 
   [ Elimar Riesebieter ]
   * Adjusted debian/modprobe-post-install-part. We have only to check for udev
@@ -6,7 +6,7 @@ alsa-utils (1.0.11-6) UNRELEASED; urgency=low
   * Use lsb init-functions in init script. Thanks Carlos Villegas
     (closes: #377717)
 
- -- Jordi Mallach <jordi@debian.org>  Wed,  5 Jul 2006 10:54:08 +0200
+ -- Jordi Mallach <jordi@debian.org>  Mon, 17 Jul 2006 18:11:44 +0200
 
 alsa-utils (1.0.11-5) unstable; urgency=low
 
