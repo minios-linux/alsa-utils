@@ -1,3 +1,40 @@
+Changelog between 1.0.12rc1 and 1.0.12rc2 releases
+(http://www.alsa-project.org/changes/v1-0-12rc1--v1-0-12rc2.txt)
+********************************************
+
+* alsa-utils
+  + Core
+    - amixer - added basic TLV support (read only) for 'amixer controls'
+  + ALSA RawMidi Utility (amidi)
+    - amidi: Fix device list
+    - amidi: fix --list-devices
+  + alsamixer
+    - amixer - show dB values for simple mixer interface (which is default)
+  + amixer
+    - Fix print_dB() with a minus value
+    - amixer - show dB values for simple mixer interface (which is default)
+    - amixer - added basic TLV support (read only) for 'amixer controls'
+  + aplay/arecord
+    - Fix segfault in aplay when snd_pcm_name() == NULL
+    - Use the right word in message of areacord
+    - Don't call close() for the same fd twice in arecord
+
+Changelog between 1.0.11 and 1.0.12rc1 releases
+(http://www.alsa-project.org/changes/v1-0-11--v1-0-12rc1.txt)
+********************************************
+
+* alsa-utils
+  + Speaker Test
+    - Fix the default buffer size calculation in speaker-test
+  + aplay/arecord
+    - Fix misc bugs in arecord
+    - Fix arecord to quit properly at max file size
+    - Allow aplay/arecord to handle up to 2GB for WAV
+    - Fix a compile warning in aplay.c
+    - Fix endless loop of recording in arecord
+  + aplaymidi/arecordmidi
+    - aplaymidi: list only MIDI-capable ports
+
 Changelog between 1.0.10 and 1.0.11 releases
 (http://www.alsa-project.org/changes/v1-0-10--v1-0-11.txt)
 ********************************************
