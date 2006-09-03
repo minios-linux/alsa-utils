@@ -3,7 +3,8 @@ alsa-utils (1.0.12-1) unstable; urgency=low
   * New upstream release
 
   [ Elimar Riesebieter ]
-  * Added a more reasonable package description (closes: #384971)
+  * Added a more reasonable package description. Thsnks Alexandre Fayolle.
+    (closes: #384971)
   * Bumped compat to 5 and debhelper version >=5.0.37
   * Adjusted libasound-dev version in debian/control
 
