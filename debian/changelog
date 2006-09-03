@@ -1,8 +1,13 @@
-alsa-utils (1.0.12~rc2-1) experimental; urgency=low
+alsa-utils (1.0.12-1) unstable; urgency=low
 
-  * New upstream release candidate.
+  * New upstream release
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 19 Aug 2006 17:40:28 +0200
+  [ Elimar Riesebieter ]
+  * Added a more reasonable package description (closes: #384971)
+  * Bumped compat to 5 and debhelper version >=5.0.37
+  * Adjusted libasound-dev version in debian/control
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 03 Sep 2006 19:04:59 +0200
 
 alsa-utils (1.0.11-6) unstable; urgency=low
 
