@@ -7,8 +7,9 @@ alsa-utils (1.0.12-1) unstable; urgency=low
     (closes: #384971)
   * Bumped compat to 5 and debhelper version >= 5.0.37.
   * Adjusted libasound-dev build-dependency version in debian/control.
+  * Adjusted debian/init. Thanks Petter Reinholdtsen. (closes: #386624)
 
- -- Jordi Mallach <jordi@debian.org>  Wed,  6 Sep 2006 20:32:30 +0200
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 10 Sep 2006 15:05:16 +0200
 
 alsa-utils (1.0.11-6) unstable; urgency=low
 

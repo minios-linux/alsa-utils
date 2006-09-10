@@ -4,8 +4,8 @@
 #
 ### BEGIN INIT INFO
 # Provides:          alsa-utils
-# Required-Start:    mountall
-# Required-Stop:     mountall
+# Required-Start:    $local_fs
+# Required-Stop:     $local_fs
 # Should-Start:
 # Should-Stop:
 # Default-Start:     S
