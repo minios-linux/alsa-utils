@@ -10,7 +10,7 @@
 diff -urNad alsa-utils-1.0.8+1.0.9rc2/alsaconf/alsaconf.in /tmp/dpep.CMl3CX/alsa-utils-1.0.8+1.0.9rc2/alsaconf/alsaconf.in
 --- alsa-utils-1.0.8+1.0.9rc2/alsaconf/alsaconf.in	2005-03-25 15:05:41.041891852 +0100
 +++ /tmp/dpep.CMl3CX/alsa-utils-1.0.8+1.0.9rc2/alsaconf/alsaconf.in	2005-03-25 15:08:01.589572000 +0100
-@@ -649,6 +649,7 @@
+@@ -870,6 +870,7 @@
  	    have_alias="yes"
  	fi
      fi
@@ -18,7 +18,7 @@ diff -urNad alsa-utils-1.0.8+1.0.9rc2/alsaconf/alsaconf.in /tmp/dpep.CMl3CX/alsa
      if [ -z "$have_alias" ]; then
  echo "alias char-major-116 snd
  alias char-major-14 $SOUND_CORE
-@@ -666,16 +667,60 @@
+@@ -887,16 +888,60 @@
      if [ -n "$CARD_OPTS" ]; then
  	echo "options $CARD_DRIVER $CARD_OPTS" >> $addcfg
      fi

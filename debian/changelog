@@ -1,8 +1,11 @@
-alsa-utils (1.0.12-2) UNRELEASED; urgency=low
+alsa-utils (1.0.13~rc2-1) experimental; urgency=low
 
-  * NOT RELEASED YET
+  * New upstream release candidate
 
- -- Jordi Mallach <jordi@debian.org>  Mon, 11 Sep 2006 11:35:21 +0200
+  [ Elimar Rieseebieter ]
+  * Cleaned out hunks in debian/patches
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 24 Sep 2006 18:35:34 +0200
 
 alsa-utils (1.0.12-1) unstable; urgency=low
 

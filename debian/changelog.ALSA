@@ -1,3 +1,35 @@
+Changelog between 1.0.13rc1 and 1.0.13rc2 releases
+(http://www.alsa-project.org/changes/v1-0-13rc1--v1-0-13rc2.txt)
+********************************************
+
+* alsa-utils
+  + ALSA Control (alsactl)
+    - Restore user-defined TLV
+  + alsaconf
+    - Fix setup for SLES10/SLED10
+  + alsamixer
+    - Show the mute dB state correctly
+  + amixer
+    - Add handling of dB to amixer
+    - Add linear-volume handling in amixer
+
+Changelog between 1.0.12 and 1.0.13rc1 releases
+(http://www.alsa-project.org/changes/v1-0-12--v1-0-13rc1.txt)
+********************************************
+
+* alsa-utils
+  + Core
+    - release 1.0.12
+  + ALSA Control (alsactl)
+    - Restore user-defined TLV
+  + alsaconf
+    - Fix setup for SLES10/SLED10
+  + alsamixer
+    - Show the mute dB state correctly
+  + amixer
+    - Add handling of dB to amixer
+    - Add linear-volume handling in amixer
+
 Changelog between 1.0.11 and 1.0.12 releases
 (http://www.alsa-project.org/changes/v1-0-11--v1-0-12.txt)
 ********************************************
