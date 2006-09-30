@@ -28,7 +28,7 @@ exit 0
 diff -urNad --exclude=CVS --exclude=.svn ./alsaconf/alsaconf.in /tmp/dpep-work.CMIxLX/alsa-utils-1.0.10rc1/alsaconf/alsaconf.in
 --- ./alsaconf/alsaconf.in	2005-08-24 17:04:32.000000000 +0200
 +++ /tmp/dpep-work.CMIxLX/alsa-utils-1.0.10rc1/alsaconf/alsaconf.in	2005-08-24 17:05:57.000000000 +0200
-@@ -510,11 +510,13 @@
+@@ -521,11 +521,13 @@
  
      
  # MAIN
@@ -42,7 +42,7 @@ diff -urNad --exclude=CVS --exclude=.svn ./alsaconf/alsaconf.in /tmp/dpep-work.C
  
  
  cleanup () {
-@@ -1350,6 +1352,24 @@
+@@ -1361,6 +1363,24 @@
      date >> "$LOGFILE"
  fi
  
@@ -67,7 +67,7 @@ diff -urNad --exclude=CVS --exclude=.svn ./alsaconf/alsaconf.in /tmp/dpep-work.C
  if [ x"$legacy_probe_card" != x ]; then
      ac_opts=""
      if eval ac_try_card_$legacy_probe_card >/dev/null 2>&1; then
-@@ -1362,8 +1382,6 @@
+@@ -1373,8 +1393,6 @@
      fi
  fi
  

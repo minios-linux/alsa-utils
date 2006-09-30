@@ -10,7 +10,7 @@
 diff -urNad alsa-utils-1.0.11.orig/alsaconf/alsaconf.in alsa-utils-1.0.11/alsaconf/alsaconf.in
 --- alsa-utils-1.0.11.orig/alsaconf/alsaconf.in	2006-03-21 17:52:15.000000000 +0100
 +++ alsa-utils-1.0.11/alsaconf/alsaconf.in	2006-05-30 11:07:57.000000000 +0200
-@@ -702,7 +702,7 @@
+@@ -713,7 +713,7 @@
      #
      if grep -q MacRISC $PROCFS/cpuinfo; then
  	MODDIR=/lib/modules/`uname -r`

@@ -1,11 +1,11 @@
-alsa-utils (1.0.13~rc2-1) experimental; urgency=low
+alsa-utils (1.0.13-1) unstable; urgency=low
 
-  * New upstream release candidate
+  * New upstream release
 
   [ Elimar Rieseebieter ]
   * Cleaned out hunks in debian/patches
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 24 Sep 2006 18:35:34 +0200
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 30 Sep 2006 15:51:19 +0200
 
 alsa-utils (1.0.12-1) unstable; urgency=low
 
