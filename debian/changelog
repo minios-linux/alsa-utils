@@ -5,7 +5,7 @@ alsa-utils (1.0.13-1) unstable; urgency=low
   [ Elimar Rieseebieter ]
   * Cleaned out hunks in debian/patches
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 30 Sep 2006 15:51:19 +0200
+ -- Jordi Mallach <jordi@debian.org>  Tue,  3 Oct 2006 12:00:49 +0200
 
 alsa-utils (1.0.12-1) unstable; urgency=low
 
