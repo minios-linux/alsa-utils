@@ -1,3 +1,36 @@
+Changelog between 1.0.13 and 1.0.14rc1 releases
+(http://www.alsa-project.org/changes/v1-0-13--v1-0-14rc1.txt)
+********************************************
+
+* alsa-utils
+  + Core
+    - utils: Make default sample files be in /usr/share/sounds/alsa
+    - alsa-utils.spec.in - additions
+  + ALSA Control (alsactl)
+    - alsactl - return error state, fail when no configuration is found
+  + Speaker Test
+    - speaker-test: fix typos in manpage
+  + alsaconf
+    - alsaconf fix: cannot find the snd-powerpc module
+    - alsaconf - rcalsasound script does not exists in some distros
+  + alsamixer
+    - alsamixer: cosmetic fix
+  + amixer
+    - Implement Playback/Capture enum.
+    - amixer: sset - check if command is valid
+    - amixer - remove beep on errors in arguments
+  + aplay/arecord
+    - Fix argument for snd_device_name_hint().
+    - aplay: add fflush(stdout) for -vvv verbosity
+    - fix for recent namehint API (use get_hint function)
+    - aplay: namehint fix - use filter before printing device name
+    - aplay/arecord -L command: process properly end-of-line characters
+    - aplay/arecord: Remove -n commad (obsolete, undocumented)
+    - aplay/arecord - use snd_device_name_hint() for -L command
+    - aplay/arecord: filter direction for -L command
+  + aplaymidi/arecordmidi
+    - aplaymidi: handle big SysEx commands
+
 Changelog between 1.0.12 and 1.0.13 releases
 (http://www.alsa-project.org/changes/v1-0-12--v1-0-13.txt)
 ********************************************

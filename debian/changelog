@@ -1,9 +1,15 @@
-alsa-utils (1.0.13-2) UNRELEASED; urgency=low
+alsa-utils (1.0.14~rc1-1) experimental; urgency=low
+
+  * New upstream release candidate
 
   [ Elimar Riesebieter ]
   * Added XS-X-Vcs-Svn field in control.
+  * Removed debian/patches/30_alsaconf_ppc.dpatch. Applied from upstream.
+  * Removed debian/patches/35_speaker-test_1.dpatch. Applied from upstream.
+  * Removed debian/patches/94_debian_alsaconf_modprobe_driver.dpatch. Applied
+    different from upstream.
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 15 Oct 2006 17:09:14 +0200
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 30 Dec 2006 01:36:22 +0100
 
 alsa-utils (1.0.13-1) unstable; urgency=low
 
