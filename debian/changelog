@@ -7,6 +7,7 @@ alsa-utils (1.0.14~rc1-1) experimental; urgency=low
   * Removed debian/patches/35_speaker-test_1.dpatch. Applied from upstream.
   * Removed debian/patches/94_debian_alsaconf_modprobe_driver.dpatch. Applied
     different from upstream.
+  * Added arch armel to alsa-utils. (closes: Bug#408773)
 
  -- Jordi Mallach <jordi@debian.org>  Sat, 13 Jan 2007 02:23:38 +0100
 
