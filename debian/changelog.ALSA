@@ -1,3 +1,11 @@
+Changelog between 1.0.14rc1 and 1.0.14r2 releases
+(http://www.alsa-project.org/changes/v1-0-14rc1--v1-0-14rc2.txt)
+********************************************
+
+* alsa-utils
+  + aconnect
+    - Fix aconnect man page
+
 Changelog between 1.0.13 and 1.0.14rc1 releases
 (http://www.alsa-project.org/changes/v1-0-13--v1-0-14rc1.txt)
 ********************************************
