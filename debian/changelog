@@ -1,8 +1,9 @@
 alsa-utils (1.0.14~rc2-1) experimental; urgency=low
 
+  [ Elimar Riesebieter ]
   * New upstream release candidate.
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 31 Mar 2007 19:35:36 +0200
+ -- Jordi Mallach <jordi@debian.org>  Fri, 13 Apr 2007 01:46:54 +0200
 
 alsa-utils (1.0.14~rc1-1) experimental; urgency=low
 
