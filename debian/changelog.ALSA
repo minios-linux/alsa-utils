@@ -1,3 +1,15 @@
+Changelog between 1.0.14rc2 and 1.0.14r4 releases
+(http://www.alsa-project.org/changes/v1-0-14rc3--v1-0-14rc4.txt)
+********************************************
+
+* alsa-utils
+  + Core
+    - release 1.0.14rc2
+  + ALSA RawMidi Utility (amidi)
+    - amidi: open devices non-blockingly
+  + amixer
+    - amixer - show iec958 status bits in contents command
+
 Changelog between 1.0.14rc1 and 1.0.14r2 releases
 (http://www.alsa-project.org/changes/v1-0-14rc1--v1-0-14rc2.txt)
 ********************************************
