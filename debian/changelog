@@ -1,8 +1,12 @@
 alsa-utils (1.0.14~rc4-1) experimental; urgency=low
 
+  [ Elimar Riesebieter ]
   * New upstream release candidate.
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 06 May 2007 19:55:01 +0200
+  [ Jordi Mallach ]
+  * debian/control: add XS-Vcs-Browser and XS-Vcs-Svn headers.
+
+ -- Jordi Mallach <jordi@debian.org>  Sun, 13 May 2007 12:09:39 +0200
 
 alsa-utils (1.0.14~rc2-1) experimental; urgency=low
 
