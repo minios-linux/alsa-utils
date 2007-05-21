@@ -1,8 +1,10 @@
-alsa-utils (1.0.14~rc4-2) UNRELEASED; urgency=low
+alsa-utils (1.0.14~rc4-2) experimental; urgency=low
 
-  * NOT RELEASED YET
+  [ Elimar Riesebieter ]
+  * We've found that a new board from ASUS need to use Front channel as
+    master control. Thanks Otavio Salvador. (closes: #425430)
 
- -- Jordi Mallach <jordi@debian.org>  Sun, 13 May 2007 12:18:38 +0200
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Mon, 21 May 2007 19:00:07 +0200
 
 alsa-utils (1.0.14~rc4-1) experimental; urgency=low
 

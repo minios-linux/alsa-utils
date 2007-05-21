@@ -140,6 +140,7 @@ sanify_levels_on_card()
 {
 	CARDOPT="-c $1"
 
+	unmute_and_set_level "Front" "80%"
 	unmute_and_set_level "Master" "80%"
 	unmute_and_set_level "Master Mono" "80%"   # See Bug#406047
 	unmute_and_set_level "Master Digital" "80%"   # E.g., cs4237B
