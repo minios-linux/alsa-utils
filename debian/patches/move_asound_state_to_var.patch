@@ -1,0 +1,53 @@
+# move_asound_state_to_var.patch by David B. Harris
+#
+# Move asound.state location to /var/lib/alsa/
+Index: alsa-utils-1.0.14/alsaconf/alsaconf.in
+===================================================================
+--- alsa-utils-1.0.14.orig/alsaconf/alsaconf.in	2007-05-31 10:07:21.000000000 +0200
++++ alsa-utils-1.0.14/alsaconf/alsaconf.in	2007-06-04 23:04:03.000000000 +0200
+@@ -938,8 +938,8 @@
+ 	  aplay -N $TESTSOUND
+       fi
+     fi
+-    if [ ! -r /etc/asound.state ]; then
+-	xecho "Saving the mixer setup used for this in /etc/asound.state."
++    if [ ! -r /var/lib/alsa/asound.state ]; then
++	xecho "Saving the mixer setup used for this in /var/lib/alsa/asound.state."
+ 	$sbindir/alsactl store
+     fi
+     clear
+Index: alsa-utils-1.0.14/alsactl/alsactl.c
+===================================================================
+--- alsa-utils-1.0.14.orig/alsactl/alsactl.c	2007-05-31 10:07:21.000000000 +0200
++++ alsa-utils-1.0.14/alsactl/alsactl.c	2007-06-04 23:04:03.000000000 +0200
+@@ -30,7 +30,7 @@
+ #include <alsa/asoundlib.h>
+ #include "alsactl.h"
+ 
+-#define SYS_ASOUNDRC "/etc/asound.state"
++#define SYS_ASOUNDRC "/var/lib/alsa/asound.state"
+ #define SYS_ASOUNDNAMES "/etc/asound.names"
+ 
+ int debugflag = 0;
+Index: alsa-utils-1.0.14/alsactl/alsactl.1
+===================================================================
+--- alsa-utils-1.0.14.orig/alsactl/alsactl.1	2007-05-31 10:07:21.000000000 +0200
++++ alsa-utils-1.0.14/alsactl/alsactl.1	2007-06-04 23:04:03.000000000 +0200
+@@ -35,7 +35,7 @@
+ 
+ .TP
+ \fI\-f, \-\-file\fP
+-Select the configuration file to use. The default is /etc/asound.state or
++Select the configuration file to use. The default is /var/lib/alsa/asound.state or
+ /etc/asound.names (for the \fInames\fP command).
+ 
+ .TP
+@@ -52,7 +52,7 @@
+ Print alsactl version number.
+ 
+ .SH FILES
+-\fI/etc/asound.state\fP (or whatever file you specify with the
++\fI/var/lib/alsa/asound.state\fP (or whatever file you specify with the
+ \fB\-f\fP flag) is used to store current settings for your
+ soundcards. The settings include all the usual soundcard mixer
+ settings.  More importantly, alsactl is

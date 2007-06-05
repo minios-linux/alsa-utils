@@ -1,0 +1,27 @@
+# debian_alsaconf_noclear.patch by Thomas Hood
+#
+# Don't clear the screen. (Let the user see error messages.)
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.5AMwxh/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:40:46.000000000 +0100
++++ /tmp/dpep.5AMwxh/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:40:46.000000000 +0100
+@@ -483,10 +483,19 @@
+   $DIALOG --msgbox "$msg" 17 60 || acex 0
+ }
+ 
++clear() {
++    echo
++}
++
+ # Exit function
+ acex() {
+   cleanup
+-  clear
++  if [ "$1" = 0 ] ; then
++      clear
++  else
++      # Don't clear error messages
++      echo
++  fi
+   exit $1
+ }
+ 

@@ -1,15 +1,11 @@
-#!/bin/sh /usr/share/dpatch/dpatch-run
-##
-## 20_alsaconf_safe_tmp.dpatch by Thomas Hood
-##
-## All lines beginning with `## DP:' are a description of the patch.
-## DP: Create alsaconf.cards temporary file safely
-## DP: Always run in modinfo mode
-
-@DPATCH@
-diff -urNad --exclude=CVS --exclude=.svn ./alsaconf/alsaconf.8 /tmp/dpep-work.DnUh4f/alsa-utils-1.0.10rc1/alsaconf/alsaconf.8
---- ./alsaconf/alsaconf.8	2005-01-20 19:06:10.000000000 +0100
-+++ /tmp/dpep-work.DnUh4f/alsa-utils-1.0.10rc1/alsaconf/alsaconf.8	2005-08-24 16:53:19.000000000 +0200
+# alsaconf_safe_tmp.patch by Thomas Hood
+#
+# Create alsaconf.cards temporary file safely
+# Always run in modinfo mode
+Index: alsa-utils-1.0.14/alsaconf/alsaconf.8
+===================================================================
+--- alsa-utils-1.0.14.orig/alsaconf/alsaconf.8	2007-05-31 10:07:21.000000000 +0200
++++ alsa-utils-1.0.14/alsaconf/alsaconf.8	2007-06-04 23:04:03.000000000 +0200
 @@ -54,9 +54,6 @@
  .B \-l, \-\-legacy
  Check only for legacy non-isapnp cards.
@@ -20,9 +16,10 @@ diff -urNad --exclude=CVS --exclude=.svn ./alsaconf/alsaconf.8 /tmp/dpep-work.Dn
  .B \-P, \-\-listprobe
  List the supported legacy card modules.
  .TP
-diff -urNad --exclude=CVS --exclude=.svn ./alsaconf/alsaconf.in /tmp/dpep-work.DnUh4f/alsa-utils-1.0.10rc1/alsaconf/alsaconf.in
---- ./alsaconf/alsaconf.in	2005-08-24 16:53:19.000000000 +0200
-+++ /tmp/dpep-work.DnUh4f/alsa-utils-1.0.10rc1/alsaconf/alsaconf.in	2005-08-24 16:56:54.000000000 +0200
+Index: alsa-utils-1.0.14/alsaconf/alsaconf.in
+===================================================================
+--- alsa-utils-1.0.14.orig/alsaconf/alsaconf.in	2007-06-04 23:04:03.000000000 +0200
++++ alsa-utils-1.0.14/alsaconf/alsaconf.in	2007-06-04 23:04:03.000000000 +0200
 @@ -81,7 +81,6 @@
      echo "  version $version"
      xecho "usage: alsaconf [options]

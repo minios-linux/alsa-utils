@@ -1,0 +1,17 @@
+# debian_alsaconf_improve_intro.patch by Thomas Hood
+#
+# Improve introductory message
+diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.BkK00X/alsa-utils-1.0.8/alsaconf/alsaconf.in
+--- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:41:36.000000000 +0100
++++ /tmp/dpep.BkK00X/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:41:37.000000000 +0100
+@@ -458,9 +458,7 @@
+     Advanced Linux Sound Architecture (ALSA) driver.
+ 
+ 
+-  If ALSA is already running, you should close all sound
+-  apps now and stop the sound driver.
+-  alsaconf will try to do this, but it's not 100%% sure." $version)
++  You should stop all sound applications now." $version)
+   $DIALOG --msgbox "$msg" 20 63 || acex 0
+ }
+ 

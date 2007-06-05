@@ -1,6 +1,6 @@
 #!/usr/bin/make -f
 
-include /usr/share/dpatch/dpatch.make
+include /usr/share/quilt/quilt.make
 
 CFLAGS = -Wall -g
 
@@ -26,9 +26,8 @@ clean: unpatch
 	-rm -f config.cache config.log config.status Makefile.conf
 	-rm -f config.sub config.guess
 	-rm -f aplay/arecord
-	-rm -rf debian/patched
 
-configure: patch configure-stamp
+configure: debian/stamp-patched configure-stamp
 configure-stamp:
 	dh_testdir
 	-rm -f config.sub config.guess
@@ -73,8 +72,8 @@ binary-arch: build install
 	DH_OPTIONS= dh_installinit --no-start -- start 50 S . stop 50 0 6 .
 	dh_installdocs
 	dh_installman
-	mv debian/alsa-utils/usr/share/doc/alsa-utils/patch-stamp \
-		debian/alsa-utils/usr/share/doc/alsa-utils/PATCHES.Debian
+	cp debian/PATCHES.Debian \
+		debian/alsa-utils/usr/share/doc/alsa-utils/
 	cp alsamixer/README \
 		debian/alsa-utils/usr/share/doc/alsa-utils/README.alsamixer
 	dh_installchangelogs debian/changelog.ALSA

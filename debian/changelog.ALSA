@@ -1,3 +1,25 @@
+Changelog between 1.0.14rc4 and 1.0.14 releases
+(http://www.alsa-project.org/changes/v1-0-14rc4--v1-0-14.txt)
+*******************************************
+
+* alsa-utils
+  + ALSA Control (alsactl)
+    - alsactl - Error message when failing to open the config file
+    - alsactl - adjust spaces in help texts
+    - alsactl - More explicit open error message
+    - alsactl - More explicit open error message (#2)
+    - alsactl - Display help for names command
+  + alsamixer
+    - alsamixer - Fix duplicated appearance in All view mode
+* alsa-firmware
+  + Core
+    - Add Dreamcast AICA firmware
+  + AICA (Dreamcast) Firmware
+    - Renamed aica/licence.txt -> aica/license.txt
+    - Add Dreamcast AICA firmware
+  + AudioScience ASIHPI Firmware
+    - Update ASIHPI firmware 3.07.04
+
 Changelog between 1.0.14rc2 and 1.0.14r4 releases
 (http://www.alsa-project.org/changes/v1-0-14rc3--v1-0-14rc4.txt)
 ********************************************

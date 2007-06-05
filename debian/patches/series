@@ -1,0 +1,9 @@
+move_asound_state_to_var.patch
+alsaconf_safe_tmp.patch
+debian_alsaconf_paths.patch
+debian_alsaconf_idmode.patch
+debian_alsaconf_noclear.patch
+debian_alsaconf_unload_modules.patch
+debian_alsaconf_improve_intro.patch
+debian_alsaconf_nodup.patch
+debian_alsaconf_modprobe_ignoreinstall.patch

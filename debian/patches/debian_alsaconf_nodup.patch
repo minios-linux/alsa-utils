@@ -1,12 +1,7 @@
-#!/bin/sh /usr/share/dpatch/dpatch-run
-##
-## 98_debian_alsaconf_nodup.dpatch by Thomas Hood
-##
-## All lines beginning with `## DP:' are a description of the patch.
-## DP: Do not put any lines into /etc/mod{utils,probe.d}/sound that are
-## DP: already present in /etc/mod{utils,probe.d}/alsa-base
-
-@DPATCH@
+# debian_alsaconf_nodup.patch by Thomas Hood
+#
+# Do not put any lines into /etc/mod{utils,probe.d}/sound that are
+# already present in /etc/mod{utils,probe.d}/alsa-base
 diff -urNad alsa-utils-1.0.8+1.0.9rc2/alsaconf/alsaconf.in /tmp/dpep.CMl3CX/alsa-utils-1.0.8+1.0.9rc2/alsaconf/alsaconf.in
 --- alsa-utils-1.0.8+1.0.9rc2/alsaconf/alsaconf.in	2005-03-25 15:05:41.041891852 +0100
 +++ /tmp/dpep.CMl3CX/alsa-utils-1.0.8+1.0.9rc2/alsaconf/alsaconf.in	2005-03-25 15:08:01.589572000 +0100

@@ -1,15 +1,11 @@
-#!/bin/sh /usr/share/dpatch/dpatch-run
-##
-## 99_debian_alsaconf_ignoreinstall.dpatch by Thomas Hood
-##
-## All lines beginning with `## DP:' are a description of the patch.
-## DP: Use modprobe --ignore-install when modprobing legacy card drivers with args
-
-@DPATCH@
-diff -urNad alsa-utils-1.0.9/alsaconf/alsaconf.in /tmp/dpep.CMl3CX/alsa-utils-1.0.9/alsaconf/alsaconf.in
---- alsa-utils-1.0.9/alsaconf/alsaconf.in	2005-03-25 15:05:41.041891852 +0100
-+++ /tmp/dpep.CMl3CX/alsa-utils-1.0.9/alsaconf/alsaconf.in	2005-03-25 15:08:01.589572000 +0100
-@@ -1037,7 +1037,11 @@
+# debian_alsaconf_ignoreinstall.patch by Thomas Hood
+#
+# Use modprobe --ignore-install when modprobing legacy card drivers with args
+Index: alsa-utils-1.0.14/alsaconf/alsaconf.in
+===================================================================
+--- alsa-utils-1.0.14.orig/alsaconf/alsaconf.in	2007-06-04 23:04:03.000000000 +0200
++++ alsa-utils-1.0.14/alsaconf/alsaconf.in	2007-06-04 23:04:03.000000000 +0200
+@@ -1034,7 +1034,11 @@
  # return 0 - OK, 1 - NG, 2 - not working (irq/dma problem)
  ac_try_load () {
      test -n "$LOGFILE" && echo "$1 ${*:2}" >> "$LOGFILE"
@@ -21,7 +17,7 @@ diff -urNad alsa-utils-1.0.9/alsaconf/alsaconf.in /tmp/dpep.CMl3CX/alsa-utils-1.
      if $lsmod | grep -q -E '^(snd-|snd_)'$1' '; then
  	: ;
      else
-@@ -1076,7 +1080,11 @@
+@@ -1073,7 +1077,11 @@
  # ac_try_capture card duplex opts
  ac_try_capture () {
      test -n "$LOGFILE" && echo "$1 ${*:2}" >> "$LOGFILE"
