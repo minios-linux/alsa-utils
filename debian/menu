@@ -1,4 +1,4 @@
-?package(alsa-utils):needs="text" section="Apps/System/Admin" \
+?package(alsa-utils):needs="text" section="Applications/System/Administration" \
 	title="alsaconf" \
 	longtitle="ALSA configuration tool" \
 	description="Configure your soundcards for the ALSA system" \

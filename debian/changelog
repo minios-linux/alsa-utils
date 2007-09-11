@@ -1,8 +1,14 @@
-alsa-utils (1.0.14-2) UNRELEASED; urgency=low
+alsa-utils (1.0.14-2) unstable; urgency=low
 
-  * NOT RELEASED YET
+  [ Elimar Riesebieter ]
+  * Tweaked alsacong to work properly with 2.6 kernel drivers.
+    (closes: #411305, #426759, #429784, #430624, #432678, #439842, #441776)
+  * Reduced the default mixersettings in alsaconf a bit.
+  * Removed modutils from alsa-utils' Depends:
+  * Tweaked the menu entry to menu policy 3.5.
+  * Changed clean target according to lintians help ;)
 
- -- Jordi Mallach <jordi@debian.org>  Sat, 09 Jun 2007 21:28:39 +0200
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Tue, 11 Sep 2007 19:58:34 +0200
 
 alsa-utils (1.0.14-1) unstable; urgency=low
 

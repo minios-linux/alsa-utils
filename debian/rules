@@ -20,7 +20,7 @@ endif
 clean: unpatch
 	dh_testdir
 	dh_clean
-	-$(MAKE) distclean
+	[ ! -f Makefile ] || $(MAKE) distclean
 	-rm -f version
 	-rm -f configure-stamp build-stamp
 	-rm -f config.cache config.log config.status Makefile.conf

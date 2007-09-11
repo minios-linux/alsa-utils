@@ -7,3 +7,4 @@ debian_alsaconf_unload_modules.patch
 debian_alsaconf_improve_intro.patch
 debian_alsaconf_nodup.patch
 debian_alsaconf_modprobe_ignoreinstall.patch
+debian_alsaconf_udev.patch
