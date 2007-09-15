@@ -1,3 +1,9 @@
+alsa-utils (1.0.14-3) UNRELEASED; urgency=low
+
+  * NOT RELEASED YET
+
+ -- Jordi Mallach <jordi@debian.org>  Sat, 15 Sep 2007 22:01:05 +0200
+
 alsa-utils (1.0.14-2) unstable; urgency=low
 
   [ Elimar Riesebieter ]
