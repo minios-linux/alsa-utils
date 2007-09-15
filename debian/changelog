@@ -9,7 +9,7 @@ alsa-utils (1.0.14-2) unstable; urgency=low
   * Tweaked the menu entry to menu policy 3.5.
   * Changed clean target according to lintians help ;)
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Tue, 11 Sep 2007 19:58:34 +0200
+ -- Jordi Mallach <jordi@debian.org>  Sat, 15 Sep 2007 21:50:40 +0200
 
 alsa-utils (1.0.14-1) unstable; urgency=low
 
