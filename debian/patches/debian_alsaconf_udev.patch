@@ -2,9 +2,10 @@ Tweaked alsaconf to work properly with 2.6 pci drivers.
 Elimar Riesebieter 2007/09/11
 
 
-diff -urd alsa-utils-1.0.14~/alsaconf/alsaconf.in alsa-utils-1.0.14/alsaconf/alsaconf.in
---- alsa-utils-1.0.14~/alsaconf/alsaconf.in	2007-09-11 18:50:56.000000000 +0200
-+++ alsa-utils-1.0.14/alsaconf/alsaconf.in	2007-09-11 19:33:14.000000000 +0200
+Index: alsa-utils-1.0.15/alsaconf/alsaconf.in
+===================================================================
+--- alsa-utils-1.0.15.orig/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
++++ alsa-utils-1.0.15/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
 @@ -415,9 +415,9 @@
  set Front -12dB
  set PCM 90% unmute

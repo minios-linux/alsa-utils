@@ -1,9 +1,10 @@
 # debian_alsaconf_improve_intro.patch by Thomas Hood
 #
 # Improve introductory message
-diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.BkK00X/alsa-utils-1.0.8/alsaconf/alsaconf.in
---- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:41:36.000000000 +0100
-+++ /tmp/dpep.BkK00X/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:41:37.000000000 +0100
+Index: alsa-utils-1.0.15/alsaconf/alsaconf.in
+===================================================================
+--- alsa-utils-1.0.15.orig/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
++++ alsa-utils-1.0.15/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
 @@ -458,9 +458,7 @@
      Advanced Linux Sound Architecture (ALSA) driver.
  

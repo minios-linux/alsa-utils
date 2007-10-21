@@ -1,0 +1,16 @@
+Tweaked alsaconf to the new location of rcalasound script.
+Elimar Riesebieter 2007/10/21
+
+Index: alsa-utils-1.0.15/alsaconf/alsaconf.in
+===================================================================
+--- alsa-utils-1.0.15.orig/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
++++ alsa-utils-1.0.15/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
+@@ -510,7 +510,7 @@
+ #
+ 
+ if [ "$distribution" = "debian" ]; then
+-    rcalsasound=/etc/init.d/alsa
++    rcalsasound=/usr/sbin/alsa
+ elif [ -x /etc/init.d/alsasound ]; then
+     rcalsasound=/etc/init.d/alsasound
+ elif [ -x /usr/sbin/rcalsasound ]; then

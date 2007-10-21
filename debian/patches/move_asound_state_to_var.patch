@@ -1,10 +1,10 @@
 # move_asound_state_to_var.patch by David B. Harris
 #
 # Move asound.state location to /var/lib/alsa/
-Index: alsa-utils-1.0.14/alsaconf/alsaconf.in
+Index: alsa-utils-1.0.15/alsaconf/alsaconf.in
 ===================================================================
---- alsa-utils-1.0.14.orig/alsaconf/alsaconf.in	2007-05-31 10:07:21.000000000 +0200
-+++ alsa-utils-1.0.14/alsaconf/alsaconf.in	2007-06-04 23:04:03.000000000 +0200
+--- alsa-utils-1.0.15.orig/alsaconf/alsaconf.in	2007-10-15 10:46:57.000000000 +0200
++++ alsa-utils-1.0.15/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
 @@ -938,8 +938,8 @@
  	  aplay -N $TESTSOUND
        fi
@@ -16,10 +16,10 @@ Index: alsa-utils-1.0.14/alsaconf/alsaconf.in
  	$sbindir/alsactl store
      fi
      clear
-Index: alsa-utils-1.0.14/alsactl/alsactl.c
+Index: alsa-utils-1.0.15/alsactl/alsactl.c
 ===================================================================
---- alsa-utils-1.0.14.orig/alsactl/alsactl.c	2007-05-31 10:07:21.000000000 +0200
-+++ alsa-utils-1.0.14/alsactl/alsactl.c	2007-06-04 23:04:03.000000000 +0200
+--- alsa-utils-1.0.15.orig/alsactl/alsactl.c	2007-10-15 10:46:57.000000000 +0200
++++ alsa-utils-1.0.15/alsactl/alsactl.c	2007-10-21 14:57:02.000000000 +0200
 @@ -30,7 +30,7 @@
  #include <alsa/asoundlib.h>
  #include "alsactl.h"
@@ -29,10 +29,10 @@ Index: alsa-utils-1.0.14/alsactl/alsactl.c
  #define SYS_ASOUNDNAMES "/etc/asound.names"
  
  int debugflag = 0;
-Index: alsa-utils-1.0.14/alsactl/alsactl.1
+Index: alsa-utils-1.0.15/alsactl/alsactl.1
 ===================================================================
---- alsa-utils-1.0.14.orig/alsactl/alsactl.1	2007-05-31 10:07:21.000000000 +0200
-+++ alsa-utils-1.0.14/alsactl/alsactl.1	2007-06-04 23:04:03.000000000 +0200
+--- alsa-utils-1.0.15.orig/alsactl/alsactl.1	2007-10-15 10:46:57.000000000 +0200
++++ alsa-utils-1.0.15/alsactl/alsactl.1	2007-10-21 14:57:02.000000000 +0200
 @@ -35,7 +35,7 @@
  
  .TP

@@ -1,8 +1,14 @@
-alsa-utils (1.0.14-3) UNRELEASED; urgency=low
+alsa-utils (1.0.15-1) unstable; urgency=low
 
-  * NOT RELEASED YET
+  * New upstream release
 
- -- Jordi Mallach <jordi@debian.org>  Sat, 15 Sep 2007 22:01:05 +0200
+  [ Elimar Riesebieter ]
+  * Added Homepage header in debian/control.
+  * Build-Depends: ... libasound2-dev (>= 1.0.15) ...
+  * debian/rules: s/-$(MAKE) distclean/[ ! -f Makefile ] || $(MAKE) distclean/
+  * debian/control: Recommend udev (>= 0.096-1)
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 21 Oct 2007 03:56:46 +0200
 
 alsa-utils (1.0.14-2) unstable; urgency=low
 

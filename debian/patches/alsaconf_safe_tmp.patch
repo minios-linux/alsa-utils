@@ -2,10 +2,10 @@
 #
 # Create alsaconf.cards temporary file safely
 # Always run in modinfo mode
-Index: alsa-utils-1.0.14/alsaconf/alsaconf.8
+Index: alsa-utils-1.0.15/alsaconf/alsaconf.8
 ===================================================================
---- alsa-utils-1.0.14.orig/alsaconf/alsaconf.8	2007-05-31 10:07:21.000000000 +0200
-+++ alsa-utils-1.0.14/alsaconf/alsaconf.8	2007-06-04 23:04:03.000000000 +0200
+--- alsa-utils-1.0.15.orig/alsaconf/alsaconf.8	2007-10-15 10:46:57.000000000 +0200
++++ alsa-utils-1.0.15/alsaconf/alsaconf.8	2007-10-21 14:57:02.000000000 +0200
 @@ -54,9 +54,6 @@
  .B \-l, \-\-legacy
  Check only for legacy non-isapnp cards.
@@ -16,10 +16,10 @@ Index: alsa-utils-1.0.14/alsaconf/alsaconf.8
  .B \-P, \-\-listprobe
  List the supported legacy card modules.
  .TP
-Index: alsa-utils-1.0.14/alsaconf/alsaconf.in
+Index: alsa-utils-1.0.15/alsaconf/alsaconf.in
 ===================================================================
---- alsa-utils-1.0.14.orig/alsaconf/alsaconf.in	2007-06-04 23:04:03.000000000 +0200
-+++ alsa-utils-1.0.14/alsaconf/alsaconf.in	2007-06-04 23:04:03.000000000 +0200
+--- alsa-utils-1.0.15.orig/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
++++ alsa-utils-1.0.15/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
 @@ -81,7 +81,6 @@
      echo "  version $version"
      xecho "usage: alsaconf [options]

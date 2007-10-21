@@ -1,3 +1,31 @@
+Changelog between 1.0.14 and 1.0.15 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.14_v1.0.15)
+(Reformated as ASCII text)
+********************************************
+
+* alsa-utils
+  + ALSA Control (alsactl)
+    - alsactl - Remove debug print
+  + Speaker Test
+    - Add missing library dependency
+  + alsaconf
+    - alsaconf - Don't produce hwcfg file for openSUSE 10.3
+  + alsamixer
+    - alsamixer - Handle capture enums separately
+    - amixer/alsamixer - updated go scripts for debugging
+  + amixer
+    - amixer - Fix selection of enum items
+    - Ignore errors with -s option
+    - amixer - Allow to pass enum item string for cset, too
+    - amixer/alsamixer - updated go scripts for debugging
+  + aplay/arecord
+    - Remove unneeded -lasound
+    - aplay - Fix possible endless loop with SIGBART
+    - aplay - Fix VU meter
+    - aplay - Include missing time.h for time()
+  + aplaymidi/arecordmidi
+    - arecordmidi: mention SMF type in man page
+
 Changelog between 1.0.14rc4 and 1.0.14 releases
 (http://www.alsa-project.org/changes/v1-0-14rc4--v1-0-14.txt)
 *******************************************

@@ -1,9 +1,10 @@
 # debian_alsaconf_idmode.patch by Thomas Hood
 #
 # Use Debian-specified GID and mode for ALSA devices.
-diff -urNad alsa-utils-1.0.8/alsaconf/alsaconf.in /tmp/dpep.YfAcTT/alsa-utils-1.0.8/alsaconf/alsaconf.in
---- alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:40:15.000000000 +0100
-+++ /tmp/dpep.YfAcTT/alsa-utils-1.0.8/alsaconf/alsaconf.in	2005-02-18 21:40:15.000000000 +0100
+Index: alsa-utils-1.0.15/alsaconf/alsaconf.in
+===================================================================
+--- alsa-utils-1.0.15.orig/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
++++ alsa-utils-1.0.15/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
 @@ -110,8 +110,8 @@
  do_legacy_only=0
  use_modinfo_db=0

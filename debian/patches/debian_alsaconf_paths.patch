@@ -1,9 +1,10 @@
 # debian_alsaconf.patch by Thomas Hood
 #
 # Don't precompute paths for lspci and lsmod
-diff -urNad a/alsaconf/alsaconf.in b/alsaconf/alsaconf.in
---- a/alsaconf/alsaconf.in	2006-03-25 20:34:12.403315175 +0100
-+++ b/alsaconf/alsaconf.in	2006-03-25 20:35:56.297201375 +0100
+Index: alsa-utils-1.0.15/alsaconf/alsaconf.in
+===================================================================
+--- alsa-utils-1.0.15.orig/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
++++ alsa-utils-1.0.15/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
 @@ -69,12 +69,18 @@
    distribution="unknown"
  fi
