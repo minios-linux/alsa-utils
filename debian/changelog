@@ -7,6 +7,8 @@ alsa-utils (1.0.15-1) unstable; urgency=low
   * Build-Depends: ... libasound2-dev (>= 1.0.15) ...
   * debian/rules: s/-$(MAKE) distclean/[ ! -f Makefile ] || $(MAKE) distclean/
   * debian/control: Recommend udev (>= 0.096-1)
+  * Switched alsa-utils dependency from python to python-minimal.
+    (closes: #447736)
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 21 Oct 2007 03:56:46 +0200
 
