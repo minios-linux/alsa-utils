@@ -1,16 +1,15 @@
 alsa-utils (1.0.15-1) unstable; urgency=low
 
-  * New upstream release
+  * New upstream release.
 
   [ Elimar Riesebieter ]
   * Added Homepage header in debian/control.
-  * Build-Depends: ... libasound2-dev (>= 1.0.15) ...
   * debian/rules: s/-$(MAKE) distclean/[ ! -f Makefile ] || $(MAKE) distclean/
   * debian/control: Recommend udev (>= 0.096-1)
   * Switched alsa-utils dependency from python to python-minimal.
     (closes: #447736)
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 21 Oct 2007 03:56:46 +0200
+ -- Jordi Mallach <jordi@debian.org>  Sat, 27 Oct 2007 12:46:54 +0200
 
 alsa-utils (1.0.14-2) unstable; urgency=low
 
