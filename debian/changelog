@@ -1,8 +1,9 @@
-alsa-utils (1.0.15-2) UNRELEASED; urgency=low
+alsa-utils (1.0.15-2) unstable; urgency=low
 
-  * NOT RELEASED YET
+  * Fixed asoundconf to list available cards. Customized to the format of
+    /proc/asound/cards. Thanks Ari Pollak. (closes: #451574)
 
- -- Jordi Mallach <jordi@debian.org>  Sat, 27 Oct 2007 12:54:27 +0200
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 17 Nov 2007 09:03:22 +0100
 
 alsa-utils (1.0.15-1) unstable; urgency=low
 

@@ -203,12 +203,12 @@ def list():
 	if not os.path.exists(cardspath):
 		return False
 	procfile = open(cardspath, 'rb')
-	cardline = re.compile('^\d+\s*\[')
+	cardline = re.compile('^\s*\d+\s*\[')
 	card_lines = []
 	lines = procfile.readlines()
 	for l in lines:
 		if cardline.match(l):
-			card_lines.append(re.sub(r'^\d+\s*\[(\w+)\s*\].+','\\1',l))
+			card_lines.append(re.sub(r'^\s*\d+\s*\[(\w+)\s*\].+','\\1',l))
 	print "Names of available sound cards:"
 	for cardname in card_lines:
 		print cardname.strip()
