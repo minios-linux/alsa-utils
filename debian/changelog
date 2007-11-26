@@ -1,9 +1,13 @@
-alsa-utils (1.0.15-2) unstable; urgency=low
+alsa-utils (1.0.15-2) UNRELEASED; urgency=low
 
+  [ Elimar Riesebieter ]
   * Fixed asoundconf to list available cards. Customized to the format of
     /proc/asound/cards. Thanks Ari Pollak. (closes: #451574)
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 17 Nov 2007 09:03:22 +0100
+  [ Jordi Mallach ]
+  * Switch to now official Vcs-* control fields.
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Mon, 26 Nov 2007 11:27:59 +0100
 
 alsa-utils (1.0.15-1) unstable; urgency=low
 
