@@ -1,14 +1,21 @@
-alsa-utils (1.0.15-2) UNRELEASED; urgency=low
+alsa-utils (1.0.15-2) unstable; urgency=low
 
   [ Elimar Riesebieter ]
   * Fixed asoundconf to list available cards. Customized to the format of
     /proc/asound/cards. Thanks Ari Pollak. (closes: #451574)
   * Introduced /usr/sbin/alsa instead of /etc/init.d/alsa in alsaconf script.
+  * Bumped standard version to 3.7.3. No changes.
+  * The python-minimal package (and versioned variants thereof) exists
+    only to possibly become an Essential package.  Depending on it is always
+    an error since it should never be installed without python.  If it
+    becomes Essential, there is no need to depend on it, and until then,
+    packages that require Python must depend on python: Redepended on python.
+  * Don't install empty dir /usr/share/lintian/overrides.
 
   [ Jordi Mallach ]
   * Switch to now official Vcs-* control fields.
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Mon, 26 Nov 2007 11:27:59 +0100
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 16 Dec 2007 02:04:16 +0100
 
 alsa-utils (1.0.15-1) unstable; urgency=low
 
