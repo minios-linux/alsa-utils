@@ -178,6 +178,10 @@ sanify_levels_on_card()
 	# switch_control "External Amplifier" on
 	# switch_control "Audigy Analog/Digital Output Jack" on
 	# switch_control "SB Live Analog/Digital Output Jack" on
+	
+	# D1984 -- Thinkpad T61/X61
+	switch_control "Speaker" on
+	switch_control "Headphone" on
 
 	return 0
 }
