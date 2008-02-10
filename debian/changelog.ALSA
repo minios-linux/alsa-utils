@@ -1,3 +1,34 @@
+Changelog between 1.0.15 and 1.0.16 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.15_v1.0.16)
+(Reformated as ASCII text)
+********************************************
+
+* alsa-utils
+  +  Core
+    - alsactl - restore dB level
+  +  ALSA Control (alsactl)
+    - alsactl - Fix wrong restore
+    - alsactl: skip inactive controls
+    - alsactl - fix double entry of comment.tlv
+    - alsactl - Set -F option as default
+    - Make alsactl restore a bit more robust
+    - alsactl - restore dB level
+  +  Speaker Test
+    - speaker-test - Fix number of periods to play
+    - speaker-test - Put errors to stderr
+    - Remove xfer_align
+  +  alsamixer
+    - alsamixer: add 8-channel support
+  +  aplay/arecord
+    - aplay - Reset non-blocking flag before snd_pcm_drain()
+    - Remove sleep_min from aplay
+    - Remove xfer_align
+  +  aseqnet
+    - Add missing inclusion of assert.h
+  +  iecset
+    - iecset: fix card index check
+    - iecset - Add -n option
+
 Changelog between 1.0.14 and 1.0.15 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.14_v1.0.15)
 (Reformated as ASCII text)
