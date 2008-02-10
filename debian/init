@@ -255,6 +255,7 @@ mute_and_zero_levels_on_card()
 		"DAC,0" \
 		"DAC,1" \
 		Headphone \
+		Speaker \
 		Playback
 	do
 		mute_and_zero_level "$CTL"
