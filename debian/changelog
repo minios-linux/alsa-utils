@@ -1,14 +1,14 @@
 alsa-utils (1.0.16-1) unstable; urgency=low
 
-  * New upstream release (closes: #393686, #399223, #400499, # 406738, #447898,
-  #422805)
+  * New upstream release (closes: #393686, #399223, #400499, #406738, #447898,
+    #422805)
 
   [ Elimar Riesebieter ]
-  * Tweaked asoubconf. (closes: #399623)
+  * Tweaked asoundconf. (closes: #399623)
   * Forgot to add Speaker to mute_and_zero_levels_on_card() in the init file.
     Thanks Dan Chen for the hint.
 
- -- Jordi Mallach <jordi@debian.org>  Sun, 10 Feb 2008 04:55:51 +0100
+ -- Jordi Mallach <jordi@debian.org>  Tue, 26 Feb 2008 00:35:54 +0100
 
 alsa-utils (1.0.15-3) unstable; urgency=low
 
