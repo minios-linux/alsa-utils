@@ -8,7 +8,11 @@ alsa-utils (1.0.16-1) unstable; urgency=low
   * Forgot to add Speaker to mute_and_zero_levels_on_card() in the init file.
     Thanks Dan Chen for the hint.
 
- -- Jordi Mallach <jordi@debian.org>  Tue, 26 Feb 2008 00:35:54 +0100
+  [ Jordi Mallach ]
+  * Bump libasound2-dev build dep to 1.0.16, as snd_tlv_get_dB_range is
+    needed.
+
+ -- Jordi Mallach <jordi@debian.org>  Tue, 26 Feb 2008 00:41:40 +0100
 
 alsa-utils (1.0.15-3) unstable; urgency=low
 
