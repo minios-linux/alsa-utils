@@ -1,9 +1,9 @@
-alsa-utils (1.0.16-2) UNRELEASED; urgency=low
+alsa-utils (1.0.16-2) unstable; urgency=low
 
   [ Elimar Riesebieter ]
   * Dropped udev recommendation (closes: 476728)
 
- -- Jordi Mallach <jordi@debian.org>  Tue, 26 Feb 2008 00:57:16 +0100
+ -- Jordi Mallach <jordi@debian.org>  Wed, 25 Jun 2008 10:14:09 +0200
 
 alsa-utils (1.0.16-1) unstable; urgency=low
 
