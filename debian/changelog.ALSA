@@ -1,3 +1,42 @@
+Changelog between 1.0.16 and 1.0.17 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.16_v1.0.17)
+(Reformated as ASCII text)
+********************************************
+
+* alsa-utils
+  +  Core
+    - Require alsa-lib 1.0.16
+    - Add check of ncurses*-config
+    - hgcompile -> gitcompile
+    - Release v1.0.17rc1
+    - Release v1.0.17rc2
+    - Release v1.0.17
+  +  ALSA Control (alsactl)
+    - alsactl: simplify and fix item type detection
+  +  Speaker Test
+    - speaker-test.c - fix sine generator on big-endian archs
+    - speaker-test.c - fix pink noise generator on big-endian archs
+  +  alsaconf
+    - alsaconf: use 'type -p', not which
+  +  alsamixer
+    - Add check of ncurses*-config
+  +  aplay/arecord
+    - aplay/arecord - Add support for IEEE float 32-bit WAV files
+    - Support for playing WAV files with "extensible format" header using aplay.
+    - aplay - Add stereo VU-meter support
+    - aplay - Fix a compile warning
+  +  aplaymidi/arecordmidi
+    - fix poll timeout
+  +  aseqdump
+    - aseqdump: increase verbosity
+    - fix poll timeout
+    - aseqdump: flush output
+  +  gitcompile
+    - renamed hgcompile to gitcompile
+  +  hgcompile
+    - renamed hgcompile to gitcompile
+
+
 Changelog between 1.0.15 and 1.0.16 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.15_v1.0.16)
 (Reformated as ASCII text)

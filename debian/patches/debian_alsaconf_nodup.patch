@@ -2,10 +2,10 @@
 #
 # Do not put any lines into /etc/mod{utils,probe.d}/sound that are
 # already present in /etc/mod{utils,probe.d}/alsa-base
-Index: alsa-utils-1.0.15/alsaconf/alsaconf.in
+Index: alsa-utils-1.0.17/alsaconf/alsaconf.in
 ===================================================================
---- alsa-utils-1.0.15.orig/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
-+++ alsa-utils-1.0.15/alsaconf/alsaconf.in	2007-10-21 14:57:02.000000000 +0200
+--- alsa-utils-1.0.17.orig/alsaconf/alsaconf.in	2008-08-30 18:31:53.000000000 +0200
++++ alsa-utils-1.0.17/alsaconf/alsaconf.in	2008-08-30 18:31:53.000000000 +0200
 @@ -881,6 +881,7 @@
  	    have_alias="yes"
  	fi

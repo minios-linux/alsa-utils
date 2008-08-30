@@ -1,9 +1,17 @@
-alsa-utils (1.0.16-3) UNRELEASED; urgency=low
+alsa-utils (1.0.17-1) experimental; urgency=low
 
-  * NOT RELEASED YET
+  * New upstream release
+
+  [ Jordi Mallach ]
   * Add lpia to the list of supported architectures.
 
- -- Jordi Mallach <jordi@debian.org>  Thu, 24 Jul 2008 23:20:36 +0200
+  [ Elimar Riesebieter ]
+  * Bumped standard version to 3.8.0. No changes.
+  * Bumped debhelper compat to 7.
+  * alsactl restore fails on ICE1724 soundcards: Fixed upstream.
+    (closes: #481515)
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 30 Aug 2008 17:12:52 +0200
 
 alsa-utils (1.0.16-2) unstable; urgency=low
 
