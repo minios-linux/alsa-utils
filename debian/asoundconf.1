@@ -1,4 +1,4 @@
-.TH asoundconf "1" "30 Sep 2005"
+.TH asoundconf "1" "06 May 2008"
 .SH NAME
 asoundconf \- utility to read and change the user's ALSA library configuration
 .SH SYNOPSIS
@@ -12,8 +12,17 @@ asoundconf \- utility to read and change the user's ALSA library configuration
 
 Convenience macro functions:
 .PP
-\fBasoundconf\fR \fBset\-default\-card\fR \fICARD\fR
+\fBasoundconf\fR \fBset\-default\-card\fR \fIPARAMETER\fR
+.PP
 \fBasoundconf\fR \fBreset\-default\-card\fR
+.PP
+\fBasoundconf\fR \fBset\-pulseaudio\fR
+.PP
+\fBasoundconf\fR \fBunset\-pulseaudio\fR
+.PP
+\fBasoundconf\fR \fBset\-oss\fR \fIPARAMETER\fR
+.PP
+\fBasoundconf\fR \fBunset\-oss\fR
 
 .SH DESCRIPTION
 .B asoundconf
@@ -56,8 +65,10 @@ by other components of
 the Debian and/or Ubuntu operating systems.
 (As of this writing the Ubuntu developers have plans to use
 .B asoundconf
-for setting the value of defaults.pcm.card from the
-system sound preferences menu.)
+for setting parameters listed in /usr/share/alsa/alsa.conf
+under the defaults section.  Separate graphical frontend
+tools are under development to ease the configuration of
+multichannel .asoundrc files.)
 .SH FILES
 .TP
 .I ~/.asoundrc

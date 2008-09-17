@@ -153,9 +153,11 @@ sanify_levels_on_card()
 	unmute_and_set_level "CD" "80%"
 
 	mute_and_zero_level "Mic"
+	mute_and_zero_level "IEC958"         # Ubuntu #19648
 
 	# Intel P4P800-MX  (Ubuntu bug #5813)
 	switch_control "Master Playback Switch" on
+	switch_control "Master Surround" on
 
 	# Trident/YMFPCI/emu10k1:
 	unmute_and_set_level "Wave" "80%"
@@ -165,8 +167,24 @@ sanify_levels_on_card()
 	# DRC:
 	unmute_and_set_level "Dynamic Range Compression" "80%"
 
+	# Required for HDA Intel (hda-intel):
+	unmute_and_set_level "Front" "80%"
+
+	# Required for SB Live 7.1/24-bit (ca0106):
+	unmute_and_set_level "Analog Front" "80%"
+
 	# Required at least for Via 823x hardware on DFI K8M800-MLVF Motherboard with kernels 2.6.10-3/4 (see ubuntu #7286):
 	switch_control "IEC958 Capture Monitor" off
+
+	# Required for hardware allowing toggles for AC97 through IEC958,
+	#  valid values are 0, 1, 2, 3. Needs to be set to 0 for PCM1.
+	unmute_and_set_level "IEC958 Playback AC97-SPSA" "0"
+
+	# Required for newer Via hardware (see Ubuntu #31784)
+	unmute_and_set_level "VIA DXS,0" "80%"
+	unmute_and_set_level "VIA DXS,1" "80%"
+	unmute_and_set_level "VIA DXS,2" "80%"
+	unmute_and_set_level "VIA DXS,3" "80%"
 
 	# Required on some notebooks with ICH4:
 	switch_control "Headphone Jack Sense" off
@@ -176,12 +194,15 @@ sanify_levels_on_card()
 	# others need one or more of these to be off:
 	#
 	# switch_control "External Amplifier" on
-	# switch_control "Audigy Analog/Digital Output Jack" on
-	# switch_control "SB Live Analog/Digital Output Jack" on
+	switch_control "Audigy Analog/Digital Output Jack" on
+	switch_control "SB Live Analog/Digital Output Jack" on
 	
 	# D1984 -- Thinkpad T61/X61
 	switch_control "Speaker" on
 	switch_control "Headphone" on
+
+	# HDA-Intel w/ "Digital" capture mixer (See Ubuntu #193823)
+	unmute_and_set_level "Digital" "80%"
 
 	return 0
 }
@@ -200,6 +221,7 @@ sanify_levels()
 		sanify_levels_on_card "$1" || TTSDML_RETURNSTATUS=1
 		;;
 	esac
+	mute_and_zero_levels_on_card "pcsp"
 	return $TTSDML_RETURNSTATUS
 }
 
@@ -260,12 +282,12 @@ mute_and_zero_levels_on_card()
 	do
 		mute_and_zero_level "$CTL"
 	done
-	for CTL in \
-		"Audigy Analog/Digital Output Jack" \
-		"SB Live Analog/Digital Output Jack"
-	do
-		switch_control "$CTL" off
-	done
+#	for CTL in \
+#		"Audigy Analog/Digital Output Jack" \
+#		"SB Live Analog/Digital Output Jack"
+#	do
+#		switch_control "$CTL" off
+#	done
 	return 0
 }
 

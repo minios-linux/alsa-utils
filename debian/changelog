@@ -1,9 +1,23 @@
 alsa-utils (1.0.17-1) experimental; urgency=low
 
-  * New upstream release
+  * New upstream release.
 
   [ Jordi Mallach ]
   * Add lpia to the list of supported architectures.
+  * Remove alsaconf entirely. The only valid use-case for alsaconf is
+    aiding the configuration of ISA sounds cards. However, the common use
+    people do of this tools is mostly trying it out to see if it "fixes"
+    their sound, which often makes things worse. We've discussed this for
+    years; it's time to do something about it (Ubuntu, for reference, got
+    rid of it in October 2007).
+  * Require libasound2-dev (>= 1.0.17).
+  * Merge from Ubuntu:
+    - asoundconf{,.1}: Update asoundconf-trunk from bzr adding
+      {,un}set-oss convenience macros as per requests for OSSv4
+      routing.
+    - toggle additional mixer elements in init script.
+    - mute the PC speaker volume by default when any card's levels are
+      sanified.
 
   [ Elimar Riesebieter ]
   * Bumped standard version to 3.8.0. No changes.
@@ -11,7 +25,7 @@ alsa-utils (1.0.17-1) experimental; urgency=low
   * alsactl restore fails on ICE1724 soundcards: Fixed upstream.
     (closes: #481515)
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 30 Aug 2008 17:12:52 +0200
+ -- Jordi Mallach <jordi@debian.org>  Wed, 17 Sep 2008 20:01:23 +0200
 
 alsa-utils (1.0.16-2) unstable; urgency=low
 

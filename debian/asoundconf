@@ -4,7 +4,7 @@
 # Author: Martin Pitt <martin.pitt@ubuntu.com>
 # License: GNU General Public License, version 2 or any later version
 #
-# Modified by: Thomas Hood
+# Modified by: Thomas Hood, Daniel T Chen
 #
 # Get and set configuration parameters in ~/.asoundrc.asoundconf.
 
@@ -12,6 +12,7 @@ import sys, re, os.path
 
 our_conf_file = os.path.expanduser('~/.asoundrc.asoundconf')
 asoundrc_file = os.path.expanduser('~/.asoundrc')
+predefs_file = '/usr/share/alsa/alsa.conf'
 
 setting_re_template = '!?\s*%s\s*(?:=|\s)\s*([^;,]+)[;,]?$'
 
@@ -36,13 +37,49 @@ asoundconf set PARAMETER VALUE
 asoundconf list
 
 Convenience macro functions:
-asoundconf set-default-card CARD
+asoundconf set-default-card PARAMETER
 asoundconf reset-default-card
+asoundconf set-pulseaudio
+asoundconf unset-pulseaudio
+asoundconf set-oss PARAMETER
+asoundconf unset-oss
 '''
 
 
-def help(): 
-        print usage
+needs_default_card = '''You have omitted a necessary parameter.  Please see the output from `asoundconf list`, and use one of those sound card(s) as the parameter.
+'''
+
+
+needs_oss_dev = '''You have omitted a necessary parameter.  Please specify an OSS device (e.g., /dev/dsp).
+'''
+
+
+superuser_warn = '''Please note that you are attempting to run asoundconf as a privileged superuser, which may have unintended consequences.
+'''
+
+
+def get_default_predefs():
+    try:
+	if not os.path.exists(predefs_file):
+	    return
+	predefs_file_entire = open(predefs_file).readlines()
+	r = re.compile('^defaults')
+	## Between these hashes, add additional unique regexps that
+	## must exist at the end of the user's custom asoundrc.
+	s = re.compile('^defaults.namehint')
+	##
+	predefs_list = []
+	must_append_predefs_list = []
+	for i in predefs_file_entire:
+	    if r.match(i) and not s.match(i):
+		predefs_list.append(str(i).strip())
+	    elif s.match(i):
+		must_append_predefs_list.append(str(i).strip())
+	for i in must_append_predefs_list:
+	    predefs_list.append(str(i).strip())
+	return predefs_list
+    except IOError:
+	pass
 
 
 def ensure_our_conf_exists():
@@ -203,12 +240,12 @@ def list():
 	if not os.path.exists(cardspath):
 		return False
 	procfile = open(cardspath, 'rb')
-	cardline = re.compile('^s* \d+\s*\[')
+	cardline = re.compile('^\s*\d+\s*\[')
 	card_lines = []
 	lines = procfile.readlines()
 	for l in lines:
 		if cardline.match(l):
-			card_lines.append(re.sub(r'^s* \d+\s*\[(\w+)\s*\].+','\\1',l))
+			card_lines.append(re.sub(r'^\s*\d+\s*\[(\w+)\s*\].+','\\1',l))
 	print "Names of available sound cards:"
 	for cardname in card_lines:
 		print cardname.strip()
@@ -299,16 +336,46 @@ def set(prmtr, value):
     return True
 
 def set_default_card(card):
-    return set ('!defaults.pcm.card', card) and \
-	set ('defaults.ctl.card', card) and \
-	set ('defaults.pcm.device', '0') and \
-	set ('defaults.pcm.subdevice', '-1')
+	clist = get_default_predefs()
+	sep = re.compile(r'[ ]')
+	r = re.compile('^defaults.pcm.card')
+	s = re.compile('^defaults.ctl.card')
+	## !defaults.pcm.card and defaults.ctl.card should lead
+	## the user's custom asoundrc.
+	if set('!defaults.pcm.card', card) and \
+	   set('defaults.ctl.card', card):
+	    for i in clist:
+		(j, k) = sep.split(i)
+		if not r.match(j) and not s.match(j):
+		    if not set(j, k):
+			return False
+	    return True
+	else:
+	    return False
 
 def reset_default_card():
-    return delete('defaults.pcm.card') and \
-	delete('defaults.ctl.card') and \
-	delete('defaults.pcm.device') and \
-	delete('defaults.pcm.subdevice')
+	clist = get_default_predefs()
+	sep = re.compile(r'[ ]')
+	for i in clist:
+	    (j, k) = sep.split(i)
+	    if not delete(j):
+		return False
+	return True
+
+def set_pulseaudio():
+    return set('pcm.!default', '{ type pulse }') and \
+	set('ctl.!default', '{ type pulse }')
+
+def unset_pulseaudio():
+    return delete('pcm.!default') and \
+	delete('ctl.!default')
+
+def set_oss(device):
+    endbrace = ' }'
+    return set('pcm.!default { type oss  device', device + endbrace)
+
+def unset_oss():
+    return delete('pcm.!default')
 
 def exit_code(result):
     '''Exit program with code 0 if result is True, otherwise exit with code
@@ -325,28 +392,31 @@ def exit_code(result):
 ## main
 ##
 
+if os.geteuid() == 0:
+    print superuser_warn
+
 if len(sys.argv) < 2 or sys.argv[1] == '--help' or sys.argv[1] == '-h':
-        help()
-        sys.exit(0)
+    print usage
+    sys.exit(0)
 
 if sys.argv[1] == 'is-active':
     exit_code(is_active())
 
 if sys.argv[1] == 'get':
     if len(sys.argv) != 3:
-        help()
+        print usage
         sys.exit(1)
     exit_code(get(sys.argv[2]))
 
 if sys.argv[1] == 'delete':
     if len(sys.argv) != 3:
-        help()
+        print usage
         sys.exit(1)
     exit_code(delete(sys.argv[2]))
 
 if sys.argv[1] == 'set':
     if len(sys.argv) != 4:
-        help()
+        print usage
         sys.exit(1)
     exit_code(set(sys.argv[2], sys.argv[3]))
 
@@ -354,11 +424,29 @@ if sys.argv[1] == 'list':
 	exit_code(list())
 
 if sys.argv[1] == 'set-default-card':
-	exit_code(set_default_card(sys.argv[2]))
+    if len(sys.argv) != 3:
+	print needs_default_card
+	sys.exit(1)
+    exit_code(set_default_card(sys.argv[2]))
 
 if sys.argv[1] == 'reset-default-card':
 	exit_code(reset_default_card())
 
-help()
+if sys.argv[1] == 'set-pulseaudio':
+	exit_code(set_pulseaudio())
+
+if sys.argv[1] == 'unset-pulseaudio':
+	exit_code(unset_pulseaudio())
+
+if sys.argv[1] == 'set-oss':
+    if len(sys.argv) != 3:
+	print needs_oss_dev
+	sys.exit(1)
+    exit_code(set_oss(sys.argv[2]))
+
+if sys.argv[1] == 'unset-oss':
+	exit_code(unset_oss())
+
+print usage
 sys.exit(1)
 

@@ -55,6 +55,11 @@ install: build
 	rmdir debian/alsa-utils/usr/share/man/fr/man8
 	rmdir debian/alsa-utils/usr/share/man/fr
 
+	# Don't install alsaconf
+	rm -f debian/alsa-utils/usr/sbin/alsaconf
+	rm -f debian/alsa-utils/usr/share/man/man8/alsaconf*
+	rm -f debian/alsa-utils/usr/share/locale/*/LC_MESSAGES/alsaconf*
+
 binary-indep:
 binary-arch: build install
 	dh_testdir
