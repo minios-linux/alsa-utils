@@ -1,3 +1,51 @@
+Changelog between 1.0.17 and 1.0.18 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.17_v1.0.18)
+(Reformated as ASCII text)
+********************************************
+
+* alsa-utils
+  +  Core
+    -alsactl - install initialization files
+    -Release v1.0.18rc1
+    -Release v1.0.18rc2
+    -Remove unneeded files from EXTRA_DIST in root Makefile.am
+    -Release v1.0.18rc3
+    -Add --disable-alsaconf to configure script
+    -Release v1.0.18
+  +  ALSA Control (alsactl)
+    -Initial 'alsactl init' implementation
+    -alsactl init: added support for Lenovo T61
+    -alsactl init: Changed support for Acer Travelmate 8100 (use subvendor and subdevice for matching)
+    -alsactl init - Fix Lenovo T61 configuraton
+    -alsactl - install initialization files
+    -alsactl init configuration syntax changes
+    -alsactl init - allow enum specification by name strings
+    -alsactl init - add dB and percentual CTL{value} parsing for integer values
+    -alsactl init - restore calls also init on failure
+    -alsactl init - modified configuration for Acer Travelmate 8100
+    -alsactl init - fixed enumeration string setting, update Lenovo T61 config (dB)
+    -alsactl init - add ATTR{dBmin} and ATTR{dBmax}
+    -alsactl init - CTL{values}, CTL{enums} and default "guess method" initialization
+    -alsactl init - add default command to help config and fix packaging
+    -alsactl - remove 'names' command, fix alsactl man page
+    -alsactl: Allow card specification by device name (support for udev)
+    -alsactl init - fixed EXTRA_DIST typo in alsactl/init subdirectory
+    -alsactl init - fix memory leaks (valgrind helped)
+    -alsactl.1 - explicitly notify about ALSA_CONFIG_PATH environment variable
+    -Add missing files to be included in alsactl/Makefile.am
+    -alsactl: Fix oops (when parsing card argument)
+    -alsactl: Add -g,--ignore option to ignore 'No soundcards found' error
+  +  Speaker Test
+    -alsactl - install initialization files
+  +  amixer
+    -amixer - fixed TLV dBscale and added dBrange parsing
+  +  aplay/arecord
+    -aplay - show sample arrangement (mmap areas) in verbose more for debugging
+    -aplay/arecord: add --test-position test
+  +  iecset
+    -iecset update for new consumer status channel bits
+    -iecset - Add missing help text for -n option
+
 Changelog between 1.0.16 and 1.0.17 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.16_v1.0.17)
 (Reformated as ASCII text)
