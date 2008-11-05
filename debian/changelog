@@ -1,15 +1,19 @@
-alsa-utils (1.0.18-1) unstable; urgency=low
+alsa-utils (1.0.18-1) experimental; urgency=low
 
-  * New upstream release
+  * New upstream release.
 
   [ Elimar Riesebieter ]
-  * Bumped libasound2-dev version to >= 1.0.18 in Build-Depends.
-  * aplay -N should work as expected. (closes: 438118)
-  * Moved pci-utils to Remommends. (closes: 502848)
-  * Build-Depends dumped libasound2-dev (>= 1.0.18)
+  * Build-Depends bumped to libasound2-dev (>= 1.0.18).
+  * aplay -N should work as expected. (closes: #438118)
+  * Moved pci-utils to Recommends. (closes: #502848)
   * Added xmlto to Build-Depends.
-  * Removed menu entry of alsaconf.
+  * Removed alsaconf's menu entry.
   * Don't patch alsaconf as it is not installed anymore.
+
+  [ Jordi Mallach ]
+  * Removing alsaconf also...
+    - closes: #316981, fr/man8/alsaconf.8.gz out of date.
+    - closes: #357106, alsaconf modifies modules.conf unrelatedly
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 02 Nov 2008 19:59:18 +0100
 
