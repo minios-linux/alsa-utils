@@ -15,7 +15,7 @@ alsa-utils (1.0.18-1) experimental; urgency=low
     - closes: #316981, fr/man8/alsaconf.8.gz out of date.
     - closes: #357106, alsaconf modifies modules.conf unrelatedly
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 02 Nov 2008 19:59:18 +0100
+ -- Jordi Mallach <jordi@debian.org>  Thu, 06 Nov 2008 23:16:41 +0100
 
 alsa-utils (1.0.17-1) experimental; urgency=low
 
