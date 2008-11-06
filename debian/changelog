@@ -1,3 +1,9 @@
+alsa-utils (1.0.18-2) UNRELEASED; urgency=low
+
+  * NOT RELEASED YET
+
+ -- Jordi Mallach <jordi@debian.org>  Thu, 06 Nov 2008 23:38:51 +0100
+
 alsa-utils (1.0.18-1) experimental; urgency=low
 
   * New upstream release.
