@@ -14,8 +14,6 @@ alsa-utils (1.0.18-1) experimental; urgency=low
   * Removing alsaconf also...
     - closes: #316981, fr/man8/alsaconf.8.gz out of date.
     - closes: #357106, alsaconf modifies modules.conf unrelatedly
-  * Revert alsa-lib requirement to 1.0.16, which is what configure.in
-    declares.
 
  -- Jordi Mallach <jordi@debian.org>  Thu, 06 Nov 2008 23:16:41 +0100
 
