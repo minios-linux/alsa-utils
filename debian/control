@@ -3,7 +3,7 @@ Section: sound
 Priority: optional
 Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>
 Uploaders: Jordi Mallach <jordi@debian.org>, Elimar Riesebieter <riesebie@lxtec.de>, Martin Pitt <mpitt@debian.org>
-Build-Depends: debhelper, libncurses5-dev, autotools-dev, quilt (>= 0.40),
+Build-Depends: debhelper (>=7), libncurses5-dev, autotools-dev, quilt (>= 0.40),
  libasound2-dev (>= 1.0.18), xmlto
 Standards-Version: 3.8.0
 Homepage: http://www.alsa-project.org/
@@ -14,7 +14,7 @@ Package: alsa-utils
 Architecture: alpha amd64 arm armeb armel hppa i386 ia64 lpia m32r m68k mips mipsel powerpc ppc64 s390 s390x sh3 sh3eb sh4 sh4eb sparc
 Provides: audio-mixer
 Depends: ${shlibs:Depends}, whiptail | dialog, module-init-tools,
- python, lsb-base (>= 3.0-9), linux-sound-base (>= 1.0.15-1)
+ lsb-base (>= 3.0-9), linux-sound-base (>= 1.0.15-1)
 Recommends: alsa-base (>= 1.0.15-1), pciutils
 Conflicts: udev (<< 0.060), alsa-base (<< 1.0.9b-3)
 Description: ALSA utilities

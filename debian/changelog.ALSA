@@ -1,3 +1,41 @@
+Changelog between 1.0.18 and 1.0.19 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.18_v1.0.19)
+(Reformated as ASCII text)
+********************************************
+
+* alsa-utils
+   Core
+    -Add --disable-xmlto configure option
+    -Release v1.0.19
+  +  ALSA Control (alsactl)
+    -Add --disable-xmlto configure option
+    -Add -I option to alsactl
+    -Remove some dead code (comparisons between 0 and unsigned integers).
+    -Mark static the functions not used outside their unit.
+    -Make some static tables and strings constants.
+    -alsactl: Fix restore / init call behaviour when driver contains more controls
+    -alsa-utils check if __USE_BSD is defined before compiling "BSD functions"
+  +  ALSA RawMidi Utility (amidi)
+    -Mark static the functions not used outside their unit.
+    -Make some static tables and strings constants.
+  +  Speaker Test
+    -Move conditional inclusion of locale.h further down.
+    -Remove some unused variables.
+    -speaker-test: Fix floating-point exception bug
+  +  alsaconf
+    -alsaconf: add Slackware support
+    -Create a special fd redirection for menu choice.
+    -Nowadays Gentoo also uses update-modules, so update alsaconf.
+  +  alsamixer
+    -Make some static tables and strings constants.
+  +  amixer
+    -Mark static the functions not used outside their unit.
+    -Make some static tables and strings constants.
+  +  aplay/arecord
+    -Fix wrong direction check in aplay/arecord --list-pcms
+  +  aseqnet
+    -aseqnet - Add $(INTLLIBS) to Makefile.am
+
 Changelog between 1.0.17 and 1.0.18 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.17_v1.0.18)
 (Reformated as ASCII text)
