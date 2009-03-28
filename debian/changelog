@@ -6,7 +6,11 @@ alsa-utils (1.0.19-1) unstable; urgency=low
   * Get rid of asoundconf. (closes: #505089, #433134)
     - Remove python dependencies (closes: #508563)
 
- -- Jordi Mallach <jordi@debian.org>  Thu, 06 Nov 2008 23:38:51 +0100
+  [ Jordi Mallach ]
+  * Add a NEWS file explaining the removal of alsaconf and asoundconf.
+  * Upload to unstable.
+
+ -- Jordi Mallach <jordi@debian.org>  Sat, 28 Mar 2009 12:53:02 +0100
 
 alsa-utils (1.0.18-1) experimental; urgency=low
 
