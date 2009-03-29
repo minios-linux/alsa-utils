@@ -1,4 +1,3 @@
-etc/alsa/modprobe-post-install.d
 etc/udev/rules.d
 lib/udev
 usr/bin

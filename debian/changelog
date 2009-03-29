@@ -3,6 +3,8 @@ alsa-utils (1.0.19-2) UNRELEASED; urgency=low
   [ Elimar Riesebieter ]
   * Rename /etc/modprobe.d/sound to /etc/modprobe.d/sound.conf if exist.
     (closes: #521695)
+  * Don't install /etc/alsa/modprobe-post-install.d/alsa-utils anymore.
+    (closes: #521705)
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 29 Mar 2009 16:37:34 +0200
 
