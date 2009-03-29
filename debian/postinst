@@ -9,7 +9,9 @@ case "$1" in
 	[ ! -z "$2" ] || [ -e "$L" ] || [ -L "$L" ] || ln -s ../alsa-utils.rules "$L"
 	# Rename /etc/modprobe.d/sound
 	S="/etc/modprobe.d/sound"
-	[ -f "$S" ] || mv "$S" "$S.conf"
+	if [ -f "$S" ]
+	  then mv "$S" "$S.conf"
+	fi
 	;;
   abort-upgrade|abort-remove|abort-deconfigure)
 	# Nothing to do because we didn't take any action in the prerm
