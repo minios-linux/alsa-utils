@@ -7,6 +7,9 @@ case "$1" in
 	# Set up udev rules symlink
 	L="/etc/udev/rules.d/z60_alsa-utils.rules"
 	[ ! -z "$2" ] || [ -e "$L" ] || [ -L "$L" ] || ln -s ../alsa-utils.rules "$L"
+	# Rename /etc/modprobe.d/sound
+	S="/etc/modprobe.d/sound"
+	[ -f "$S" ] || mv "$S" "$S.conf"
 	;;
   abort-upgrade|abort-remove|abort-deconfigure)
 	# Nothing to do because we didn't take any action in the prerm

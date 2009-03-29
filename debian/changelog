@@ -1,3 +1,10 @@
+alsa-utils (1.0.19-2) UNRELEASED; urgency=low
+
+  [ Elimar Riesebieter ]
+  * Rename /etc/modprobe.d/sound to /etc/modprobe.d/sound.conf if exist.
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 29 Mar 2009 16:37:34 +0200
+
 alsa-utils (1.0.19-1) unstable; urgency=low
 
   * New upstream release (closes: #509176, #485661)
