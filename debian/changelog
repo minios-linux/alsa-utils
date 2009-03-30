@@ -6,7 +6,10 @@ alsa-utils (1.0.19-2) unstable; urgency=low
   * Don't install /etc/alsa/modprobe-post-install.d/alsa-utils anymore.
     (closes: #521705)
 
- -- Jordi Mallach <jordi@debian.org>  Mon, 30 Mar 2009 01:38:34 +0200
+  [ Jordi Mallach ]
+  * Add aseqnet_manpage_errors.patch, to remove an unknown "LO" section.
+
+ -- Jordi Mallach <jordi@debian.org>  Mon, 30 Mar 2009 02:13:50 +0200
 
 alsa-utils (1.0.19-1) unstable; urgency=low
 

@@ -1,3 +1,4 @@
+aseqnet_manpage_errors.patch
 move_asound_state_to_var.patch
 #alsaconf_safe_tmp.patch
 #debian_alsaconf_paths.patch
