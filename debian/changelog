@@ -1,3 +1,15 @@
+alsa-utils (1.0.19-3) UNRELEASED; urgency=low
+
+  [ Elimar Riesebieter ]
+  * Delete /etc/alsa/modprobe-post-install.d/alsa-utils.
+    - Install udev config to /lib/udev/rules.d/80-alsa.rules
+    - Remove obsolete /etc/udev/alsa-utils.rules and the appropriate link in
+      /etc/udev/rules.d.
+    - Thanks for the hints Marco d'Itri. (closes: #521705)
+  * Bumped standard version to 3.8.1. No changes.
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Tue, 31 Mar 2009 19:27:59 +0200
+
 alsa-utils (1.0.19-2) unstable; urgency=low
 
   [ Elimar Riesebieter ]

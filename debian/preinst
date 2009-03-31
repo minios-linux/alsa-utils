@@ -14,6 +14,13 @@ case "$1" in
 	done
 	# Delete obsolete alsa-base dev.d script
 	rm -fv /etc/alsa/dev.d/alsa-base
+	# Delete obsolete modprobe dir
+	rm -rfv /etc/alsa/modprobe-post-install.d
+	# Remove udev rules symlink and alsa-utils.rules since it is stored as
+	# /lib/udev/rules.d/80-alsa.rules
+	L="/etc/udev/rules.d/z60_alsa-utils.rules"
+	[ -L "$L" ] && rm -f "$L"
+	rm -f /etc/udev/alsa-utils.rules
 	;;
   abort-upgrade)
 	# Nothing to do

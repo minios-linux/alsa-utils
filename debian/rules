@@ -70,7 +70,7 @@ binary-arch: build install
 	#install $(INSTALL_UAG) -m755 debian/asoundconf \
 	#	debian/alsa-utils/usr/bin
 	install $(INSTALL_UAG) -m644 debian/udev.rules \
-		debian/alsa-utils/etc/udev/alsa-utils.rules
+		debian/alsa-utils/lib/udev/rules.d/80-alsa.rules
 	install $(INSTALL_UAG) -m755 debian/udev.script \
 		debian/alsa-utils/lib/udev/alsa-utils
 	dh_link

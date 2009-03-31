@@ -4,9 +4,6 @@ set -e
 
 case "$1" in
   configure)
-	# Set up udev rules symlink
-	L="/etc/udev/rules.d/z60_alsa-utils.rules"
-	[ ! -z "$2" ] || [ -e "$L" ] || [ -L "$L" ] || ln -s ../alsa-utils.rules "$L"
 	# Rename /etc/modprobe.d/sound
 	S="/etc/modprobe.d/sound"
 	if [ -f "$S" ]
