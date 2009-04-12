@@ -65,10 +65,6 @@ binary-arch: build install
 	dh_testdir
 	dh_testroot
 	dh_installdirs
-	#install $(INSTALL_UAG) -m755 debian/modprobe-post-install-part \
-	#	debian/alsa-utils/etc/alsa/modprobe-post-install.d/alsa-utils
-	#install $(INSTALL_UAG) -m755 debian/asoundconf \
-	#	debian/alsa-utils/usr/bin
 	install $(INSTALL_UAG) -m644 debian/udev.rules \
 		debian/alsa-utils/lib/udev/rules.d/80-alsa.rules
 	install $(INSTALL_UAG) -m755 debian/udev.script \

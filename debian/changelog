@@ -7,6 +7,9 @@ alsa-utils (1.0.19-3) UNRELEASED; urgency=low
       /etc/udev/rules.d.
     - Thanks for the hints Marco d'Itri. (closes: #521705)
   * Bumped standard version to 3.8.1. No changes.
+  * Updated README.Debian. Removed the paragraph about non-udev systems.
+  * Cleaned rules. Removed modprobe-post-install stuff.
+  * Removed asoundconf and modprobe-post-install-part from debian dir.
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Tue, 31 Mar 2009 19:27:59 +0200
 
