@@ -16,10 +16,6 @@ case "$1" in
 	rm -fv /etc/alsa/dev.d/alsa-base
 	# Delete obsolete modprobe dir
 	rm -rfv /etc/alsa/modprobe-post-install.d
-	# Remove old alsaconf stuff
-	rm -fv /usr/sbin/alsaconf
-	rm -fv /usr/share/man/man8/alsaconf*
-	rm -fv /usr/share/locale/*/LC_MESSAGES/alsaconf*
 	# Remove udev rules symlink and alsa-utils.rules since it is stored as
 	# /lib/udev/rules.d/80-alsa.rules
 	L="/etc/udev/rules.d/z60_alsa-utils.rules"
