@@ -11,7 +11,15 @@ alsa-utils (1.0.19-3) UNRELEASED; urgency=low
   * Cleaned rules. Removed modprobe-post-install stuff.
   * Removed asoundconf and modprobe-post-install-part from debian dir.
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Tue, 31 Mar 2009 19:27:59 +0200
+  [ Jordi Mallach ]
+  * Properly handle the removal of conffiles, also for changes in
+    recent uploads.
+    - steal code from udev's preinst to create rm_conffile() & mv_conffile().
+    - remove modprobe-postinstall files.
+    - move the modprobe.d files to the new .conf suffix.
+  * Don't use rm -v, no need to be verbose. 
+
+ -- Jordi Mallach <jordi@debian.org>  Sun, 26 Apr 2009 16:49:42 +0200
 
 alsa-utils (1.0.19-2) unstable; urgency=low
 
