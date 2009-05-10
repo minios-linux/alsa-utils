@@ -1,3 +1,35 @@
+Changelog between 1.0.19 and 1.0.20 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.19_v1.0.20)
+(Reformated as ASCII text)
+********************************************
+
+* alsa-utils
+  +  Core
+    -Fix build with partially-installed alsa-lib
+    -aplay/arecord: fix underrun/overrun time calculation for monotonic clock
+    -Release v1.0.20
+  +  ALSA Control (alsactl)
+    -Use ANSI C functions
+    -alsactl: init - modify default rule to better support some HDA codecs
+    -Fix misc compile warnings in alsactl
+    -alsactl - Add missing -I option
+    -alsactl/init: Fix CTL{value} assigning - make it relevant to documentation
+    -alsactl: init rules - fix HDA Conexact codec PCM initialization
+    -alsactl: fix sysfsroot path and parser extensions
+    -alsactl: changes in initialization files
+    -alsactl: add ca0106 initialization file
+    -alsactl: ca0106 initialization files - wrong exit
+  +  Speaker Test
+    -speaker-test.c - add readability comments to speaker channels
+  +  alsaconf
+    -alsaconf - prefer /etc/modprobe.d/sound/50-sound.conf
+  +  alsamixer
+    -ALSA: Added vi-like key bindings to alsamixer.
+  +  aplay/arecord
+    -aplay/arecord: fix underrun/overrun time calculation for monotonic clock
+    -aplay/arecord: remove debug printfs introduced by previous patch
+    -aplay/arecord: improve suspicious buffer detection and add --test-coef parameter
+
 Changelog between 1.0.18 and 1.0.19 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.18_v1.0.19)
 (Reformated as ASCII text)
