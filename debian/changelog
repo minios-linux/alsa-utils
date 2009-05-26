@@ -1,4 +1,4 @@
-alsa-utils (1.0.20-1) UNRELEASED; urgency=low
+alsa-utils (1.0.20-1) unstable; urgency=low
 
   * New upstream release
 
@@ -21,7 +21,7 @@ alsa-utils (1.0.20-1) UNRELEASED; urgency=low
     - move the modprobe.d files to the new .conf suffix.
   * Don't use rm -v, no need to be verbose.
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 10 May 2009 15:05:51 +0200
+ -- Jordi Mallach <jordi@iti.upv.es>  Tue, 25 May 2009 21:25:58 +0200
 
 alsa-utils (1.0.19-2) unstable; urgency=low
 
