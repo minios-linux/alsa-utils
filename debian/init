@@ -221,7 +221,6 @@ sanify_levels()
 		sanify_levels_on_card "$1" || TTSDML_RETURNSTATUS=1
 		;;
 	esac
-	mute_and_zero_levels_on_card "pcsp"
 	return $TTSDML_RETURNSTATUS
 }
 
