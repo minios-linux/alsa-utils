@@ -1,12 +1,14 @@
 alsa-utils (1.0.20-2) UNRELEASED; urgency=low
 
-   [ Elimar Riesebieter ]
-   * Added avr32 to supported archs.
-   * Removed mute_and_zero_levels_on_card "pcsp" in init file.
-     (closes: #533008, #523291)
+  [ Elimar Riesebieter ]
+  * Added avr32 to supported archs.
+  * Removed mute_and_zero_levels_on_card "pcsp" in init file.
+    (closes: #533008, #523291)
+  * Initscript needs to depend on udev at Required-Start. Thanks Raphael
+    Geissert for the hint (closes: #534525).
   * Bumped Standards-Version to 3.8.2. No changes.
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Fri, 19 Jun 2009 21:43:41 +0200
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Thu, 25 Jun 2009 19:58:16 +0200
 
 alsa-utils (1.0.20-1) unstable; urgency=low
 

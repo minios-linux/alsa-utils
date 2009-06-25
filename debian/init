@@ -4,7 +4,7 @@
 #
 ### BEGIN INIT INFO
 # Provides:          alsa-utils
-# Required-Start:    $remote_fs
+# Required-Start:    $remote_fs udev
 # Required-Stop:     $remote_fs
 # Default-Start:     S
 # Default-Stop:      0 6
