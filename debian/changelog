@@ -1,4 +1,4 @@
-alsa-utils (1.0.20-2) UNRELEASED; urgency=low
+alsa-utils (1.0.20-2) unstable; urgency=low
 
   [ Elimar Riesebieter ]
   * Added avr32 to supported archs.
@@ -8,7 +8,7 @@ alsa-utils (1.0.20-2) UNRELEASED; urgency=low
     Geissert for the hint (closes: #534525).
   * Bumped Standards-Version to 3.8.2. No changes.
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Thu, 25 Jun 2009 19:58:16 +0200
+ -- Jordi Mallach <jordi@debian.org>  Thu, 02 Jul 2009 16:24:02 +0200
 
 alsa-utils (1.0.20-1) unstable; urgency=low
 
