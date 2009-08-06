@@ -1,3 +1,10 @@
+alsa-utils (1.0.20-3) unstable; urgency=low
+
+  [ Elimar Riesebieter ]
+  * Added udev to Depends: (closes: #539983).
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Thu, 06 Aug 2009 19:14:12 +0200
+
 alsa-utils (1.0.20-2) unstable; urgency=low
 
   [ Elimar Riesebieter ]
