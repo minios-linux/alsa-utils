@@ -5,7 +5,7 @@ Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>
 Uploaders: Jordi Mallach <jordi@debian.org>, Elimar Riesebieter <riesebie@lxtec.de>, Martin Pitt <mpitt@debian.org>
 Build-Depends: debhelper (>=7), libncurses5-dev, autotools-dev, quilt (>= 0.40),
  libasound2-dev (>= 1.0.18), xmlto
-Standards-Version: 3.8.2
+Standards-Version: 3.8.3
 Homepage: http://www.alsa-project.org/
 Vcs-Svn: svn://svn.debian.org/pkg-alsa/trunk/alsa-utils
 Vcs-Browser: http://svn.debian.org/wsvn/pkg-alsa/trunk/alsa-utils/

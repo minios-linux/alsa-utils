@@ -3,7 +3,7 @@ alsa-utils (1.0.19-1) unstable; urgency=low
   This upload removes alsaconf and asoundconf, two scripts which
   could be used to modify certain ALSA parametres, as they caused
   more problems than provided solutions, were outdated and generally
-  unuseful.
+  useless.
 
   alsaconf was upstream's way to detect sound cards and generate
   system-wide ALSA configurations. However, this should have been
