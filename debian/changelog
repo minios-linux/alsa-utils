@@ -6,7 +6,7 @@ alsa-utils (1.0.20-3) unstable; urgency=low
   * Added README.source.
   * s/unuseful/useless in NEWS.
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Thu, 27 Aug 2009 20:21:58 +0200
+ -- Jordi Mallach <jordi@debian.org>  Fri, 28 Aug 2009 14:00:46 +0200
 
 alsa-utils (1.0.20-2) unstable; urgency=low
 
