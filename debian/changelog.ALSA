@@ -1,3 +1,35 @@
+Changelog between 1.0.20 and 1.0.21 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.20_v1.0.21)
+(Reformated as ASCII text)
+********************************************
+
+* alsa-utils
+  +  Core
+          Release v1.0.21
+          alsamixer: show channel names for multichannel control
+  +  /include/Makefile.am
+          alsamixer: show channel names for multichannel control
+  +  ALSA Control (alsactl)
+          alsactl init rules: fix Lenovo T61 initialization (Speaker Playback Switch
+          alsactl: init - fix default configuration for ENS137
+          alsactl: fixed Headphone Playback Volume setting in default rule
+  +  Speaker Test
+          speaker-test: only check byte order onc
+          speaker-test: move existing endian macros up in the fil
+          Remove dead/commented out cod
+          Allow frequencies down to 30 H
+          speaker-test: allow frequency to be floating poin
+  +  alsamixer
+          alsamixer: fix display of inactive volume ba
+          alsamixer: rename attr to c
+          alsamixer - Tricolorize volume bar
+          alsamixer: update man pag
+          alsamixer: fix text box clipping with multi-column character
+          alsamixer - Fix uninitialized variable warnin
+          alsamixer: show channel names for multichannel control
+  +  aplaymidi/arecordmidi
+          aplaymidi: reduce bandwidth for big SysEx message
+
 Changelog between 1.0.19 and 1.0.20 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.19_v1.0.20)
 (Reformated as ASCII text)
