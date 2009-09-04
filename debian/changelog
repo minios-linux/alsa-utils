@@ -1,3 +1,17 @@
+alsa-utils (1.0.21-1) unstable; urgency=low
+
+  * New upstream release
+   + mention help key in alsamixer (closes: #544495)
+
+  [ Elimar Riesebieter ]
+  * /usr/share/alsa/init/default:52: missing closing brace for format. Fixed by
+    a patch. Should be merged upstream net version.
+    (closes: #523091, #527074, #540254, #544607)
+  * alsamixer/README isn't present anymore, so doesn't need to install.
+  * Bumped BuildDepends to libasound2-dev (>= 1.0.21).
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Fri, 04 Sep 2009 21:34:03 +0200
+
 alsa-utils (1.0.20-3) unstable; urgency=low
 
   [ Elimar Riesebieter ]

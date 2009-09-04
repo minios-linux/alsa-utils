@@ -1,11 +1,11 @@
 # move_asound_state_to_var.patch by David B. Harris
 #
 # Move asound.state location to /var/lib/alsa/
-Index: alsa-utils-1.0.18/alsaconf/alsaconf.in
+Index: alsa-utils-1.0.21/alsaconf/alsaconf.in
 ===================================================================
---- alsa-utils-1.0.18.orig/alsaconf/alsaconf.in	2008-10-29 13:42:11.000000000 +0100
-+++ alsa-utils-1.0.18/alsaconf/alsaconf.in	2008-11-02 20:59:25.000000000 +0100
-@@ -938,8 +938,8 @@
+--- alsa-utils-1.0.21.orig/alsaconf/alsaconf.in	2009-08-31 17:13:36.000000000 +0200
++++ alsa-utils-1.0.21/alsaconf/alsaconf.in	2009-09-04 22:19:32.000000000 +0200
+@@ -956,8 +956,8 @@
  	  aplay -N $TESTSOUND
        fi
      fi
@@ -16,10 +16,10 @@ Index: alsa-utils-1.0.18/alsaconf/alsaconf.in
  	$sbindir/alsactl store
      fi
      clear
-Index: alsa-utils-1.0.18/alsactl/alsactl.1
+Index: alsa-utils-1.0.21/alsactl/alsactl.1
 ===================================================================
---- alsa-utils-1.0.18.orig/alsactl/alsactl.1	2008-10-29 13:42:11.000000000 +0100
-+++ alsa-utils-1.0.18/alsactl/alsactl.1	2008-11-02 20:59:25.000000000 +0100
+--- alsa-utils-1.0.21.orig/alsactl/alsactl.1	2009-08-31 17:13:36.000000000 +0200
++++ alsa-utils-1.0.21/alsactl/alsactl.1	2009-09-04 22:19:32.000000000 +0200
 @@ -43,7 +43,7 @@
  
  .TP
@@ -29,7 +29,7 @@ Index: alsa-utils-1.0.18/alsactl/alsactl.1
  
  .TP
  \fI\-F, \-\-force\fP
-@@ -81,7 +81,7 @@
+@@ -90,7 +90,7 @@
  is used.
  
  .SH FILES
@@ -38,10 +38,10 @@ Index: alsa-utils-1.0.18/alsactl/alsactl.1
  \fB\-f\fP flag) is used to store current settings for your
  soundcards. The settings include all the usual soundcard mixer
  settings.  More importantly, alsactl is
-Index: alsa-utils-1.0.18/alsactl/alsactl.c
+Index: alsa-utils-1.0.21/alsactl/alsactl.c
 ===================================================================
---- alsa-utils-1.0.18.orig/alsactl/alsactl.c	2008-10-29 13:42:11.000000000 +0100
-+++ alsa-utils-1.0.18/alsactl/alsactl.c	2008-11-02 20:59:25.000000000 +0100
+--- alsa-utils-1.0.21.orig/alsactl/alsactl.c	2009-08-31 17:13:36.000000000 +0200
++++ alsa-utils-1.0.21/alsactl/alsactl.c	2009-09-04 22:19:32.000000000 +0200
 @@ -30,7 +30,7 @@
  #include <alsa/asoundlib.h>
  #include "alsactl.h"

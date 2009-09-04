@@ -75,8 +75,6 @@ binary-arch: build install
 	dh_installman
 	cp debian/PATCHES.Debian \
 		debian/alsa-utils/usr/share/doc/alsa-utils/
-	cp alsamixer/README \
-		debian/alsa-utils/usr/share/doc/alsa-utils/README.alsamixer
 	dh_installchangelogs debian/changelog.ALSA
 	dh_installmenu
 	dh_strip
