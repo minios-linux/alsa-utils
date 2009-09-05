@@ -9,7 +9,8 @@ alsa-utils (1.0.21-1) unstable; urgency=low
     (closes: #523091, #527074, #540254, #544607)
   * alsamixer/README isn't present anymore, so doesn't need to install.
   * Bumped BuildDepends to libasound2-dev (>= 1.0.21).
-  * Substitute libncurses5-dev with libncursesw5-dev (closes: #445802)
+  * BuildDepends: substitute libncurses5-dev with libncursesw5-dev
+    (closes: #445802)
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Fri, 04 Sep 2009 21:34:03 +0200
 
