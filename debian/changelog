@@ -11,7 +11,7 @@ alsa-utils (1.0.21-1) unstable; urgency=low
   * Build-Depends: replace libncurses5-dev with libncursesw5-dev.
     (closes: #445802)
 
- -- Jordi Mallach <jordi@debian.org>  Sun, 06 Sep 2009 19:27:13 +0200
+ -- Jordi Mallach <jordi@debian.org>  Thu, 17 Sep 2009 18:47:21 +0200
 
 alsa-utils (1.0.20-3) unstable; urgency=low
 
