@@ -8,6 +8,9 @@ alsa-utils (1.0.21-2) UNRELEASED; urgency=low
   [ Elimar Riesebieter ]
   * Revised short description. (closes: 556728)
 
+  [ Daniel T Chen ]
+  * Add fix_misspelling_speaker-test_man_page.patch from Ubuntu.
+
  -- Jordi Mallach <jordi@debian.org>  Thu, 29 Oct 2009 18:32:53 +0100
 
 alsa-utils (1.0.21-1) unstable; urgency=low
