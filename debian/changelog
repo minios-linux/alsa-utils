@@ -1,4 +1,4 @@
-alsa-utils (1.0.21-2) UNRELEASED; urgency=low
+alsa-utils (1.0.22-1) UNRELEASED; urgency=low
 
   [ Jordi Mallach ]
   * Add spelling_fixes.patch to fix a pair of spelling fixes in aseqnet
@@ -6,7 +6,10 @@ alsa-utils (1.0.21-2) UNRELEASED; urgency=low
   * Add an override for a non-spelling error (ressize).
 
   [ Elimar Riesebieter ]
-  * Revised short description. (closes: 556728)
+  * Revised short description. (closes: #556728)
+  * aumix and alsactl state compatible now Commented line #352 in init script.
+    Thanks S. Secerovic (closes: #556086)
+  * Switched to source version 3.0
 
   [ Daniel T Chen ]
   * Add fix_misspelling_speaker-test_man_page.patch from Ubuntu.

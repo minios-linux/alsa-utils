@@ -1,6 +1,6 @@
 #!/usr/bin/make -f
 
-include /usr/share/quilt/quilt.make
+#include /usr/share/quilt/quilt.make
 
 CFLAGS = -Wall -g
 
@@ -17,7 +17,7 @@ else
 	CFLAGS += -O2
 endif
 
-clean: unpatch
+clean:
 	dh_testdir
 	dh_clean
 	[ ! -f Makefile ] || $(MAKE) distclean
@@ -27,7 +27,7 @@ clean: unpatch
 	-rm -f config.sub config.guess
 	-rm -f aplay/arecord
 
-configure: debian/stamp-patched configure-stamp
+configure: configure-stamp
 configure-stamp:
 	dh_testdir
 	-rm -f config.sub config.guess
@@ -88,4 +88,4 @@ binary-arch: build install
 	dh_builddeb
 
 binary:	binary-indep binary-arch
-.PHONY: build clean binary binary-arch binary-indep install configure patch
+.PHONY: build clean binary binary-arch binary-indep install configure

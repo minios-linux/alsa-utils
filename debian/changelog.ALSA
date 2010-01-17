@@ -1,3 +1,25 @@
+Changelog between 1.0.21 and 1.0.22 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.21_v1.0.22)
+(Reformated as ASCII text)
++++++++++++++++++++++++++++++++++++++++++++
+
+* alsa-utils
+  +  Core
+          Release v1.0.22
+  +  ALSA Control (alsactl)
+          alsactl: fix error path code in init_parse.c
+          alsactl: init - default - initialize also "Digital Input Source"
+          alsactl init: Add CTL{do_search} and CTL{do_count} parsers
+          alsactl init: use empty GOTOs in init/default file to increase readability
+          alsactl: introduce CTL{write} to match directly written CTL values
+          alsactl - Initialize Speaker volume to 0dB when Master is present
+          alsactl init: Fix typo "(" -> "{" in Headphone default rule
+  +  Speaker Test
+          speaker-test: not all sample formats are supported - show only supported ones
+          speaker-test: add -d (--debug) option to show PCM parameters
+  +  aplay/arecord
+          arecord: fix wrong chunk_size initialization when verbose and mmap flags are set
+          aplay - Show available formats
 Changelog between 1.0.20 and 1.0.21 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.20_v1.0.21)
 (Reformated as ASCII text)

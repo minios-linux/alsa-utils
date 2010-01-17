@@ -7,7 +7,7 @@
 # Required-Start:    $remote_fs udev
 # Required-Stop:     $remote_fs
 # Default-Start:     S
-# Default-Stop:      0 6
+# Default-Stop:      0 1 6
 # Short-Description: Restore and store ALSA driver settings
 # Description:       This script stores and restores mixer levels on
 #                    shutdown and bootup.On sysv-rc systems: to
@@ -349,7 +349,7 @@ case "$1" in
 	esac
 	card_OK "$TARGET_CARD" || log_action_end_msg_and_exit "$( [ ! "$2" ] ; echo $? ; )" "none loaded"
 	store_levels "$TARGET_CARD" || EXITSTATUS=1
-	mute_and_zero_levels "$TARGET_CARD" || EXITSTATUS=1
+	#mute_and_zero_levels "$TARGET_CARD" || EXITSTATUS=1
 	log_action_end_msg_and_exit "$EXITSTATUS"
 	;;
   restart|force-reload)
