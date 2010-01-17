@@ -1,5 +1,7 @@
 alsa-utils (1.0.22-1) UNRELEASED; urgency=low
 
+  * New upstream version
+
   [ Jordi Mallach ]
   * Add spelling_fixes.patch to fix a pair of spelling fixes in aseqnet
     and aplay.
