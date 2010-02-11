@@ -1,6 +1,6 @@
-alsa-utils (1.0.22-1) UNRELEASED; urgency=low
+alsa-utils (1.0.22-1) unstable; urgency=low
 
-  * New upstream version
+  * New upstream version.
 
   [ Jordi Mallach ]
   * Add spelling_fixes.patch to fix a pair of spelling fixes in aseqnet
@@ -11,12 +11,12 @@ alsa-utils (1.0.22-1) UNRELEASED; urgency=low
   * Revised short description. (closes: #556728)
   * aumix and alsactl state compatible now Commented line #352 in init script.
     Thanks S. Secerovic (closes: #556086)
-  * Switched to source version 3.0
+  * Switched to source version 3.0.
 
   [ Daniel T Chen ]
   * Add fix_misspelling_speaker-test_man_page.patch from Ubuntu.
 
- -- Jordi Mallach <jordi@debian.org>  Thu, 29 Oct 2009 18:32:53 +0100
+ -- Jordi Mallach <jordi@debian.org>  Thu, 11 Feb 2010 21:29:12 +0100
 
 alsa-utils (1.0.21-1) unstable; urgency=low
 
