@@ -1,5 +1,12 @@
-alsa-utils (1.0.22-2) UNRELEASED; urgency=low
+alsa-utils (1.0.23-1) UNRELEASED; urgency=low
 
+  * New upstream release.
+
+  [ Elimar Riesebieter]
+  * Add powerpcspe to the list of supported architectures. Hint by Sebastian
+    Andrzej Siewior.· (closes: #583617)
+
+  [ Jordi Mallach ]
   * Bump Standards-Version to 3.8.4, no changes required.
   * Add sparc64 to the list of supported architectures.
 
