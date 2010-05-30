@@ -1,3 +1,6 @@
+From: Elimar Riesebieter <riesebie@lxtec.de>
+Subject: Fix typo in speaker-test manpage
+
 Index: alsa-utils-1.0.18/speaker-test/speaker-test.1
 ===================================================================
 --- alsa-utils-1.0.18.orig/speaker-test/speaker-test.1	2009-02-01 16:56:12.000000000 -0500

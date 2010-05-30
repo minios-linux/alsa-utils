@@ -1,3 +1,34 @@
+Changelog between 1.0.22 and 1.0.23 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.22_v1.0.23)
+(Reformated as ASCII text)
++++++++++++++++++++++++++++++++++++++++++++
+
+* alsa-utils
+  +  Core
+          Release v1.0.23
+  +  ALSA Control (alsactl)
+          alsactl: update debug prints in state.c
+          alsactl: add more debug prints to state.c
+          alsactl: improve -d to get warnings and store exitcode to runstate file
+          alsactl: Fix return code
+  +  ALSA RawMidi Utility (amidi)
+          amidi: fix port listing
+  +  Speaker Test
+          speaker-test: add fflush(stdout) to write_loop
+  +  aconnect
+          aconnect -x: Do not update index after removal of connection.
+  +  alsamixer
+          alsamixer: handle out-of-range volume values
+          alsamixer: fix division by zero
+  +  amixer
+          amixer: add support for TLV dB minmax types
+          amixer: fix display of unreadable control elements
+  +  aplay/arecord
+          aplay -- update the man file
+          aplay -- add features for audio surveilance
+          aplay - add option --process-id-file
+          aplay: Dump PCM state on xrun when verbose mode is active
+
 Changelog between 1.0.21 and 1.0.22 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.21_v1.0.22)
 (Reformated as ASCII text)

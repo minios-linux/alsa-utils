@@ -1,6 +1,7 @@
-# move_asound_state_to_var.patch by David B. Harris
-#
-# Move asound.state location to /var/lib/alsa/
+From: David B. Harris <david@eelf.ddts.net>
+Subject: Move asound.state location to /var/lib/alsa/
+
+
 Index: alsa-utils-1.0.21/alsaconf/alsaconf.in
 ===================================================================
 --- alsa-utils-1.0.21.orig/alsaconf/alsaconf.in	2009-08-31 17:13:36.000000000 +0200

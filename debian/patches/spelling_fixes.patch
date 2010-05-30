@@ -1,3 +1,5 @@
+From: Elimar Riesebieter <riesebie@lxtec.de>
+Subject: Fix typos in aplay.c and aseqnet.c
 diff --git a/aplay/aplay.c b/aplay/aplay.c
 index c7c82a1..e2122dd 100644
 --- a/aplay/aplay.c

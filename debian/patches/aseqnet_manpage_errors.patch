@@ -1,7 +1,6 @@
-# Author: Jordi Mallach
-# Contact: jordi@debian.org
-# Description: Remove an unknown "LO" section from the manpage to avoid
-#              man errors.
+From: Jordi Mallach <jordi@debian.org>
+Description: Remove an unknown "LO" section from the manpage to avoid
+             man errors.
 Index: alsa-utils-1.0.21/seq/aseqnet/aseqnet.1
 ===================================================================
 --- alsa-utils-1.0.21.orig/seq/aseqnet/aseqnet.1	2009-08-31 17:13:36.000000000 +0200
