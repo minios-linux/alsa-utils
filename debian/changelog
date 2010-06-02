@@ -2,7 +2,7 @@ alsa-utils (1.0.23-1) unstable; urgency=low
 
   * New upstream release.
 
-  [ Elimar Riesebieter]
+  [ Elimar Riesebieter ]
   * Add powerpcspe to the list of supported architectures. Hint by Sebastian
     Andrzej Siewior. (closes: #583617)
   * Introduced DEP-3 patch headers.
@@ -10,8 +10,10 @@ alsa-utils (1.0.23-1) unstable; urgency=low
   [ Jordi Mallach ]
   * Bump Standards-Version to 3.8.4, no changes required.
   * Add sparc64 to the list of supported architectures.
+  * Remove lpia from the list of supported architectures, as it's not used
+    by Ubuntu anymore.
 
- -- Jordi Mallach <jordi@debian.org>  Thu, 11 Feb 2010 21:45:36 +0100
+ -- Jordi Mallach <jordi@debian.org>  Wed, 02 Jun 2010 20:42:43 +0200
 
 alsa-utils (1.0.22-1) unstable; urgency=low
 
