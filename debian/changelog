@@ -1,9 +1,13 @@
 alsa-utils (1.0.23-2) unstable; urgency=low
 
+  [ Elimar Riesebieter ]
   * Let dh_installinit install the LSB defaults. Thanks Sven Joachim for the
     hint. (closes: #584311)
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Thu, 03 Jun 2010 14:41:17 +0200
+  [ Jordi Mallach ]
+  * Add a trailing newline to debian/NEWS to placate lintian.
+
+ -- Jordi Mallach <jordi@debian.org>  Thu, 03 Jun 2010 16:27:52 +0200
 
 alsa-utils (1.0.23-1) unstable; urgency=low
 

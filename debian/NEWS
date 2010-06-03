@@ -19,3 +19,4 @@ alsa-utils (1.0.19-1) unstable; urgency=low
   sound devices and sinks.
 
  -- Jordi Mallach <jordi@debian.org>  Sat, 28 Mar 2009 12:53:02 +0100
+
