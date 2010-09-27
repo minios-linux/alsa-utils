@@ -138,7 +138,6 @@ sanify_levels_on_card()
 {
 	CARDOPT="-c $1"
 
-	unmute_and_set_level "Front" "80%"
 	unmute_and_set_level "Master" "80%"
 	unmute_and_set_level "Master Mono" "80%"   # See Bug#406047
 	unmute_and_set_level "Master Digital" "80%"   # E.g., cs4237B
@@ -203,6 +202,9 @@ sanify_levels_on_card()
 
 	# HDA-Intel w/ "Digital" capture mixer (See Ubuntu #193823)
 	unmute_and_set_level "Digital" "80%"
+
+	# On MacBookPro5,3 and later models (See Bug#597791)
+	unmute_and_set_level "Front Speaker" "80%"
 
 	return 0
 }
