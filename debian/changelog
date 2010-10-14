@@ -1,9 +1,9 @@
-alsa-utils (1.0.23-3) UNRELEASED; urgency=low
+alsa-utils (1.0.23-3) unstable; urgency=low
 
   [ Elimar Riesebieter ]
   * unmute_and_set_level "Front Speaker" "80%" for MacBookPro. (closes: #597791)
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Thu, 23 Sep 2010 18:59:41 +0200
+ -- Jordi Mallach <jordi@debian.org>  Thu, 14 Oct 2010 20:15:43 +0200
 
 alsa-utils (1.0.23-2) unstable; urgency=low
 
