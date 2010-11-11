@@ -3,8 +3,9 @@ alsa-utils (1.0.23-4) NOT Released; urgency=low
   [ Elimar Riesebieter ]
   * Updatet the alsa-utils init script to use POSIX[1] command substitution $()
     in place of backtics (``). Thanks Jari Aalto. (closes: #602020)
+  * unmute_and_set_level "LFE" "80%" for MocBook5,2 (closes: #602973)
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Mon, 01 Nov 2010 00:38:42 +0100
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Thu, 11 Nov 2010 19:40:42 +0100
 
 alsa-utils (1.0.23-3) unstable; urgency=low
 

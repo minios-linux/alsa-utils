@@ -205,6 +205,8 @@ sanify_levels_on_card()
 
 	# On MacBookPro5,3 and later models (See Bug#597791)
 	unmute_and_set_level "Front Speaker" "80%"
+	# On MacBook5,2 models (See Bug#602973)
+	unmute_and_set_level "LFE" "80%"
 
 	return 0
 }
