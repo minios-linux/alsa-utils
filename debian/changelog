@@ -4,6 +4,8 @@ alsa-utils (1.0.23-4) NOT Released; urgency=low
   * Updatet the alsa-utils init script to use POSIX[1] command substitution $()
     in place of backtics (``). Thanks Jari Aalto. (closes: #602020)
   * unmute_and_set_level "LFE" "80%" for MocBook5,2 (closes: #602973)
+  * unmute_and_set_level "Speaker" "80%" for Intel 82801H. Thanks to Attila
+    Hammer for testing. (closes: #603550)
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Thu, 11 Nov 2010 19:40:42 +0100
 

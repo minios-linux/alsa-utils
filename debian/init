@@ -208,6 +208,9 @@ sanify_levels_on_card()
 	# On MacBook5,2 models (See Bug#602973)
 	unmute_and_set_level "LFE" "80%"
 
+	# On Intel 82801H (See Bug#603550)
+	unmute_and_set_level "Speaker" "80%"
+
 	return 0
 }
 
