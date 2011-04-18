@@ -6,7 +6,7 @@ alsa-utils (1.0.23-4) unstable; urgency=low
   * unmute_and_set_level "LFE" "80%" for MacBook5,2 (closes: #602973)
   * unmute_and_set_level "Speaker" "80%" for Intel 82801H. Thanks to Attila
     Hammer for testing. (closes: #603550)
-  * Added armhf to the supported archs. (closes: #604650)
+  * Added armhf to the supported archs. (closes: #604650, #623183)
   * Bumped Standards-Version to 3.9.1. No changes
 
  -- Jordi Mallach <jordi@debian.org>  Mon, 18 Apr 2011 19:55:33 +0200
