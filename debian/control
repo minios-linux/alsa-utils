@@ -30,3 +30,13 @@ Description: Utilities for configuring and using ALSA
   o aconnect, aseqnet, aseqdump: command line MIDI sequencer control
  .
  ALSA is the Advanced Linux Sound Architecture.
+
+Package: alsa-utils-udeb
+Architecture: linux-any
+Provides: audio-mixer
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Package-Type: udeb
+Description: Utilities for configuring and using ALSA
+ Included tools: amixer and alsactl.
+ .
+ ALSA is the Advanced Linux Sound Architecture.
