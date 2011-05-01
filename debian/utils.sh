@@ -85,6 +85,7 @@ sanify_levels_on_card()
 
 	# Required for HDA Intel (hda-intel):
 	unmute_and_set_level "Front" "80%"
+	unmute_and_set_level "Master Front" "80%"
 
 	# Required for SB Live 7.1/24-bit (ca0106):
 	unmute_and_set_level "Analog Front" "80%"
