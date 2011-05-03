@@ -1,4 +1,4 @@
-alsa-utils (1.0.23-5) UNRELEASED; urgency=low
+alsa-utils (1.0.23-5) unstable; urgency=low
 
   [ Jordi Mallach ]
   * Switch to architecture wildcard 'linux-any'.
@@ -14,7 +14,7 @@ alsa-utils (1.0.23-5) UNRELEASED; urgency=low
   * Remove obsolete conflicts.
   * Bump Standards-Version to 3.9.2 (no further changes). 
 
- -- Jordi Mallach <jordi@debian.org>  Tue, 03 May 2011 13:52:41 +0200
+ -- Jordi Mallach <jordi@debian.org>  Tue, 03 May 2011 13:58:35 +0200
 
 alsa-utils (1.0.23-4) unstable; urgency=low
 
