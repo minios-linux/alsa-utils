@@ -9,7 +9,12 @@ alsa-utils (1.0.23-5) UNRELEASED; urgency=low
   * unmute_and_set_level "Master Front" "80%". Thanks Samuel Thibault. 
     (closes: #617347)
 
- -- Jordi Mallach <jordi@debian.org>  Mon, 18 Apr 2011 20:04:15 +0200
+  [ Jordi Mallach ]
+  * Add Section: debian-installer to new udeb.
+  * Remove obsolete conflicts.
+  * Bump Standards-Version to 3.9.2 (no further changes). 
+
+ -- Jordi Mallach <jordi@debian.org>  Tue, 03 May 2011 13:52:41 +0200
 
 alsa-utils (1.0.23-4) unstable; urgency=low
 
