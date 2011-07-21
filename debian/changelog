@@ -12,7 +12,7 @@ alsa-utils (1.0.24.2-1) unstable; urgency=low
   * Add patch from Javi Fernández-Sanguino Peña to improve the
     speaker-test(1) manpage with usage examples. Thanks! Closes: #620513.
 
- -- Jordi Mallach <jordi@debian.org>  Thu, 21 Jul 2011 12:47:44 +0200
+ -- Jordi Mallach <jordi@debian.org>  Fri, 22 Jul 2011 00:44:56 +0200
 
 alsa-utils (1.0.23-5) unstable; urgency=low
 
