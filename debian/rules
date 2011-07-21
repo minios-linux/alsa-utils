@@ -36,6 +36,8 @@ configure-stamp:
 	./configure --prefix=/usr \
 		    --mandir=\$${prefix}/share/man \
 		    --infodir=\$${prefix}/share/info \
+		    --with-asound-state-dir=/var/lib/alsa \
+		    --disable-alsaconf \
 		    --host=$(DEB_HOST_GNU_TYPE) \
 		    --build=$(DEB_BUILD_GNU_TYPE)
 	touch configure-stamp
@@ -51,14 +53,14 @@ install: build
 	dh_testroot
 	dh_prep
 	$(MAKE) install DESTDIR=$(CURDIR)/debian/alsa-utils
-	rm -f debian/alsa-utils/usr/share/man/fr/man8/alsaconf.8
-	rmdir debian/alsa-utils/usr/share/man/fr/man8
-	rmdir debian/alsa-utils/usr/share/man/fr
+	-rm -f debian/alsa-utils/usr/share/man/fr/man8/alsaconf.8
+	-rmdir debian/alsa-utils/usr/share/man/fr/man8
+	-rmdir debian/alsa-utils/usr/share/man/fr
 
 	# Don't install alsaconf
-	rm -f debian/alsa-utils/usr/sbin/alsaconf
-	rm -f debian/alsa-utils/usr/share/man/man8/alsaconf*
-	rm -f debian/alsa-utils/usr/share/locale/*/LC_MESSAGES/alsaconf*
+	-rm -f debian/alsa-utils/usr/sbin/alsaconf
+	-rm -f debian/alsa-utils/usr/share/man/man8/alsaconf*
+	-rm -f debian/alsa-utils/usr/share/locale/*/LC_MESSAGES/alsaconf*
 
 binary-indep:
 binary-arch: build install
