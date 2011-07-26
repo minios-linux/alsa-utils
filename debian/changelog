@@ -1,7 +1,7 @@
 alsa-utils (1.0.24.2-1) unstable; urgency=low
 
   * New upstream release.
-    - allows to control "Auto-Mute Mode" (see #631963).
+    - allows control of "Auto-Mute Mode" (see #631963).
   * Pass --disable-alsaconf to configure to disable alsaconf in a sane way.
   * Replace move_asound_state_to_var.patch with --with-asound-state-dir.
   * Bump Build-Depends on alsa-lib to >= 1.0.24.1, for alsa/use-case.h.
