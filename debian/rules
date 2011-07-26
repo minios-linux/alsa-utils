@@ -2,7 +2,7 @@
 
 #include /usr/share/quilt/quilt.make
 
-CFLAGS = -Wall -g
+CFLAGS = -Wall -g -D_GNU_SOURCE
 
 INSTALL_UAG := -o root -g audio
 
