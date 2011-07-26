@@ -12,6 +12,7 @@ alsa-utils (1.0.24.2-1) unstable; urgency=low
   * Add patch from Javi Fernández-Sanguino Peña to improve the
     speaker-test(1) manpage with usage examples. Thanks! Closes: #620513.
   * Define _GNU_SOURCE to fix a build failure in alsaloop.
+  * Avoid having the same short description for the main and udeb packages.
 
  -- Jordi Mallach <jordi@debian.org>  Tue, 26 Jul 2011 13:10:03 +0200
 
