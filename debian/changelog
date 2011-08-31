@@ -1,3 +1,10 @@
+alsa-utils (1.0.24.2-2) unstable; urgency=low
+
+  * Install alsactl in /sbin and adjust rules, init, dirs and udev.script.
+    Closes: #636437.
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Wed, 31 Aug 2011 15:11:49 +0200
+
 alsa-utils (1.0.24.2-1) unstable; urgency=low
 
   * New upstream release.

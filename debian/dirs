@@ -1,5 +1,6 @@
 lib/udev/rules.d
 lib/udev
+sbin
 usr/bin
 usr/sbin
 var/lib/alsa

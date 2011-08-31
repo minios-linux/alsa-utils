@@ -4,7 +4,7 @@
 
 (
 	. /lib/udev/hotplug.functions
-	wait_for_file /usr/sbin/alsactl
+	wait_for_file /sbin/alsactl
 	DEV_BASENAME="${DEVNAME##*/}"
 	N="${DEV_BASENAME#controlC}"
 	exec /etc/init.d/alsa-utils start $N
