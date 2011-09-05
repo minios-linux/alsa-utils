@@ -2,3 +2,4 @@ aseqnet_manpage_errors.patch
 spelling_fixes.patch
 fix_misspelling_speaker-test_man_page.patch
 speaker-test.1_improvements.patch
+aplay_interactive.patch
