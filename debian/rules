@@ -68,9 +68,9 @@ binary-arch: build install
 	dh_testroot
 	dh_installdirs
 	dh_install
-	install $(INSTALL_UAG) -m644 debian/udev.rules \
+	#install $(INSTALL_UAG) -m644 debian/udev.rules \
 		debian/alsa-utils/lib/udev/rules.d/80-alsa.rules
-	install $(INSTALL_UAG) -m755 debian/udev.script \
+	#install $(INSTALL_UAG) -m755 debian/udev.script \
 		debian/alsa-utils/lib/udev/alsa-utils
 	install $(CURDIR)/debian/alsa-utils/usr/bin/amixer $(CURDIR)/debian/alsa-utils-udeb/usr/bin/
 	install $(CURDIR)/debian/alsa-utils/usr/sbin/alsactl $(CURDIR)/debian/alsa-utils-udeb/usr/sbin/
