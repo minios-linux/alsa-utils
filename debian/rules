@@ -72,9 +72,8 @@ binary-arch: build install
 		debian/alsa-utils/lib/udev/rules.d/80-alsa.rules
 	install $(INSTALL_UAG) -m755 debian/udev.script \
 		debian/alsa-utils/lib/udev/alsa-utils
-	mv $(CURDIR)/debian/alsa-utils/usr/sbin/alsactl $(CURDIR)/debian/alsa-utils/sbin/alsactl
 	install $(CURDIR)/debian/alsa-utils/usr/bin/amixer $(CURDIR)/debian/alsa-utils-udeb/usr/bin/
-	install $(CURDIR)/debian/alsa-utils/sbin/alsactl $(CURDIR)/debian/alsa-utils-udeb/sbin/
+	install $(CURDIR)/debian/alsa-utils/usr/sbin/alsactl $(CURDIR)/debian/alsa-utils-udeb/usr/sbin/
 	install $(CURDIR)/debian/alsa-utils-udeb.start $(CURDIR)/debian/alsa-utils-udeb/lib/debian-installer-startup.d/S37alsa-utils-udeb
 	dh_link
 	DH_OPTIONS= dh_installinit --no-start -- start 50 S . stop 50 0 1 6 .

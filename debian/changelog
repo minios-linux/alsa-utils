@@ -1,9 +1,5 @@
 alsa-utils (1.0.24.2-2) unstable; urgency=low
 
-  [ Elimar Riesebieter ]
-  * Install alsactl in /sbin and adjust rules, init, dirs and udev.script.
-    Closes: #636437.
-
   [ Jordi Mallach ]
   * Add aplay_interactive.patch from Takashi Iwai to revert a behaviour
     change in aplay which broke festival and possibly other scripts, while

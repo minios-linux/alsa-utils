@@ -21,7 +21,7 @@
 # Don't use set -e; check exit status instead
 
 # Exit silently if package is no longer installed
-[ -x /sbin/alsactl ] || exit 0
+[ -x /usr/sbin/alsactl ] || exit 0
 
 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 MYNAME=/etc/init.d/alsa-utils
