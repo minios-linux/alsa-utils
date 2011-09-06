@@ -4,7 +4,7 @@
 #
 ### BEGIN INIT INFO
 # Provides:          alsa-utils
-# Required-Start:    $remote_fs mountall
+# Required-Start:    $local_fs mountall
 # Required-Stop:     $remote_fs
 # Default-Start:     S
 # Default-Stop:      0 1 6
