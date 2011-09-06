@@ -16,7 +16,7 @@ Vcs-Browser: http://svn.debian.org/wsvn/pkg-alsa/trunk/alsa-utils/
 Package: alsa-utils
 Architecture: linux-any
 Provides: audio-mixer
-Depends: ${shlibs:Depends}, ${misc:Depends}, whiptail | dialog, module-init-tools, lsb-base (>= 3.0-9), linux-sound-base (>= 1.0.15-1), udev
+Depends: ${shlibs:Depends}, ${misc:Depends}, whiptail | dialog, module-init-tools, lsb-base (>= 3.0-9), linux-sound-base (>= 1.0.15-1)
 Recommends: alsa-base (>= 1.0.15-1), pciutils
 Description: Utilities for configuring and using ALSA
  Included tools:
