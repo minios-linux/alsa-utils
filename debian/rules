@@ -42,6 +42,8 @@ configure-stamp:
 		    --build=$(DEB_BUILD_GNU_TYPE)
 	touch configure-stamp
 
+build-arch: build
+build-indep: build
 build: configure build-stamp
 build-stamp:
 	$(MAKE) CFLAGS='$(CFLAGS)'
@@ -72,6 +74,7 @@ binary-arch: build install
 	#	debian/alsa-utils/lib/udev/rules.d/80-alsa.rules
 	#install $(INSTALL_UAG) -m755 debian/udev.script \
 	#	debian/alsa-utils/lib/udev/alsa-utils
+	install $(INSTALL_UAG) -m755 debian/utils.sh debian/alsa-utils/usr/share/alsa
 	install $(CURDIR)/debian/alsa-utils/usr/bin/amixer $(CURDIR)/debian/alsa-utils-udeb/usr/bin/
 	install $(CURDIR)/debian/alsa-utils/usr/sbin/alsactl $(CURDIR)/debian/alsa-utils-udeb/usr/sbin/
 	install $(CURDIR)/debian/alsa-utils-udeb.start $(CURDIR)/debian/alsa-utils-udeb/lib/debian-installer-startup.d/S37alsa-utils-udeb

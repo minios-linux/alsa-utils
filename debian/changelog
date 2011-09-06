@@ -7,9 +7,11 @@ alsa-utils (1.0.24.2-2) unstable; urgency=low
     (closes: #638369).
 
   [ Elimar Riesebieter ] 
-  * Don't install udev rules. It is not needed to run alsactl. Instead make init
-    depend on "mountall" to make sure /usr and /var is mounted for running alsactl.
-    (Closes: #636437)
+   * Don't install udev rules. It is not needed to run alsactl. Instead make
+     init depend on "mountall" to make sure /usr and /var is mounted for 
+     running alsactl.  (Closes: #636437)
+   * Added build-arch: build ; build-indep: build  to rules toatisfy lintian.
+   * Install utils.sh executable
 
  -- Jordi Mallach <jordi@debian.org>  Mon, 05 Sep 2011 22:11:57 +0200
 
