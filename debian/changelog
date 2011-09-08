@@ -1,3 +1,11 @@
+alsa-utils (1.0.24.2-3) unstable; urgency=low
+
+  [ Elimar Riesebieter ]
+  * Remove alsactl's native installed udev rule. Hopefully closes: #636437
+    really now.
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Fri, 09 Sep 2011 01:44:22 +0200
+
 alsa-utils (1.0.24.2-2) unstable; urgency=low
 
   [ Jordi Mallach ]

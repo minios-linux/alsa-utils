@@ -13,6 +13,7 @@ purge)
 	rm -f /var/lib/alsa/asound.state
 	# Remove udev configfile
 	rm -f /lib/udev/rules.d/80-alsa.rules
+	rm -f /lib/udev/rules.d/90-alsa-restore.rules
 	;;
 esac
 
