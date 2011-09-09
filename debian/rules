@@ -60,7 +60,7 @@ install: build
 	-rmdir debian/alsa-utils/usr/share/man/fr
 
 	# Don't install alsaconf
-	# Nod nedded since 1.0.24.2 as we configure with --disable-alsaconf.
+	# Not needed since 1.0.24.2 as we configure with --disable-alsaconf.
 	#-rm -f debian/alsa-utils/usr/sbin/alsaconf
 	#-rm -f debian/alsa-utils/usr/share/man/man8/alsaconf*
 	#-rm -f debian/alsa-utils/usr/share/locale/*/LC_MESSAGES/alsaconf*
