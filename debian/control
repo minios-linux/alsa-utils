@@ -7,6 +7,7 @@ Build-Depends: debhelper (>= 8),
                libncursesw5-dev, 
                autotools-dev,
                libasound2-dev (>= 1.0.24.1),
+               libsamplerate-dev,
                xmlto
 Standards-Version: 3.9.2
 Homepage: http://www.alsa-project.org/

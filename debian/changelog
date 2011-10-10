@@ -1,3 +1,10 @@
+alsa-utils (1.0.24.2-4) UNRELEASED; urgency=low
+
+  * debian/control: Add libsamplerate-dev build-dependency for alsaloop.
+    (LP: #868734)
+
+ -- Daniel T Chen <crimsun@ubuntu.com>  Mon, 10 Oct 2011 17:48:52 -0400
+
 alsa-utils (1.0.24.2-3) unstable; urgency=low
 
   [ Elimar Riesebieter ]
