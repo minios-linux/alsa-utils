@@ -4,7 +4,10 @@ alsa-utils (1.0.24.2-4) unstable; urgency=low
   * debian/control: Add libsamplerate-dev build-dependency for alsaloop.
     (LP: #868734)
 
- -- Jordi Mallach <jordi@debian.org>  Sat, 15 Oct 2011 00:19:44 +0200
+  [ Jordi Mallach ]
+  * Update Vcs-* fields to non-redirected URLs.
+
+ -- Jordi Mallach <jordi@debian.org>  Sat, 15 Oct 2011 00:21:19 +0200
 
 alsa-utils (1.0.24.2-3) unstable; urgency=low
 

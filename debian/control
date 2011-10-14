@@ -11,8 +11,8 @@ Build-Depends: debhelper (>= 8),
                xmlto
 Standards-Version: 3.9.2
 Homepage: http://www.alsa-project.org/
-Vcs-Svn: svn://svn.debian.org/pkg-alsa/trunk/alsa-utils
-Vcs-Browser: http://svn.debian.org/wsvn/pkg-alsa/trunk/alsa-utils/
+Vcs-Svn: svn://anonscm.debian.org/pkg-alsa/trunk/alsa-utils
+Vcs-Browser: http://anonscm.debian.org/viewvc/pkg-alsa/trunk/alsa-utils/
 
 Package: alsa-utils
 Architecture: linux-any
