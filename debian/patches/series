@@ -3,3 +3,4 @@ spelling_fixes.patch
 fix_misspelling_speaker-test_man_page.patch
 speaker-test.1_improvements.patch
 aplay_interactive.patch
+alsamixer_libxch1.patch

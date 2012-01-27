@@ -1,3 +1,9 @@
+alsa-utils (1.0.24.2-5) unstable; urgency=low
+
+  * Introduced alsamixer_libxch1.patch from upstream. (closes: #657342, #657538)
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Fri, 27 Jan 2012 10:06:46 +0100
+
 alsa-utils (1.0.24.2-4) unstable; urgency=low
 
   [ Daniel T Chen ]
