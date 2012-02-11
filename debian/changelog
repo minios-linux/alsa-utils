@@ -2,8 +2,9 @@ alsa-utils (1.0.25-1) UNRELEASED; urgency=low
 
   * New upstream release.
   * Update debian/changelog.ALSA.
-  * Drop alsamixer_libxch1.patch, applied upstream.
+  * Drop alsamixer_libxch1.patch, accepted upstream.
   * Drop speaker-test.1_improvements.patch, applied upstream.
+  * Drop aplay_interactive.patch, applied upstream.
   * Remove obsolete PATCHES.Debian.
   * Use watch file version 3, and don't uupdate.
   * Run source package through wrap-and-sort.
