@@ -16,7 +16,7 @@ override_dh_auto_install:
 
 # Kill *.la files, and make sure we install everything else
 override_dh_install:
-	dh_install -X usr/share/man/fr --fail-missing
+	dh_install -Xusr/share/man/fr -Xlib/udev --fail-missing
 
 override_dh_installchangelogs:
 	dh_installchangelogs debian/changelog.ALSA
