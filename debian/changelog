@@ -9,6 +9,8 @@ alsa-utils (1.0.25-1) UNRELEASED; urgency=low
   * Remove obsolete PATCHES.Debian.
   * Use watch file version 3, and don't uupdate.
   * Run source package through wrap-and-sort.
+  * Bump to debhelper 9.
+  * Rewrite rules using dh.
 
  -- Jordi Mallach <jordi@debian.org>  Sat, 28 Jan 2012 16:02:41 +0100
 
