@@ -1,3 +1,63 @@
+Changelog between 1.0.24 and 1.0.25 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.24_v1.0.25)
+(Reformated as ASCII text)
++++++++++++++++++++++++++++++++++++++++++++
+
+* alsa-utils
+  +  Core
+     Release v1.0.25 
+     alsactl: add support for recreating enumerated user controls 
+     fix use of $(SED) 
+     Updated COPYING with the recent FSF address 
+     Release v1.0.24.2 
+     Release v1.0.24.1 
+
+  +  ALSA Control (alsactl)
+     Alsa-utils: Fix typo causing some volumes not to be initialized 
+     alsactl: Initialize Front Speaker, etc 
+     alsactl: add support for recreating enumerated user controls 
+     fix use of $(SED) 
+     Revert "alsactl - Display help for names command" 
+     alsactl init: Mute CD Playback volume by default 
+
+  +  Speaker Test
+     speaker-test.1: Clarify man page by giving examples 
+
+  +  alsaconf
+     fix use of $(SED) 
+
+  +  alsaloop
+     alsaloop: Use AM_CFLAGS in Makefile.am 
+     alsaloop: another try to force correct formats for libsamplerate 
+     alsaloop: libsamplerate requires specific formats, force them for slave mode 
+
+  +  alsamixer
+     alsamixer: Fix X-win related crash for PulseAudio plugin (bad linking) 
+     alsamixer: Fix 64bit issues 
+     alsamixer: fix build on uClibc 
+     alsamixer: fix display of active/inactive controls 
+
+  +  alsaucm
+     alsaucm: Don't double-free empty lists 
+     alsaucm: Add list1 command for non-tuple lists 
+     alsaucm: do not bail out in the interactive mode upon error 
+     alsaucm: fix interactive mode, add batch mode 
+     alsaucm: fix list command and output 
+
+  +  amixer
+     alsa-utils: amixer: Fix SND_CTL_TLVT_DB_RANGE handling 
+
+  +  aplay/arecord
+     aplay: Fix spelling error 
+     aplay: increase channel limit to 256 
+     aplay: Use standard endian convesions 
+     aplay: Add include files for mkdir() 
+     aplay: Avoid recursive signal handling 
+     aplay: Add -i option for interactive mode 
+
+  +  aplaymidi/arecordmidi
+     aplaymidi: clarify multi-port documentation 
+
 Changelog between 1.0.23 and 1.0.24 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.23_v1.0.24)
 (Reformated as ASCII text)

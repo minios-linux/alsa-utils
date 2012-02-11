@@ -2,11 +2,13 @@ Source: alsa-utils
 Section: sound
 Priority: optional
 Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>
-Uploaders: Jordi Mallach <jordi@debian.org>, Elimar Riesebieter <riesebie@lxtec.de>, Martin Pitt <mpitt@debian.org>
-Build-Depends: debhelper (>= 8),
-               libncursesw5-dev, 
-               autotools-dev,
+Uploaders: Jordi Mallach <jordi@debian.org>,
+           Elimar Riesebieter <riesebie@lxtec.de>,
+           Martin Pitt <mpitt@debian.org>
+Build-Depends: autotools-dev,
+               debhelper (>= 8),
                libasound2-dev (>= 1.0.24.1),
+               libncursesw5-dev,
                libsamplerate-dev,
                xmlto
 Standards-Version: 3.9.2
@@ -17,7 +19,12 @@ Vcs-Browser: http://anonscm.debian.org/viewvc/pkg-alsa/trunk/alsa-utils/
 Package: alsa-utils
 Architecture: linux-any
 Provides: audio-mixer
-Depends: ${shlibs:Depends}, ${misc:Depends}, whiptail | dialog, module-init-tools, lsb-base (>= 3.0-9), linux-sound-base (>= 1.0.15-1)
+Depends: linux-sound-base (>= 1.0.15-1),
+         lsb-base (>= 3.0-9),
+         module-init-tools,
+         whiptail | dialog,
+         ${misc:Depends},
+         ${shlibs:Depends}
 Recommends: alsa-base (>= 1.0.15-1), pciutils
 Description: Utilities for configuring and using ALSA
  Included tools:
@@ -34,7 +41,7 @@ Package: alsa-utils-udeb
 Architecture: linux-any
 Section: debian-installer
 Provides: audio-mixer
-Depends: ${shlibs:Depends}, ${misc:Depends}
+Depends: ${misc:Depends}, ${shlibs:Depends}
 Package-Type: udeb
 Description: Utilities for configuring and using ALSA (udeb)
  This is a selection of alsa utilities for use in Debian Installer.

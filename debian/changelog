@@ -1,3 +1,14 @@
+alsa-utils (1.0.25-1) UNRELEASED; urgency=low
+
+  * New upstream release.
+  * Update debian/changelog.ALSA.
+  * Drop alsamixer_libxch1.patch, applied upstream.
+  * Remove obsolete PATCHES.Debian.
+  * Use watch file version 3, and don't uupdate.
+  * Run source package through wrap-and-sort.
+
+ -- Jordi Mallach <jordi@debian.org>  Sat, 28 Jan 2012 16:02:41 +0100
+
 alsa-utils (1.0.24.2-5) unstable; urgency=low
 
   [ Elimar Riesebieter ]
