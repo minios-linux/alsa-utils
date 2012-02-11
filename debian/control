@@ -7,7 +7,7 @@ Uploaders: Jordi Mallach <jordi@debian.org>,
            Martin Pitt <mpitt@debian.org>
 Build-Depends: autotools-dev,
                debhelper (>= 8),
-               libasound2-dev (>= 1.0.24.1),
+               libasound2-dev (>= 1.0.25),
                libncursesw5-dev,
                libsamplerate-dev,
                xmlto
