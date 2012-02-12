@@ -1,4 +1,4 @@
-alsa-utils (1.0.25-1) UNRELEASED; urgency=low
+alsa-utils (1.0.25-1) unstable; urgency=low
 
   * New upstream release.
   * Update debian/changelog.ALSA.
@@ -15,7 +15,7 @@ alsa-utils (1.0.25-1) UNRELEASED; urgency=low
   * Update spelling_fixes.patch with new fix.
   * Fix override file.
 
- -- Jordi Mallach <jordi@debian.org>  Sat, 28 Jan 2012 16:02:41 +0100
+ -- Jordi Mallach <jordi@debian.org>  Sun, 12 Feb 2012 02:10:57 +0100
 
 alsa-utils (1.0.24.2-5) unstable; urgency=low
 
