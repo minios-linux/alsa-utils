@@ -1,4 +1,4 @@
-#!/bin/sh
+# Shell snippet.
 
 bugout() { echo "${MYNAME}: Programming error" >&2 ; exit 123 ; }
 

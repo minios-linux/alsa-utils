@@ -11,6 +11,7 @@ alsa-utils (1.0.25-1) UNRELEASED; urgency=low
   * Run source package through wrap-and-sort.
   * Bump to debhelper 9.
   * Rewrite rules using dh.
+  * Remove shebang from utils.sh. It is meant to be sourced.
 
  -- Jordi Mallach <jordi@debian.org>  Sat, 28 Jan 2012 16:02:41 +0100
 
