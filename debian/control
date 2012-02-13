@@ -21,7 +21,7 @@ Architecture: linux-any
 Provides: audio-mixer
 Depends: linux-sound-base (>= 1.0.15-1),
          lsb-base (>= 3.0-9),
-         module-init-tools,
+         kmod,
          whiptail | dialog,
          ${misc:Depends},
          ${shlibs:Depends}
