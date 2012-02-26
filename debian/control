@@ -3,8 +3,7 @@ Section: sound
 Priority: optional
 Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>
 Uploaders: Jordi Mallach <jordi@debian.org>,
-           Elimar Riesebieter <riesebie@lxtec.de>,
-           Martin Pitt <mpitt@debian.org>
+           Elimar Riesebieter <riesebie@lxtec.de>
 Build-Depends: autotools-dev,
                debhelper (>= 9),
                libasound2-dev (>= 1.0.25),

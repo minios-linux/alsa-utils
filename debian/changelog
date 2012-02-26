@@ -1,6 +1,11 @@
 alsa-utils (1.0.25-2) UNRELEASED; urgency=low
 
+  [ Jordi Mallach ]
   * Depend on kmod, not module-init-tools (thanks, Markus Waldeck).
+
+  [ Martin Pitt ]
+  * debian/control: Remvoe myself from Uploaders:, I'm not really
+    co-maintaining this package.
 
  -- Jordi Mallach <jordi@debian.org>  Mon, 13 Feb 2012 18:46:54 +0100
 
