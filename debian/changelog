@@ -8,6 +8,10 @@ alsa-utils (1.0.25-2) UNRELEASED; urgency=low
   * debian/control: Remove myself from Uploaders:, I'm not really
     co-maintaining this package.
 
+  [ Elimar Riesebieter ]
+  * Make sure switch_control "Audigy Analog/Digital Output Jack" isn't set to on
+    in /usr/share/alsa/utils.sh. (Closes: #667743)
+
  -- Jordi Mallach <jordi@debian.org>  Mon, 13 Feb 2012 18:46:54 +0100
 
 alsa-utils (1.0.25-1) unstable; urgency=low
