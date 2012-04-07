@@ -111,7 +111,7 @@ sanify_levels_on_card()
 	# others need one or more of these to be off:
 	#
 	# switch_control "External Amplifier" on
-	# switch_control "witch_control "Audigy Analog/Digital Output Jack" udigy Analog/Digital Output Jack" on
+	# switch_control "Audigy Analog/Digital Output Jack" on
 	# switch_control "SB Live Analog/Digital Output Jack" on
 	
 	# D1984 -- Thinkpad T61/X61
