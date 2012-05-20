@@ -10,7 +10,7 @@ Build-Depends: autotools-dev,
                libncursesw5-dev,
                libsamplerate-dev,
                xmlto
-Standards-Version: 3.9.2
+Standards-Version: 3.9.3
 Homepage: http://www.alsa-project.org/
 Vcs-Svn: svn://anonscm.debian.org/pkg-alsa/trunk/alsa-utils
 Vcs-Browser: http://anonscm.debian.org/viewvc/pkg-alsa/trunk/alsa-utils/
@@ -18,13 +18,12 @@ Vcs-Browser: http://anonscm.debian.org/viewvc/pkg-alsa/trunk/alsa-utils/
 Package: alsa-utils
 Architecture: linux-any
 Provides: audio-mixer
-Depends: linux-sound-base (>= 1.0.15-1),
-         lsb-base (>= 3.0-9),
+Depends: lsb-base (>= 3.0-9),
          kmod,
          whiptail | dialog,
          ${misc:Depends},
          ${shlibs:Depends}
-Recommends: alsa-base (>= 1.0.15-1), pciutils
+Recommends: alsa-base (>= 1.0.15), pciutils
 Description: Utilities for configuring and using ALSA
  Included tools:
   - amixer: command line mixer
