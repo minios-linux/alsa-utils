@@ -1,4 +1,4 @@
-alsa-utils (1.0.25-3) UNRELEASED; urgency=low
+alsa-utils (1.0.25-3) unstable; urgency=low
 
   * Handle addition and removal of soundcards, so sound levels are
     restored. Thanks Vincent Bernat for the suggestion (closes: #670490).
@@ -8,7 +8,7 @@ alsa-utils (1.0.25-3) UNRELEASED; urgency=low
   * Drop dependency on linux-sound-base: it is going away, and was only
     required for alsaconf's black magic.
 
- -- Jordi Mallach <jordi@debian.org>  Thu, 12 Apr 2012 09:54:23 +0200
+ -- Jordi Mallach <jordi@debian.org>  Sun, 20 May 2012 02:59:16 +0200
 
 alsa-utils (1.0.25-2) unstable; urgency=low
 
