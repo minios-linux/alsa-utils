@@ -1,4 +1,4 @@
-alsa-utils (1.0.25-4) UNRELEASED; urgency=low
+alsa-utils (1.0.25-4) unstable; urgency=low
 
   * Remove debian/set-default-soundcard which hasn't been installed since
     1.0.10rc1-1, in 2005.
@@ -11,7 +11,7 @@ alsa-utils (1.0.25-4) UNRELEASED; urgency=low
     Many thanks to Michael Biebl for analysis and proposed fix.
   * Stop removing /lib/udev/rules.d stuff on purge, as that is dpkg-owned.
 
- -- Jordi Mallach <jordi@debian.org>  Sun, 20 May 2012 03:01:29 +0200
+ -- Jordi Mallach <jordi@debian.org>  Thu, 10 Jan 2013 01:54:13 +0100
 
 alsa-utils (1.0.25-3) unstable; urgency=low
 
