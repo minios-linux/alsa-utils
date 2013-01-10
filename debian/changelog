@@ -8,6 +8,7 @@ alsa-utils (1.0.25-4) UNRELEASED; urgency=low
   * udev_test_alsactl.patch: include a TEST=="/usr/sbin/alsactl" in the
     upstream udev rule, to properly fix the state restoring for users
     with split /usr filesystems (really addresses: #670490).
+    Many thanks to Michael Biebl for analysis and proposed fix.
 
  -- Jordi Mallach <jordi@debian.org>  Sun, 20 May 2012 03:01:29 +0200
 
