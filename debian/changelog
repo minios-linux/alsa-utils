@@ -1,3 +1,16 @@
+alsa-utils (1.0.25-4) UNRELEASED; urgency=low
+
+  * Remove debian/set-default-soundcard which hasn't been installed since
+    1.0.10rc1-1, in 2005.
+  * Restore the installation of the upstream udev rules file.
+  * Drop debian/udev.{rules,script} entirely and just rely on upstream's
+    simpler udev rule file. Our rules were wrong or pointless.
+  * udev_test_alsactl.patch: include a TEST=="/usr/sbin/alsactl" in the
+    upstream udev rule, to properly fix the state restoring for users
+    with split /usr filesystems (really addresses: #670490).
+
+ -- Jordi Mallach <jordi@debian.org>  Sun, 20 May 2012 03:01:29 +0200
+
 alsa-utils (1.0.25-3) unstable; urgency=low
 
   * Handle addition and removal of soundcards, so sound levels are
