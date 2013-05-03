@@ -1,3 +1,32 @@
+alsa-utils (1.0.27-1) experimental; urgency=low
+
+  * New upstream release.
+  * Bump libasound2-dev requirement to 1.0.27, for snd_pcm_abort().
+  * Pass --with-systemdsystemunitdir=/lib/systemd/system to configure.
+  * Drop udev_test_alsactl.patch: obsolete.
+  * Don't call dh_installinit with static runlevel info. This is all
+    managed via the LSB headers in the init script.
+  * Add utils_ftbfs_format-security_fix.patch: fix a format-string FTBFS.
+  * Add alsa-restore_typo.patch: from Git; fix typo oneshop → oneshot.
+  * Add alsa-restore_service_improvements.patch: start restore after
+    sysinit, to ensure it's run after local-fs.target.
+  * Add alsactl_lock_underflow.patch: from Git; fix underflow in alsactl.
+  * Add manpage_fixes.patch: formatting and spelling fixes (lintian).
+  * Use default compression for source package.
+  * Drop pciutils recommends, it was needed for alsaconf.
+
+ -- Jordi Mallach <jordi@debian.org>  Sat, 04 May 2013 01:39:32 +0200
+
+alsa-utils (1.0.26-1) experimental; urgency=low
+
+  * New upstream release.
+    - fixes typos in aplay's manpage (closes: #658762).
+  * Drop aseqnet_manpage_errors.patch, applied upstream.
+  * Build-Depend on pkg-config, for improved ncurses test (closes: #695316).
+  * Bump Standards-Version to 3.9.4, with no changes needed.
+
+ -- Jordi Mallach <jordi@debian.org>  Mon, 01 Apr 2013 23:02:11 -0500
+
 alsa-utils (1.0.25-4) unstable; urgency=low
 
   * Remove debian/set-default-soundcard which hasn't been installed since
