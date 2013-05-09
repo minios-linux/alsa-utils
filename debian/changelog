@@ -1,9 +1,9 @@
-alsa-utils (1.0.27-2) UNRELEASED; urgency=low
+alsa-utils (1.0.27-2) unstable; urgency=low
 
   * Upload to unstable.
   * Include all included programs in alsa-utils' description.
 
- -- Jordi Mallach <jordi@debian.org>  Thu, 09 May 2013 12:49:11 +0200
+ -- Jordi Mallach <jordi@debian.org>  Thu, 09 May 2013 12:58:00 +0200
 
 alsa-utils (1.0.27-1) experimental; urgency=low
 
