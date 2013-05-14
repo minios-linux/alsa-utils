@@ -2,6 +2,5 @@ spelling_fixes.patch
 fix_misspelling_speaker-test_man_page.patch
 utils_ftbfs_format-security_fix.patch
 alsa-restore_typo.patch
-alsa-restore_service_improvements.patch
 alsactl_lock_underflow.patch
 manpage_fixes.patch
