@@ -1,3 +1,10 @@
+alsa-utils (1.0.27-3) UNRELEASED; urgency=low
+
+  * alsa-restore_service_improvements.patch: sysinit is a target, not a
+    service.
+
+ -- Jordi Mallach <jordi@debian.org>  Thu, 09 May 2013 12:59:48 +0200
+
 alsa-utils (1.0.27-2) unstable; urgency=low
 
   * Upload to unstable.

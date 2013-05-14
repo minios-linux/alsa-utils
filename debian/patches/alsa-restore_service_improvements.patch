@@ -13,7 +13,7 @@ Index: alsa-utils-1.0.27/alsactl/alsa-restore.service.in
  ConditionPathExists=!@daemonswitch@
  DefaultDependencies=no
 -After=alsa-state.service
-+After=sysinit.service
++After=sysinit.target
  Before=shutdown.target
  Conflicts=shutdown.target
  
