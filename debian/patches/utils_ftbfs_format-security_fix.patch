@@ -1,7 +1,8 @@
 Author: Jordi Mallach <jordi@debian.org>
 Description: Fix a build failure due to a misused format string.
  This fixes builds with -Werror=format-security.
-Forwarded: no
+Forwarded: yes
+Applied-Upstream: 1.0.28
 
 Index: alsa-utils-1.0.27/alsactl/utils.c
 ===================================================================

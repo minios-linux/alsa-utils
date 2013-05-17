@@ -1,5 +1,7 @@
 From: Elimar Riesebieter <riesebie@lxtec.de>
 Subject: Fix typo in speaker-test manpage
+Forwarded: yes
+Applied-Upstream: 1.0.28
 
 Index: alsa-utils-1.0.18/speaker-test/speaker-test.1
 ===================================================================

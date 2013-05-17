@@ -1,7 +1,8 @@
 Author: Jordi Mallach <jordi@debian.org>
 Description: Several formatting fixes for manpages.
  Fix many occurrences of unescaping of -. Fix minor English issue.
-Forwarded: no
+Forwarded: yes
+Applied-Upstream: 1.0.28
 
 Index: alsa-utils-1.0.27/alsaloop/alsaloop.1
 ===================================================================

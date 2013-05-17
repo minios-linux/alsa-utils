@@ -1,5 +1,7 @@
 From: Elimar Riesebieter <riesebie@lxtec.de>
 Subject: Fix typos in aplay.c, aseqnet.c and iecbits.c
+Forwarded: yes
+Applied-Upstream: 1.0.28
 
 --- a/aplay/aplay.c	2012-01-25 10:43:38.000000000 +0100
 +++ b/aplay/aplay.c	2012-02-11 20:00:10.000000000 +0100
