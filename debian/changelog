@@ -6,7 +6,7 @@ alsa-utils (1.0.27.1-1) UNRELEASED; urgency=low
     (closes: #710059)
   * Add revert_removal_udev_rules.patch: revert erroneous removal of udev
     rules from the tarball.
-  * Build-Depend on and use dh-autoreconf for the above change.
+  * Build-Depend on and use dh-autoreconf and autopoint for the above change.
   * Mark alsa-utils Multi-Arch: foreign (closes: #710185).
 
  -- Jordi Mallach <jordi@debian.org>  Fri, 17 May 2013 14:16:22 +0200
