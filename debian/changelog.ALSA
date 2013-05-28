@@ -1,3 +1,44 @@
+Changelog between 1.0.27 and 1.0.27.1 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.27_v1.0.27.1)
+(Reformated as ASCII text)
++++++++++++++++++++++++++++++++++++++++++++
+
+* alsa-utils
+  + Core
+    Release v1.0.27.1
+    Add AM_MAINTAINER_MODE([enable]) to configure.in.
+
+  + ALSA Control (alsactl)
+    alsactl: remove 90-alsa-restore.rules from the tar ball
+    Fix a build failure due to a misused format string.
+    alsactl: sprintf to snprintf prevent buffer overflow
+    alsactl: Fix the string size for the lock file contents
+    alsactl: Fix a typo in systemd alsa-restore.service
+
+  + ALSA RawMidi Utility (amidi)
+    Several formatting fixes for manpages.
+
+  + Speaker Test
+    Several formatting fixes for manpages.
+    Fix several typos in manpage and help strings.
+
+  + alsaloop
+    Several formatting fixes for manpages.
+
+  + amixer
+    Several formatting fixes for manpages.
+
+  + aplay/arecord
+    Several formatting fixes for manpages.
+    Fix several typos in manpage and help strings.
+    arecord: add a missing break to the capture loop
+
+  + aseqnet
+    Fix several typos in manpage and help strings.
+
+  + iecset
+    Fix several typos in manpage and help strings.
+
 Changelog between 1.0.26 and 1.0.27 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.26_v1.0.27)
 (Reformated as ASCII text)
@@ -661,96 +702,96 @@ Changelog between 1.0.10 and 1.0.11 releases
 * alsa-utils
   + Core
     - Add WAV file playback support to speaker-test
-     
+    
       Add WAV file playback support to speaker-test.
       The support is still limited to S16_LE, and doesn't refer to csv file yet.
   + ALSA Control (alsactl)
     - Remove obsolete power command from alsactl
-     
+    
       Remove obsolete power command from alsactl.
   + Speaker Test
     - Improve buffer/period set up in speaker-test
-     
+    
       Improve buffer/period set up in speaker-test.
-     
+    
       - Don't ignore -b and -p options but use them if specified
       - Clean up and improvement of messy buffer/period setup codes
       - Add -P option for specifying number of periods explicitly
     - Fix missing commas
-     
+    
       Fixed missing commas in array elements (ALSA bug#1938).
     - Add --nloops option and fix manpage
-     
+    
       - Added --nloops option to specify the number of loops
       - Fixed man page of speaker-test
     - Fix a typo in speaker-test help text
-     
+    
       Fix a typo in speaker-test help text.  Updated ja.po, too.
     - Make speaker-test compatible with dmix by default.
     - Avoid unnecessary drain/restart in speaker-test
-     
+    
       Avoid unnecessary drain/restart in speaker-test when the buffer
       is enough small.
     - speaker-test - Fix missing i18n
-     
+    
       Add the gettext tags to newly added texts.
     - speaker-test: Fix version reporting.
     - Tentative fix for speaker-test WAV with 5 or more channels
-     
+    
       Fix the WAV file name for center/lfe.  Use the existing
       "Rear_Center.wav" for LFE as a workaround.
     - Add missing comma
-     
+    
       Add a missing comma in the last fix...
     - Fix compile on big-endian arch
-     
+    
       Fix compile on big-endian arch.
     - Remove loops after errors
-     
+    
       Don't retry after fatal errors.
     - Add WAV file playback support to speaker-test
-     
+    
       Add WAV file playback support to speaker-test.
       The support is still limited to S16_LE, and doesn't refer to csv file yet.
   + alsaconf
     - Fix a text in alsa-utils
-     
+    
       Fix a text in alsa-utils after proof-reading.
     - Minor clean up of bashism
-     
+    
       Minor clean up of bashism, replaced with normal test.
     - Fix PCI class and name extraction in alsaconf
-     
+    
       - Allow all PCI class 04xx, not only 040x
       - Fix the extraction of device name from lspci output
-     
+    
       ALSA bug#1935
     - Use amixer -s option
-     
+    
       Optimize to use amixer with -s option.
   + amixer
     - amixer - Add -s option
-     
+    
       - Add -s option to read from stdin the command sequentially.
       - Suppress unneeded warnings in sset.
   + aplay/arecord
     - Fix a typo in manpage
-     
+    
       Fix a typo in manpage of aplay.
     - Don't show invalid plug example in the error message of aplay
-     
+    
       Don't show invalid examples of usage with plug prefix
       in the error message of aplay/arecord.
     - alternative peak meter for aplay
       From: Dirk Jagdmann <doj@cubic.org>
-     
+    
       This patch adds an alternative peak meter for aplay/arecord which is
       enabled via three "-v" command line arguments. This new mode differs
       from the old in a larger meter, no linefeeds for every meter update and
       a static maximum peak (for 1s).
     - split interleaved files in arecord when reaching 2GB
       From: Dirk Jagdmann <doj@cubic.org>
-     
+    
       This patch will split files in chunks of aprox. 2GB in the interleaved
       recording mode of arecord. This is meant to overcome the 2GB filesize
       limit of .wav files, which is easily reached when recording multiple
