@@ -1,3 +1,15 @@
+alsa-utils (1.0.27.1-1) UNRELEASED; urgency=low
+
+  * New upstream release.
+  * Drop all patches: all applied upstream.
+  * Add fix_hctl_elem_search.patch from git: fix hctl searching in amixer
+    (closes: #710059)
+  * Add revert_removal_udev_rules.patch: revert erroneous removal of udev
+    rules from the tarball.
+  * Mark alsa-utils Multi-Arch: foreign (closes: #710185).
+
+ -- Jordi Mallach <jordi@debian.org>  Fri, 17 May 2013 14:16:22 +0200
+
 alsa-utils (1.0.27-3) unstable; urgency=low
 
   * alsa-restore_service_improvements.patch: dropped. Our assumption was

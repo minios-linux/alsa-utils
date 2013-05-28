@@ -1,0 +1,28 @@
+From c0f70a0b8e340d6ee903ff226886bb6f969d46a1 Mon Sep 17 00:00:00 2001
+From: Jaroslav Kysela <perex@perex.cz>
+Date: Mon, 27 May 2013 09:26:39 +0200
+Subject: [PATCH] alsactl: return back the udevrules_DATA rule for
+ 90-alsa-restore.rules
+
+Signed-off-by: Jaroslav Kysela <perex@perex.cz>
+---
+ alsactl/Makefile.am | 3 +++
+ 1 file changed, 3 insertions(+)
+
+diff --git a/alsactl/Makefile.am b/alsactl/Makefile.am
+index c0df981..bac84eb 100644
+--- a/alsactl/Makefile.am
++++ b/alsactl/Makefile.am
+@@ -11,6 +11,9 @@ alsactl_SOURCES=alsactl.c state.c lock.c utils.c init_parse.c daemon.c
+ alsactl_CFLAGS=$(AM_CFLAGS) -D__USE_GNU -DSYS_ASOUNDRC=\"$(ASOUND_STATE_DIR)/asound.state\" -DSYS_PIDFILE=\"$(ALSACTL_PIDFILE_DIR)/alsactl.pid\"
+ noinst_HEADERS=alsactl.h list.h init_sysdeps.c init_utils_string.c init_utils_run.c init_sysfs.c
+ 
++udevrules_DATA = \
++	90-alsa-restore.rules
++
+ if HAVE_SYSTEMD
+ 
+ systemdsystemunit_DATA = \
+-- 
+1.7.11.7
+

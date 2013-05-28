@@ -1,6 +1,2 @@
-spelling_fixes.patch
-fix_misspelling_speaker-test_man_page.patch
-utils_ftbfs_format-security_fix.patch
-alsa-restore_typo.patch
-alsactl_lock_underflow.patch
-manpage_fixes.patch
+fix_hctl_elem_search.patch
+revert_removal_udev_rules.patch

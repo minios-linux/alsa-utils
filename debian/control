@@ -18,6 +18,7 @@ Vcs-Browser: http://anonscm.debian.org/viewvc/pkg-alsa/trunk/alsa-utils/
 
 Package: alsa-utils
 Architecture: linux-any
+Multi-Arch: foreign
 Provides: audio-mixer
 Depends: lsb-base (>= 3.0-9),
          kmod,
