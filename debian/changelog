@@ -1,4 +1,4 @@
-alsa-utils (1.0.27.1-1) UNRELEASED; urgency=low
+alsa-utils (1.0.27.1-1) unstable; urgency=low
 
   * New upstream release.
   * Drop all patches: all applied upstream.
@@ -9,7 +9,7 @@ alsa-utils (1.0.27.1-1) UNRELEASED; urgency=low
   * Build-Depend on and use dh-autoreconf and autopoint for the above change.
   * Mark alsa-utils Multi-Arch: foreign (closes: #710185).
 
- -- Jordi Mallach <jordi@debian.org>  Fri, 17 May 2013 14:16:22 +0200
+ -- Jordi Mallach <jordi@debian.org>  Wed, 29 May 2013 12:16:24 +0200
 
 alsa-utils (1.0.27-3) unstable; urgency=low
 
