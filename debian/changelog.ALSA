@@ -4,6 +4,29 @@ Changelog between 1.0.27 and 1.0.27.1 releases
 +++++++++++++++++++++++++++++++++++++++++++
 
 * alsa-utils
+
+  + Core
+    Release v1.0.27.2 
+    Require alsa-lib 1.0.27. 
+
+  + ALSA Control (alsactl)
+    alsactl: return back the udevrules_DATA rule for 90-alsa-restore.rules 
+    alsactl init: ca0106 file was omitted 
+
+  + Speaker Test
+    speaker-test: Fix wrong wave file played back in chmap setup 
+
+  + amixer
+    amixer: Print TLV of channel map controls 
+    amixer: fix print_dB for -0.99 .. -0.01 range 
+    amixer: Fix the hctl elem search bug 
+
+Changelog between 1.0.27 and 1.0.27.1 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.27_v1.0.27.1)
+(Reformated as ASCII text)
++++++++++++++++++++++++++++++++++++++++++++
+
+* alsa-utils
   + Core
     Release v1.0.27.1
     Add AM_MAINTAINER_MODE([enable]) to configure.in.

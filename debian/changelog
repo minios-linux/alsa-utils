@@ -1,3 +1,13 @@
+alsa-utils (1.0.27.2-1) unstable; urgency=low
+
+  * New upstream release.
+  * Drop all patches: all were git cherrypicks.
+  * Add aplay_fix_off_by_one_errors.patch from git: fix two off by one
+    errors in aplay that prevented usage of the last available sample format.
+  * Add systemd_service_typo.patch from git: fix typo in service file.
+
+ -- Jordi Mallach <jordi@debian.org>  Fri, 18 Oct 2013 07:41:38 +0200
+
 alsa-utils (1.0.27.1-1) unstable; urgency=low
 
   * New upstream release.

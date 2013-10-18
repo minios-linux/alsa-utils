@@ -1,2 +1,2 @@
-fix_hctl_elem_search.patch
-revert_removal_udev_rules.patch
+aplay_fix_off_by_one_errors.patch
+systemd_service_typo.patch
