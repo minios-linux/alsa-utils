@@ -5,8 +5,15 @@ alsa-utils (1.0.27.2-1) unstable; urgency=low
   * Add aplay_fix_off_by_one_errors.patch from git: fix two off by one
     errors in aplay that prevented usage of the last available sample format.
   * Add systemd_service_typo.patch from git: fix typo in service file.
+  * Add alsactl_home.patch: Add a new configure switch that allows to
+    configure the value of $HOME for alsactl invocations.
+  * Pass --with-alsactl-home=/var/run/alsa to configure, to avoid
+    autospawned pulseaudio littering / (closes: #712980).
+  * Hardcode the same in the sysvinit script.
+  * Add systemd_restore_condition.patch: Check for the existance of the
+    asound.state file before trying to restore anything.
 
- -- Jordi Mallach <jordi@debian.org>  Fri, 18 Oct 2013 07:41:38 +0200
+ -- Jordi Mallach <jordi@debian.org>  Sat, 19 Oct 2013 12:11:26 +0200
 
 alsa-utils (1.0.27.1-1) unstable; urgency=low
 

@@ -1,0 +1,81 @@
+Author: Jordi Mallach <jordi@debian.org>
+Description: add new configure switch to set alsactl's homedir.
+Bug-Debian: http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=712980
+
+Index: alsa-utils-1.0.27.2/configure.in
+===================================================================
+--- alsa-utils-1.0.27.2.orig/configure.in	2013-10-19 01:22:39.448606008 +0200
++++ alsa-utils-1.0.27.2/configure.in	2013-10-19 01:23:12.356798188 +0200
+@@ -330,6 +330,12 @@
+         [ALSACTL_PIDFILE_DIR="/var/run"])
+ AC_SUBST(ALSACTL_PIDFILE_DIR)
+ 
++AC_ARG_WITH([alsactl-home-dir],
++        AS_HELP_STRING([--with-alsactl-home-dir=DIR], [Directory to use as homedir for alsactl]),
++        [ALSACTL_HOME_DIR="$withval"],
++        [ALSACTL_HOME_DIR="/var/run/alsa"])
++AC_SUBST(ALSACTL_HOME_DIR)
++
+ AC_ARG_WITH([alsactl-daemonswitch],
+         AS_HELP_STRING([--with-alsactl-daemonswitch=FILE], [File to test for the daemon mode]),
+         [ALSACTL_DAEMONSWITCH="$withval"],
+Index: alsa-utils-1.0.27.2/alsactl/Makefile.am
+===================================================================
+--- alsa-utils-1.0.27.2.orig/alsactl/Makefile.am	2013-10-19 01:26:47.086044470 +0200
++++ alsa-utils-1.0.27.2/alsactl/Makefile.am	2013-10-19 01:26:59.082113744 +0200
+@@ -37,6 +37,7 @@
+ 
+ edit = \
+ 	$(SED) -r -e 's,@sbindir\@,$(sbindir),g' \
++		  -e 's,@alsactlhome\@,$(ALSACTL_HOME_DIR),g' \
+ 		  -e 's,@daemonswitch\@,$(ALSACTL_DAEMONSWITCH),g' \
+ 							< $< > $@ || rm $@
+ 
+Index: alsa-utils-1.0.27.2/alsactl/alsa-restore.service.in
+===================================================================
+--- alsa-utils-1.0.27.2.orig/alsactl/alsa-restore.service.in	2013-10-19 01:28:03.434484717 +0200
++++ alsa-utils-1.0.27.2/alsactl/alsa-restore.service.in	2013-10-19 01:28:43.962717858 +0200
+@@ -13,5 +13,5 @@
+ 
+ [Service]
+ Type=oneshot
+-ExecStart=-@sbindir@/alsactl restore
++ExecStart=-@sbindir@/alsactl -E HOME=@alsactlhome@ restore
+ StandardOutput=syslog
+Index: alsa-utils-1.0.27.2/alsactl/alsa-state.service.in
+===================================================================
+--- alsa-utils-1.0.27.2.orig/alsactl/alsa-state.service.in	2013-10-19 01:30:03.131172242 +0200
++++ alsa-utils-1.0.27.2/alsactl/alsa-state.service.in	2013-10-19 01:30:15.087240748 +0200
+@@ -13,5 +13,5 @@
+ 
+ [Service]
+ Type=simple
+-ExecStart=-@sbindir@/alsactl -s -n 19 -c rdaemon
+-ExecStop=-@sbindir@/alsactl -s kill save_and_quit
++ExecStart=-@sbindir@/alsactl -E HOME=@alsactlhome@ -s -n 19 -c rdaemon
++ExecStop=-@sbindir@/alsactl -E HOME=@alsactlhome@ -s kill save_and_quit
+Index: alsa-utils-1.0.27.2/alsactl/alsa-store.service.in
+===================================================================
+--- alsa-utils-1.0.27.2.orig/alsactl/alsa-store.service.in	2013-07-09 17:28:37.000000000 +0200
++++ alsa-utils-1.0.27.2/alsactl/alsa-store.service.in	2013-10-19 01:33:54.592493679 +0200
+@@ -11,5 +11,5 @@
+ 
+ [Service]
+ Type=oneshot
+-ExecStart=@sbindir@/alsactl store
++ExecStart=@sbindir@/alsactl -E HOME=@alsactlhome@ store
+ StandardOutput=syslog
+Index: alsa-utils-1.0.27.2/alsactl/90-alsa-restore.rules.in
+===================================================================
+--- alsa-utils-1.0.27.2.orig/alsactl/90-alsa-restore.rules.in	2013-07-09 17:28:37.000000000 +0200
++++ alsa-utils-1.0.27.2/alsactl/90-alsa-restore.rules.in	2013-10-19 01:31:36.355705661 +0200
+@@ -2,7 +2,7 @@
+ GOTO="alsa_restore_end"
+ 
+ LABEL="alsa_restore_go"
+-TEST!="@daemonswitch@", RUN+="@sbindir@/alsactl restore $attr{number}"
+-TEST=="@daemonswitch@", RUN+="@sbindir@/alsactl nrestore $attr{number}"
++TEST!="@daemonswitch@", RUN+="@sbindir@/alsactl -E HOME=@alsactlhome@ restore $attr{number}"
++TEST=="@daemonswitch@", RUN+="@sbindir@/alsactl -E HOME=@alsactlhome@ nrestore $attr{number}"
+ 
+ LABEL="alsa_restore_end"

@@ -5,6 +5,7 @@
 override_dh_auto_configure:
 	dh_auto_configure -- \
 			--with-asound-state-dir=/var/lib/alsa \
+			--with-alsactl-home=/var/run/alsa \
 			--with-systemdsystemunitdir=/lib/systemd/system \
 			--disable-alsaconf
 
