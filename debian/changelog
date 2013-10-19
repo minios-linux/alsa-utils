@@ -1,3 +1,9 @@
+alsa-utils (1.0.27.2-2) UNRELEASED; urgency=low
+
+  * NOT RELEASED YET
+
+ -- Jordi Mallach <jordi@debian.org>  Sat, 19 Oct 2013 12:13:25 +0200
+
 alsa-utils (1.0.27.2-1) unstable; urgency=low
 
   * New upstream release.
@@ -7,7 +13,7 @@ alsa-utils (1.0.27.2-1) unstable; urgency=low
   * Add systemd_service_typo.patch from git: fix typo in service file.
   * Add alsactl_home.patch: Add a new configure switch that allows to
     configure the value of $HOME for alsactl invocations.
-  * Pass --with-alsactl-home=/var/run/alsa to configure, to avoid
+  * Pass --with-alsactl-home-dir=/var/run/alsa to configure, to avoid
     autospawned pulseaudio littering / (closes: #712980).
   * Hardcode the same in the sysvinit script.
   * Add systemd_restore_condition.patch: Check for the existance of the
