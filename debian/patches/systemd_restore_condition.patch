@@ -1,3 +1,7 @@
+Author: Jordi Mallach <jordi@debian.org>
+Description: Check for the existance of the state file before doing anything.
+Forwarded: no
+
 Index: alsa-utils-1.0.27.2/alsactl/Makefile.am
 ===================================================================
 --- alsa-utils-1.0.27.2.orig/alsactl/Makefile.am	2013-10-19 11:40:08.188312714 +0200
