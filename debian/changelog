@@ -1,7 +1,17 @@
-alsa-utils (1.0.27.2-2) UNRELEASED; urgency=medium
+alsa-utils (1.0.28-1) UNRELEASED; urgency=medium
 
+  [ Jordi Mallach ]
   * Drop Recommends on alsa-base and tighten kmod dependency to >= 17-1~.
   * Bump Standards-Version to 3.9.5 (no changes needed).
+
+  [ Luke Yelavich ]
+  * New upstream release
+  * Dropped patches, applied upstream:
+    - aplay_fix_off_by_one_errors.patch
+    - systemd_service_typo.patch
+  * Refreshed patches:
+    - alsactl_home.patch
+    - debian/patches/systemd_restore_condition.patch
 
  -- Jordi Mallach <jordi@debian.org>  Wed, 21 May 2014 10:22:00 +0200
 

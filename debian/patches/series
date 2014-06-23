@@ -1,4 +1,2 @@
-aplay_fix_off_by_one_errors.patch
-systemd_service_typo.patch
 alsactl_home.patch
 systemd_restore_condition.patch

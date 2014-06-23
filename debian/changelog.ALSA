@@ -1,3 +1,80 @@
+Changelog between 1.0.27.1 and 1.0.28 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.27.1_v1.0.28)
+(Reformated as ASCII text)
++++++++++++++++++++++++++++++++++++++++++++
+
+* alsa-utils
+
+  * Core
+    Release v1.0.28
+    alsactl: Do not run udev rule before datadir/sbindir are both mounted
+    configure.ac: cosmetic change
+    Modernize configure.ac
+    configure.in -> configure.ac rename
+    Makefiles - use AM_CPPFLAGS instead INCLUDES
+    configure: add --with-lock-dir option
+    configure: detect udevdir via pkg-config, fallback to /lib/udev/rules.d
+
+  * /include/Makefile.am
+    configure.in -> configure.ac rename
+
+  * ALSA Control (alsactl)
+    alsactl: Fixup test for mydatadir/sbindir
+    alsactl: Do not run udev rule before datadir/sbindir are both mounted
+    alsactl: add -L (no-lock) and change -D (lock-dir) to -O (state-lock-file)
+    configure: add --with-lock-dir option
+    alsactl: Store lockfile in /var/lock, add -D option to specify the lock dir
+    alsa-restore.rules: refer to correct attr
+    alsactl: Fix the va_list initialization in cerror_() and dbg_()
+    alsactl: monitor all cards as default
+    alsactl: Fix REMOVE event handling in monitor command
+    alsactl: Add monitor command
+    alsactl: alsa-state.service - fix typo (rkill -> kill)
+
+  * ALSA RawMidi Utility (amidi)
+    Makefiles - use AM_CPPFLAGS instead INCLUDES
+
+  * Speaker Test
+    speaker-test: update man page for new -X arg, also consistency fixes
+    speaker-test: add --force-frequency option to allow hz outside range
+    speaker-test: Show out-of-chmap channels as Unknown
+    speaker-test: Always show chmap channel names if available
+    speaker-test: Fix chmapped channel selection without specified chmap
+
+  * aconnect
+    fix aconnect -l option
+
+  * alsaconf
+    alsaconf: update gentoo to use modprobe.d method as everyone else
+    alsaconf: support newer m-i-t and kmod
+
+  * alsaloop
+    Makefiles - use AM_CPPFLAGS instead INCLUDES
+    alsaloop: pcmjob.c: use portable way to initialize recursive mutex
+    alsaloop: add -z,--syslog option to use syslog for errors
+    alsaloop: fix wrong alias for signal.h
+
+  * alsamixer
+    Makefiles - use AM_CPPFLAGS instead INCLUDES
+
+  * alsaucm
+    Makefiles - use AM_CPPFLAGS instead INCLUDES
+
+  * amixer
+    Makefiles - use AM_CPPFLAGS instead INCLUDES
+    amixer: fix indentation when printing container TLV contents
+    amixer: actually print all TLVs in a container TLV
+
+  * aplay/arecord
+    aplay: Fix VU-meter stdout/stderr mess
+    aplay/arecord: Add more in_aborting checks to read/write loops
+    aplay: fix timespec to msec conversion
+    aplay: fix pcm_read() return value
+    aplay: fix two off by one errors
+
+  * gitcompile
+    configure.in -> configure.ac rename
+
 Changelog between 1.0.27 and 1.0.27.1 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.27_v1.0.27.1)
 (Reformated as ASCII text)
