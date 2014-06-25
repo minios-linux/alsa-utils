@@ -11,7 +11,7 @@ alsa-utils (1.0.28-1) UNRELEASED; urgency=medium
     - systemd_service_typo.patch
   * Refreshed patches:
     - alsactl_home.patch
-    - debian/patches/systemd_restore_condition.patch
+    - systemd_restore_condition.patch
 
  -- Jordi Mallach <jordi@debian.org>  Wed, 21 May 2014 10:22:00 +0200
 
