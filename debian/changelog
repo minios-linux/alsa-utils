@@ -1,4 +1,4 @@
-alsa-utils (1.0.28-1) UNRELEASED; urgency=medium
+alsa-utils (1.0.28-1) unstable; urgency=medium
 
   [ Jordi Mallach ]
   * Drop Recommends on alsa-base and tighten kmod dependency to >= 17-1~.
@@ -13,7 +13,7 @@ alsa-utils (1.0.28-1) UNRELEASED; urgency=medium
     - alsactl_home.patch
     - systemd_restore_condition.patch
 
- -- Jordi Mallach <jordi@debian.org>  Wed, 21 May 2014 10:22:00 +0200
+ -- Jordi Mallach <jordi@debian.org>  Fri, 04 Jul 2014 20:06:25 +0100
 
 alsa-utils (1.0.27.2-1) unstable; urgency=low
 
