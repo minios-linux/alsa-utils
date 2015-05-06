@@ -2,11 +2,11 @@ Author: Jordi Mallach <jordi@debian.org>
 Description: add new configure switch to set alsactl's homedir.
 Bug-Debian: http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=712980
 
-Index: alsa-utils-1.0.28/configure.ac
+Index: alsa-utils-1.0.29/configure.ac
 ===================================================================
---- alsa-utils-1.0.28.orig/configure.ac
-+++ alsa-utils-1.0.28/configure.ac
-@@ -344,6 +344,12 @@ AC_ARG_WITH([alsactl-pidfile-dir],
+--- alsa-utils-1.0.29.orig/configure.ac
++++ alsa-utils-1.0.29/configure.ac
+@@ -347,6 +347,12 @@ AC_ARG_WITH([alsactl-pidfile-dir],
          [ALSACTL_PIDFILE_DIR="/var/run"])
  AC_SUBST(ALSACTL_PIDFILE_DIR)
  
@@ -19,10 +19,10 @@ Index: alsa-utils-1.0.28/configure.ac
  AC_ARG_WITH([alsactl-daemonswitch],
          AS_HELP_STRING([--with-alsactl-daemonswitch=FILE], [File to test for the daemon mode]),
          [ALSACTL_DAEMONSWITCH="$withval"],
-Index: alsa-utils-1.0.28/alsactl/Makefile.am
+Index: alsa-utils-1.0.29/alsactl/Makefile.am
 ===================================================================
---- alsa-utils-1.0.28.orig/alsactl/Makefile.am
-+++ alsa-utils-1.0.28/alsactl/Makefile.am
+--- alsa-utils-1.0.29.orig/alsactl/Makefile.am
++++ alsa-utils-1.0.29/alsactl/Makefile.am
 @@ -45,6 +45,7 @@ endif
  edit = \
  	$(SED) -r -e 's,@sbindir\@,$(sbindir),g' \
@@ -31,10 +31,10 @@ Index: alsa-utils-1.0.28/alsactl/Makefile.am
  		  -e 's,@daemonswitch\@,$(ALSACTL_DAEMONSWITCH),g' \
  							< $< > $@ || rm $@
  
-Index: alsa-utils-1.0.28/alsactl/alsa-restore.service.in
+Index: alsa-utils-1.0.29/alsactl/alsa-restore.service.in
 ===================================================================
---- alsa-utils-1.0.28.orig/alsactl/alsa-restore.service.in
-+++ alsa-utils-1.0.28/alsactl/alsa-restore.service.in
+--- alsa-utils-1.0.29.orig/alsactl/alsa-restore.service.in
++++ alsa-utils-1.0.29/alsactl/alsa-restore.service.in
 @@ -13,5 +13,5 @@ Conflicts=shutdown.target
  
  [Service]
@@ -42,10 +42,10 @@ Index: alsa-utils-1.0.28/alsactl/alsa-restore.service.in
 -ExecStart=-@sbindir@/alsactl restore
 +ExecStart=-@sbindir@/alsactl -E HOME=@alsactlhome@ restore
  StandardOutput=syslog
-Index: alsa-utils-1.0.28/alsactl/alsa-state.service.in
+Index: alsa-utils-1.0.29/alsactl/alsa-state.service.in
 ===================================================================
---- alsa-utils-1.0.28.orig/alsactl/alsa-state.service.in
-+++ alsa-utils-1.0.28/alsactl/alsa-state.service.in
+--- alsa-utils-1.0.29.orig/alsactl/alsa-state.service.in
++++ alsa-utils-1.0.29/alsactl/alsa-state.service.in
 @@ -13,5 +13,5 @@ Conflicts=shutdown.target
  
  [Service]
@@ -54,10 +54,10 @@ Index: alsa-utils-1.0.28/alsactl/alsa-state.service.in
 -ExecStop=-@sbindir@/alsactl -s kill save_and_quit
 +ExecStart=-@sbindir@/alsactl -E HOME=@alsactlhome@ -s -n 19 -c rdaemon
 +ExecStop=-@sbindir@/alsactl -E HOME=@alsactlhome@ -s kill save_and_quit
-Index: alsa-utils-1.0.28/alsactl/alsa-store.service.in
+Index: alsa-utils-1.0.29/alsactl/alsa-store.service.in
 ===================================================================
---- alsa-utils-1.0.28.orig/alsactl/alsa-store.service.in
-+++ alsa-utils-1.0.28/alsactl/alsa-store.service.in
+--- alsa-utils-1.0.29.orig/alsactl/alsa-store.service.in
++++ alsa-utils-1.0.29/alsactl/alsa-store.service.in
 @@ -11,5 +11,5 @@ Before=shutdown.target
  
  [Service]
@@ -65,10 +65,10 @@ Index: alsa-utils-1.0.28/alsactl/alsa-store.service.in
 -ExecStart=@sbindir@/alsactl store
 +ExecStart=@sbindir@/alsactl -E HOME=@alsactlhome@ store
  StandardOutput=syslog
-Index: alsa-utils-1.0.28/alsactl/90-alsa-restore.rules.in
+Index: alsa-utils-1.0.29/alsactl/90-alsa-restore.rules.in
 ===================================================================
---- alsa-utils-1.0.28.orig/alsactl/90-alsa-restore.rules.in
-+++ alsa-utils-1.0.28/alsactl/90-alsa-restore.rules.in
+--- alsa-utils-1.0.29.orig/alsactl/90-alsa-restore.rules.in
++++ alsa-utils-1.0.29/alsactl/90-alsa-restore.rules.in
 @@ -2,7 +2,7 @@ ACTION=="add", SUBSYSTEM=="sound", KERNE
  GOTO="alsa_restore_end"
  

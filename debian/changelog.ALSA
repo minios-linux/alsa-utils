@@ -1,3 +1,46 @@
+Changelog between 1.0.28 and 1.0.29 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.28_v1.0.29)
+(Reformated as ASCII text)
++++++++++++++++++++++++++++++++++++++++++++
+
+* alsa-utils
+
+  * Core
+    Release v1.0.29
+    configure: allow conditional compilation of alsaucm
+    Add missing alsa-info entry to the root Makefile.am
+    Add alsa-info.sh to alsa-utils repo
+
+  * ALSA Control (alsactl)
+    alsactl/init: Add "Line Out" to list of outputs to initialize
+    alsactl/init: Change the "basic rules" description
+    alsactl: add missing state_unlock() call
+    alsactl: coverity - missing_va_end – va_end was not called for "ap"
+    monitor: fix clang warning - Declared variable-length array (VLA) has zero size
+    alsactl: aded missing monitor() prototype
+    alsactl: Fix the file locking routines (for the state management)
+    alsactl: save state - do not call rename for stdio
+
+  * Speaker Test
+    speaker-test: fix simple signess assignment warning
+    speaker-test: Add missing draining at the end
+
+  * alsa-info.sh
+    alsa-info.sh: add script to EXTRA_DIST (automake)
+    alsa-info: Refactor "withall" logic
+    alsa-info: Make sure all full script is run even with "output" option
+    Add alsa-info.sh to alsa-utils repo
+
+  * alsamixer
+    alsamixer: include missing mixer_controls.h
+
+  * amixer
+    amixer: Parse the value more strictly
+    amixer: Make "dB" case-insensitive in set commands
+
+  * aplay/arecord
+    Revert "aplay: fix pcm_read() return value"
+
 Changelog between 1.0.27.1 and 1.0.28 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.27.1_v1.0.28)
 (Reformated as ASCII text)
