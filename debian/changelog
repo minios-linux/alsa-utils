@@ -1,9 +1,11 @@
-alsa-utils (1.0.29-1) UNRELEASED; urgency=medium
+alsa-utils (1.0.29-1) unstable; urgency=medium
 
   [ Jordi Mallach ]
   * Add udev_test_alsactl.patch: add a test to the udev ruleset to check
     for /usr/sbin/alsactl, as it might not be available at boot time on
-    separate /usr systems.
+    separate /usr systems (closes: #713916).
+  * Add Luke Yelavich to Uploaders.
+  * Bump Standards-Version to 3.9.6.
 
   [ Luke Yelavich ]
   * New upstream release
@@ -11,7 +13,7 @@ alsa-utils (1.0.29-1) UNRELEASED; urgency=medium
     - alsactl_home.patch
   * Update changelog.ALSA
 
- -- Luke Yelavich <themuso@ubuntu.com>  Wed, 06 May 2015 13:25:03 +1000
+ -- Jordi Mallach <jordi@debian.org>  Thu, 02 Jul 2015 14:15:00 +0200
 
 alsa-utils (1.0.28-1) unstable; urgency=medium
 
