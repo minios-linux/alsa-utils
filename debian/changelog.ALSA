@@ -1,3 +1,63 @@
+Changelog between 1.0.29 and 1.1.0 releases
+(http://www.alsa-project.org/main/index.php/Changes_v1.0.29_v1.1.0)
+(Reformatted as ASCII text)
++++++++++++++++++++++++++++++++++++++++++++
+
+* alsa-utils
+
+  * Core
+    Release v1.1.0
+    bat: don't link all binaries with fftw library, add missing header
+    configure.ac: check for fftw3/m(sqrtf)/pthread only when BAT is enabled
+    build: Do not try to detect cross-compiler
+    BAT: Add Makefile and configures
+    topology: Add command line topology tool to build topology binaries
+
+  * ALSA Control (alsactl)
+    alsactl: Manage both save and restore in a single unit
+    alsactl: Add path condition to alsa-store and alsa-restore services
+    alsactl: terminate readlink result string
+
+  * Speaker Test
+    speaker-test: fix option ordering
+    speaker-test: Add option to specify signal scale
+
+  * alsa-info.sh
+    alsa-info: Don't try update when wget isn't available
+
+  * alsatplg (topology)
+    topology: Add command line topology tool to build topology binaries
+
+  * alsaucm
+    alsaucm: Drop localbuild hacks
+
+  * amixer
+    amixer: expand local storage for item name according to kernel code
+    amixer: Don't set only the first item in sset_enum()
+
+  * aplay/arecord
+    aplay: fix VU meter for S24_LE etc formats
+    arecord: Remove only regular files
+    aplay: Fix uninterruptible aplay
+    aplay: Fix type for signal flag
+
+  * bat (basic audio tester)
+    bat: add all headers to noinst_HEADERS
+    bat: don't link all binaries with fftw library, add missing header
+    BAT: Add missing locale.h header
+    BAT: Add man page
+    BAT: Use dynamic temp file
+    BAT: Change comments and interface of usage()
+    BAT: Use colon instead of comma for separation
+    BAT: Remove redundant message strings
+    BAT: Add Makefile and configures
+    BAT: Add spectrum analysis functions
+    BAT: Add converting functions
+    BAT: Add signal generator
+    BAT: Add playback and record functions
+    BAT: Add common definitions and functions
+    BAT: Add initial functions
+
 Changelog between 1.0.28 and 1.0.29 releases
 (http://www.alsa-project.org/main/index.php/Changes_v1.0.28_v1.0.29)
 (Reformated as ASCII text)

@@ -10,21 +10,12 @@ Description: Do not force a StandardOutput definition.
 Bug-Debian: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=741123
 Forwarded: no
 
-Index: alsa-utils-1.0.28/alsactl/alsa-restore.service.in
+Index: alsa-utils-1.1.0/alsactl/alsa-restore.service.in
 ===================================================================
---- alsa-utils-1.0.28.orig/alsactl/alsa-restore.service.in
-+++ alsa-utils-1.0.28/alsactl/alsa-restore.service.in
-@@ -15,4 +15,3 @@ Conflicts=shutdown.target
- [Service]
- Type=oneshot
+--- alsa-utils-1.1.0.orig/alsactl/alsa-restore.service.in
++++ alsa-utils-1.1.0/alsactl/alsa-restore.service.in
+@@ -15,4 +15,3 @@ Type=oneshot
+ RemainAfterExit=true
  ExecStart=-@sbindir@/alsactl -E HOME=@alsactlhome@ restore
--StandardOutput=syslog
-Index: alsa-utils-1.0.28/alsactl/alsa-store.service.in
-===================================================================
---- alsa-utils-1.0.28.orig/alsactl/alsa-store.service.in
-+++ alsa-utils-1.0.28/alsactl/alsa-store.service.in
-@@ -12,4 +12,3 @@ Before=shutdown.target
- [Service]
- Type=oneshot
- ExecStart=@sbindir@/alsactl -E HOME=@alsactlhome@ store
+ ExecStop=-@sbindir@/alsactl -E HOME=@alsactlhome@ store
 -StandardOutput=syslog

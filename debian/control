@@ -12,6 +12,7 @@ Build-Depends: autotools-dev,
                libasound2-dev (>= 1.0.27),
                libncursesw5-dev,
                libsamplerate-dev,
+               libfftw3-dev,
                pkg-config,
                xmlto
 Standards-Version: 3.9.6
