@@ -12,6 +12,7 @@ alsa-utils (1.1.0-1) unstable; urgency=medium
 
   [ Jordi Mallach ]
   * Use https for Vcs-Browser.
+  * Install alsa-info.sh as alsa-info, without a suffix.
 
  -- Jordi Mallach <jordi@debian.org>  Tue, 02 Feb 2016 00:12:38 +0100
 

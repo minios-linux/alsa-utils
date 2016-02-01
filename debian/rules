@@ -14,6 +14,7 @@ override_dh_auto_install:
 
 # Kill *.la files, and make sure we install everything else
 override_dh_install:
+	mv debian/tmp/usr/sbin/alsa-info.sh debian/tmp/usr/sbin/alsa-info
 	dh_install -Xusr/share/man/fr --fail-missing
 
 override_dh_installchangelogs:
