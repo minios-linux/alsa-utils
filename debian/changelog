@@ -2,7 +2,7 @@ alsa-utils (1.1.0-1) unstable; urgency=medium
 
   [ Elimar Riesebieter ]
   * Pass --with-alsactl-home-dir=/run/alsa to configure to provide the sockets
-    even /var is mounted from a seperated partition. [closes: #800342)
+    even /var is mounted from a separated partition. [closes: #800342)
 
   [ Luke Yelavich ]
   * New upstream release
