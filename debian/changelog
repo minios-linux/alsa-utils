@@ -1,4 +1,4 @@
-alsa-utils (1.1.0-1) UNRELEASED; urgency=medium
+alsa-utils (1.1.0-1) unstable; urgency=medium
 
   [ Elimar Riesebieter ]
   * Pass --with-alsactl-home-dir=/run/alsa to configure to provide the sockets
@@ -10,7 +10,10 @@ alsa-utils (1.1.0-1) UNRELEASED; urgency=medium
   * debian/control: Add libfftw3-dev build dependency
   * Refresh systemd patches
 
- -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 24 Oct 2015 10:10:44 +0200
+  [ Jordi Mallach ]
+  * Use https for Vcs-Browser.
+
+ -- Jordi Mallach <jordi@debian.org>  Tue, 02 Feb 2016 00:12:38 +0100
 
 alsa-utils (1.0.29-1) unstable; urgency=medium
 
