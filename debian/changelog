@@ -1,3 +1,13 @@
+alsa-utils (1.1.0-2) UNRELEASED; urgency=medium
+
+  [ Elimar Riesebieter ]
+  * Introduced alsabat.patch to solve name conflict for bat binary and manpage.
+    Patch was cherry picked from alsa-util git repo.
+    Thanks to "Lu, Han" <han.lu@intel.com>.
+    [closes: #813473, #813479, #813528, #813563]
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Thu, 04 Feb 2016 08:43:51 +0100
+
 alsa-utils (1.1.0-1) unstable; urgency=medium
 
   [ Elimar Riesebieter ]
