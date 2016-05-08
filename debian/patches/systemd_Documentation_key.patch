@@ -12,7 +12,7 @@ index 2884098..f421505 100644
 +Documentation=man:alsactl(1)
  ConditionPathExists=!@daemonswitch@
  ConditionPathExistsGlob=/dev/snd/control*
- After=alsa-state.service
+ ConditionPathExists=@asoundstatedir@/asound.state
 diff --git a/alsactl/alsa-state.service.in b/alsactl/alsa-state.service.in
 index f1321d6..a6bacca 100644
 --- a/alsactl/alsa-state.service.in

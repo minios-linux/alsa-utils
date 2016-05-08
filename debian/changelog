@@ -9,6 +9,7 @@ alsa-utils (1.1.1-1) UNRELEASED; urgency=medium
   * Cancel alsabat.patch. Applied upstream.
   * Install alsabat-test.sh as alsabat-test, without a suffix.
   * Bump Standards-Version to 3.9.6.
+  * Introduced git log as upstreams changelog.
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 08 May 2016 17:19:55 +0200
 
