@@ -2,3 +2,5 @@ alsactl_home.patch
 systemd_restore_condition.patch
 systemd_standardoutput.patch
 udev_test_alsactl.patch
+spellfixes.patch
+systemd_Documentation_key.patch
