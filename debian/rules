@@ -1,4 +1,7 @@
 #!/usr/bin/make -f
+DEB_HOST_MULTIARCH ?= $(shell dpkg-architecture -qDEB_HOST_MULTIARCH)
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
 %:
 	dh $@ --with autoreconf
 
@@ -15,6 +18,7 @@ override_dh_auto_install:
 # Kill *.la files, and make sure we install everything else
 override_dh_install:
 	mv debian/tmp/usr/sbin/alsa-info.sh debian/tmp/usr/sbin/alsa-info
+	mv debian/tmp/usr/sbin/alsabat-test.sh debian/tmp/usr/sbin/alsabat-test
 	dh_install -Xusr/share/man/fr --fail-missing
 
 override_dh_installchangelogs:

@@ -6,6 +6,8 @@ alsa-utils (1.1.1-1) UNRELEASED; urgency=medium
     (closes: 822324)
   * Corrected download link in copyright.
   * Cancel alsabat.patch. Applied upstream.
+  * Install alsabat-test.sh as alsabat-test, without a suffix.
+  * Bump Standards-Version to 3.9.6.
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 08 May 2016 17:19:55 +0200
 
