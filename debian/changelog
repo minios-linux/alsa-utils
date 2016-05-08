@@ -5,6 +5,7 @@ alsa-utils (1.1.1-1) UNRELEASED; urgency=medium
   * Removed invalid paragraph about upstreams bugtracker from copyright.
     (closes: 822324)
   * Corrected download link in copyright.
+  * Enabled hardening=+all
   * Cancel alsabat.patch. Applied upstream.
   * Install alsabat-test.sh as alsabat-test, without a suffix.
   * Bump Standards-Version to 3.9.6.
