@@ -1,3 +1,63 @@
+commit 675619eb295f8eb35903ef227e6939a86d8c1e7f
+Author: Jaroslav Kysela <perex@perex.cz>
+
+    Release v1.1.2
+
+commit 81eb2168078a83ebc5e283f677e44f021b2edc96
+Author: Vinod Koul <vinod.koul@intel.com>
+
+    alsabat: make snr_is_valid static
+
+commit 9dee2da0afa39699a57e533169cb6c1cade8fe37
+Author: Lu, Han <han.lu@intel.com>
+
+    alsabat: fix a missing break in switch
+
+commit 0cfe4066189fcc2e37decabf4e3165409a28dac1
+Author: Lu, Han <han.lu@intel.com>
+
+    alsabat: add noise detection
+
+commit e1b7a5f3769803759c50d1b189160b9f9f03b36e
+Author: Lu, Han <han.lu@intel.com>
+
+    alsabat: add a single channel sine wave generator
+
+commit e0c1c86a90ebefb681c01f5c9571f3157cab5c34
+Author: Lu, Han <han.lu@intel.com>
+
+    alsabat: add channels parameter for adjust_waveform()
+
+commit 09cb66f40c99a9ea90ceea6d00a87faf092628e0
+Author: Lu, Han <han.lu@intel.com>
+
+    alsabat: align the data type on float
+
+commit 4157528808e992d0b280f9f9bd8df7d6c81176e5
+Author: vivian,zhang <vivian.zhang@intel.com>
+
+    alsabat: add round trip audio latency test
+
+commit 2b3adf8668ab4e0e57168725f2562006bb5472ef
+Author: Lu, Han <han.lu@intel.com>
+
+    alsabat: fix a possible memory leak
+
+commit 9e196efda4463452db51e295cd57bbf0bdaa4715
+Author: vivian,zhang <vivian.zhang@intel.com>
+
+    alsabat: add buffer size and period size settings
+
+commit 569f2c116ee30de8a16fef0822e13dd33a41f33e
+Author: Lu, Han <han.lu@intel.com>
+
+    alsabat: add terminate status check for capture thread
+
+commit 85827fbb642463ab724a9471a7a88f93fa2a217d
+Author: David Fries <David@Fries.net>
+
+    aplay: fix lurking capture file overwrite bug
+
 commit 96db90e98a6040f680f4ebca1880268a2e1ab6cc
 Author: Jaroslav Kysela <perex@perex.cz>
 
