@@ -2,6 +2,7 @@ alsa-utils (1.1.2-1) unstable; urgency=medium
 
   * New upstream release.
   * Updated changelog.ALSA
+  * Formatted debian/copyright as DEP5.
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Wed, 03 Aug 2016 16:55:45 +0200
 
