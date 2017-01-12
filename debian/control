@@ -5,14 +5,12 @@ Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>
 Uploaders: Jordi Mallach <jordi@debian.org>,
            Elimar Riesebieter <riesebie@lxtec.de>,
            Luke Yelavich <themuso@ubuntu.com>
-Build-Depends: autotools-dev,
-               debhelper (>= 9),
-               dh-autoreconf,
-               autopoint,
+Build-Depends: autopoint,
+               debhelper (>= 10),
                libasound2-dev (>= 1.0.27),
+               libfftw3-dev,
                libncursesw5-dev,
                libsamplerate-dev,
-               libfftw3-dev,
                pkg-config,
                xmlto
 Standards-Version: 3.9.8
@@ -24,8 +22,8 @@ Package: alsa-utils
 Architecture: linux-any
 Multi-Arch: foreign
 Provides: audio-mixer
-Depends: lsb-base (>= 3.0-9),
-         kmod (>= 17-1~),
+Depends: kmod (>= 17-1~),
+         lsb-base (>= 3.0-9),
          whiptail | dialog,
          ${misc:Depends},
          ${shlibs:Depends}
