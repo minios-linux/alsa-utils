@@ -11,6 +11,14 @@ alsa-utils (1.1.3-1) UNRELEASED; urgency=medium
   * Applied wrap-and-sort.
   * Updated changelog.ALSA.
   * Removed unused lintian-override.
+  * Introduced do-not-check-for-sys-kernel-uevent_helper.patch. alsactl checks
+    for /sys/kernel/uevent_helper which is deprecated on newer systems and not
+    provided by Debian kernels. The error message is confusing. [closes: 807032]
+  * systemd_restore_condition.patch puts
+    ConditionPathExists=/var/lib/alsa/asound.state to
+    /lib/system/systemd/alsa-store.service. On a fresh install asound.state
+    doesn't exist. The service doesn't run. Skip the patch. Thanks to Dan
+    Jacobson for the hint. [closes: 851227]
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Thu, 12 Jan 2017 11:58:40 +0100
 

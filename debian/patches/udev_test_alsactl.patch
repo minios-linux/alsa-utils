@@ -5,10 +5,10 @@ Description: Test for availability of alsactl before restoring.
 Forwarded: no
 Bug-Debian: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=713916
 
-Index: alsa-utils-1.0.28/alsactl/90-alsa-restore.rules.in
+Index: alsa-utils-1.1.3/alsactl/90-alsa-restore.rules.in
 ===================================================================
---- alsa-utils-1.0.28.orig/alsactl/90-alsa-restore.rules.in
-+++ alsa-utils-1.0.28/alsactl/90-alsa-restore.rules.in
+--- alsa-utils-1.1.3.orig/alsactl/90-alsa-restore.rules.in
++++ alsa-utils-1.1.3/alsactl/90-alsa-restore.rules.in
 @@ -2,7 +2,7 @@ ACTION=="add", SUBSYSTEM=="sound", KERNE
  GOTO="alsa_restore_end"
  

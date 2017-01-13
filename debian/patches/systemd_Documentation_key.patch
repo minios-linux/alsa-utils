@@ -1,10 +1,10 @@
 Author: Elimar Riesebieter <riesebie@lxtec.de>
 Description: Add Documentaion key to systemd service files.
 
-diff --git a/alsactl/alsa-restore.service.in b/alsactl/alsa-restore.service.in
-index 2884098..f421505 100644
---- a/alsactl/alsa-restore.service.in
-+++ b/alsactl/alsa-restore.service.in
+Index: alsa-utils-1.1.3/alsactl/alsa-restore.service.in
+===================================================================
+--- alsa-utils-1.1.3.orig/alsactl/alsa-restore.service.in
++++ alsa-utils-1.1.3/alsactl/alsa-restore.service.in
 @@ -5,6 +5,7 @@
  
  [Unit]
@@ -12,11 +12,11 @@ index 2884098..f421505 100644
 +Documentation=man:alsactl(1)
  ConditionPathExists=!@daemonswitch@
  ConditionPathExistsGlob=/dev/snd/control*
- ConditionPathExists=@asoundstatedir@/asound.state
-diff --git a/alsactl/alsa-state.service.in b/alsactl/alsa-state.service.in
-index f1321d6..a6bacca 100644
---- a/alsactl/alsa-state.service.in
-+++ b/alsactl/alsa-state.service.in
+ After=alsa-state.service
+Index: alsa-utils-1.1.3/alsactl/alsa-state.service.in
+===================================================================
+--- alsa-utils-1.1.3.orig/alsactl/alsa-state.service.in
++++ alsa-utils-1.1.3/alsactl/alsa-state.service.in
 @@ -5,6 +5,7 @@
  
  [Unit]
