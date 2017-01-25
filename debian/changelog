@@ -3,6 +3,7 @@ alsa-utils (1.1.3-2) UNRELEASED; urgency=medium
   * Add missing alsaucm manpage. The respective alsaucm.rst file is missing in
     the source tarball. The file is replaced by a patch for now. Should be
     fixed in next alsa-utils release. Thanks Antonio Ospite for the patch.
+    [closes: 852299]
   * Added python-docutils to Build-Depends. It is needed to build the alsaucm
     manpage.
 
