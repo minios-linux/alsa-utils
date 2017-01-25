@@ -11,6 +11,7 @@ Build-Depends: debhelper (>= 10),
                libncursesw5-dev,
                libsamplerate-dev,
                pkg-config,
+               python-docutils,
                xmlto
 Standards-Version: 3.9.8
 Homepage: https://www.alsa-project.org/

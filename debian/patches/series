@@ -4,3 +4,4 @@ udev_test_alsactl.patch
 spellfixes.patch
 systemd_Documentation_key.patch
 do-not-check-for-sys-kernel-uevent_helper.patch
+add_missing_alsaucm_man_page.patch
