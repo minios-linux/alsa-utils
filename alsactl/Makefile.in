@@ -254,6 +254,8 @@ SND_UTIL_MINOR = @SND_UTIL_MINOR@
 SND_UTIL_SUBMINOR = @SND_UTIL_SUBMINOR@
 SND_UTIL_VERSION = @SND_UTIL_VERSION@
 STRIP = @STRIP@
+SYSTEMD_CFLAGS = @SYSTEMD_CFLAGS@
+SYSTEMD_LIBS = @SYSTEMD_LIBS@
 TESTSOUND = @TESTSOUND@
 USE_NLS = @USE_NLS@
 VERSION = @VERSION@
@@ -343,6 +345,7 @@ edit = \
 	$(SED) -r -e 's,@sbindir\@,$(sbindir),g' \
 		  -e 's,@mydatadir\@,$(mydatadir),g' \
 		  -e 's,@daemonswitch\@,$(ALSACTL_DAEMONSWITCH),g' \
+		  -e 's,@asoundrcfile\@,$(ASOUND_STATE_DIR)/asound.state,g' \
 							< $< > $@ || rm $@
 
 CLEANFILES = \
@@ -1016,8 +1019,8 @@ uninstall-man: uninstall-man1 uninstall-man7
 
 @HAVE_SYSTEMD_TRUE@install-data-hook:
 @HAVE_SYSTEMD_TRUE@	$(MKDIR_P) -m 0755 \
-@HAVE_SYSTEMD_TRUE@		$(DESTDIR)$(systemdsystemunitdir)/basic.target.wants
-@HAVE_SYSTEMD_TRUE@	( cd $(DESTDIR)$(systemdsystemunitdir)/basic.target.wants && \
+@HAVE_SYSTEMD_TRUE@		$(DESTDIR)$(systemdsystemunitdir)/sound.target.wants
+@HAVE_SYSTEMD_TRUE@	( cd $(DESTDIR)$(systemdsystemunitdir)/sound.target.wants && \
 @HAVE_SYSTEMD_TRUE@		rm -f alsa-state.service alsa-restore.service && \
 @HAVE_SYSTEMD_TRUE@		$(LN_S) ../alsa-state.service alsa-state.service && \
 @HAVE_SYSTEMD_TRUE@		$(LN_S) ../alsa-restore.service alsa-restore.service)
