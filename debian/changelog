@@ -9,6 +9,7 @@ alsa-utils (1.1.3-2) UNRELEASED; urgency=medium
     manpage.
 
   [ Jordi Mallach ]
+  * New upstream release.
   * Update Vcs-* fields to reflect conversion to Git and move to
     salsa.d.o.
   * Add debian/gbp.conf with current git repo layout options.
