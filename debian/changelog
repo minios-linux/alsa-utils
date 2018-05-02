@@ -16,6 +16,7 @@ alsa-utils (1.1.6-1) UNRELEASED; urgency=medium
   * Update to debhelper compat v11.
   * Switch from dh_install --list-missing to dh_missing --list-missing.
   * Correct several typos in debian/copyright.
+  * Drop alsaucm manpage patch, included upstream.
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Wed, 25 Jan 2017 08:28:29 +0100
 
