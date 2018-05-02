@@ -19,7 +19,10 @@ override_dh_auto_install:
 override_dh_install:
 	mv debian/tmp/usr/sbin/alsa-info.sh debian/tmp/usr/sbin/alsa-info
 	mv debian/tmp/usr/sbin/alsabat-test.sh debian/tmp/usr/sbin/alsabat-test
-	dh_install -Xusr/share/man/fr --fail-missing
+	dh_install -Xusr/share/man/fr
+
+override_dh_missing:
+	dh_missing --fail-missing
 
 override_dh_installchangelogs:
 	dh_installchangelogs debian/changelog.ALSA
