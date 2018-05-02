@@ -13,6 +13,7 @@ alsa-utils (1.1.6-1) UNRELEASED; urgency=medium
   * Update Vcs-* fields to reflect conversion to Git and move to
     salsa.d.o.
   * Add debian/gbp.conf with current git repo layout options.
+  * Update to debhelper compat v11.
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Wed, 25 Jan 2017 08:28:29 +0100
 
