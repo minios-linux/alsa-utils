@@ -17,6 +17,7 @@ alsa-utils (1.1.6-1) UNRELEASED; urgency=medium
   * Switch from dh_install --list-missing to dh_missing --list-missing.
   * Correct several typos in debian/copyright.
   * Drop alsaucm manpage patch, included upstream.
+  * Update to Standards-Version 4.1.4.
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Wed, 25 Jan 2017 08:28:29 +0100
 
