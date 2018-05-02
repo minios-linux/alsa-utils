@@ -18,6 +18,7 @@ alsa-utils (1.1.6-1) UNRELEASED; urgency=medium
   * Correct several typos in debian/copyright.
   * Drop alsaucm manpage patch, included upstream.
   * Update to Standards-Version 4.1.4.
+  * Drop obsolete systemd_standardoutput.patch, and refresh the rest.
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Wed, 25 Jan 2017 08:28:29 +0100
 
