@@ -12,6 +12,7 @@ Build-Depends: debhelper (>= 11~),
                libsamplerate-dev,
                pkg-config,
                python-docutils,
+               systemd,
                xmlto
 Standards-Version: 4.1.4
 Homepage: https://www.alsa-project.org/
