@@ -1,5 +1,5 @@
 Author: Elimar Riesebieter <riesebie@lxtec.de>
-Description: Add Documentaion key to systemd service files.
+Description: Add Documentation key to systemd service files.
 
 Index: alsa-utils/alsactl/alsa-restore.service.in
 ===================================================================
