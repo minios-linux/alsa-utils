@@ -347,13 +347,13 @@ alsa-utils (1.0.23-5) unstable; urgency=low
   [ Elimar Riesebieter ]
   * Provide alsa-utils-udeb based on a patch from Samuel Thibault. Thanks.
     (closes: #613103)
-  * unmute_and_set_level "Master Front" "80%". Thanks Samuel Thibault. 
+  * unmute_and_set_level "Master Front" "80%". Thanks Samuel Thibault.
     (closes: #617347)
 
   [ Jordi Mallach ]
   * Add Section: debian-installer to new udeb.
   * Remove obsolete conflicts.
-  * Bump Standards-Version to 3.9.2 (no further changes). 
+  * Bump Standards-Version to 3.9.2 (no further changes).
 
  -- Jordi Mallach <jordi@debian.org>  Tue, 03 May 2011 13:58:35 +0200
 
@@ -903,7 +903,7 @@ alsa-utils (1.0.9+1.0.10rc1-1) experimental; urgency=low
 
 alsa-utils (1.0.9a-4) unstable; urgency=low
 
-  * Thomas Hood 
+  * Thomas Hood
     - Add set-default-soundcard from Ubuntu and consequently:
     - Add "python" to Dependencies
     - Conflict with udev << 0.060 since mixer-level-restore feature
@@ -1116,7 +1116,7 @@ alsa-utils (1.0.7-1) unstable; urgency=low
 
 alsa-utils (1.0.6-4) unstable; urgency=medium
 
-  * Thomas Hood: 
+  * Thomas Hood:
     - Tweak Description
     - Fix up copyright file
     - 92_debian_alsaconf_restore:
@@ -1128,7 +1128,7 @@ alsa-utils (1.0.6-4) unstable; urgency=medium
 
 alsa-utils (1.0.6-3) unstable; urgency=medium
 
-  * Thomas Hood: 
+  * Thomas Hood:
     - Add 10_alsaconf_lspci_401.  Anticipates upstream change.
       Adapt 20_alsaconf_lspci and 90_debian_alsaconf_paths accordingly.
     - modprobe-post-install:
@@ -1139,7 +1139,7 @@ alsa-utils (1.0.6-3) unstable; urgency=medium
 
 alsa-utils (1.0.6-2) unstable; urgency=low
 
-  * Thomas Hood: 
+  * Thomas Hood:
     - alsaconf.8
       + Describe new --config option
     - speaker-test.1
@@ -1630,7 +1630,7 @@ alsautils (0.4.1-5) unstable; urgency=low
 
 alsautils (0.4.1-4) unstable; urgency=low
 
-  * Changed the hard coding config_read dir. Note that this is a 
+  * Changed the hard coding config_read dir. Note that this is a
     temporary solution. (Closes: #49116)
 
  -- Masato Taruishi <taru@debian.org>  Fri,  5 Nov 1999 00:29:54 +0900
