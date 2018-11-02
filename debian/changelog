@@ -3,6 +3,7 @@ alsa-utils (1.1.7-1) UNRELEASED; urgency=medium
   * New upstream release.
   * Drop no longer needed python-docutils B-D.
   * Update watch file to version 4.
+  * Set Rules-Requires-Root to no.
 
  -- Jordi Mallach <jordi@debian.org>  Sat, 03 Nov 2018 00:44:25 +0100
 
