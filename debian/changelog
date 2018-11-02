@@ -1,8 +1,9 @@
-alsa-utils (1.1.6-2) UNRELEASED; urgency=medium
+alsa-utils (1.1.7-1) UNRELEASED; urgency=medium
 
+  * New upstream release.
   * Drop no longer needed python-docutils B-D.
 
- -- Jordi Mallach <jordi@debian.org>  Thu, 03 May 2018 10:53:38 +0200
+ -- Jordi Mallach <jordi@debian.org>  Sat, 03 Nov 2018 00:44:25 +0100
 
 alsa-utils (1.1.6-1) unstable; urgency=medium
 
