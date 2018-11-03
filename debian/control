@@ -11,6 +11,7 @@ Build-Depends: debhelper (>= 11~),
                libncursesw5-dev,
                libsamplerate-dev,
                pkg-config,
+               python-docutils,
                systemd,
                xmlto
 Standards-Version: 4.2.1
