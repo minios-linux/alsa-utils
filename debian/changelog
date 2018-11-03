@@ -1,4 +1,4 @@
-alsa-utils (1.1.7-1) UNRELEASED; urgency=medium
+alsa-utils (1.1.7-1) unstable; urgency=medium
 
   * New upstream release.
   * Update watch file to version 4.
@@ -9,7 +9,7 @@ alsa-utils (1.1.7-1) UNRELEASED; urgency=medium
   * Add new dh_installchangelogs override to avoid installing a
     useless upstream changelog.
 
- -- Jordi Mallach <jordi@debian.org>  Sat, 03 Nov 2018 00:44:25 +0100
+ -- Jordi Mallach <jordi@debian.org>  Sat, 03 Nov 2018 01:11:43 +0100
 
 alsa-utils (1.1.6-1) unstable; urgency=medium
 
