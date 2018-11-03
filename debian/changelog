@@ -6,8 +6,8 @@ alsa-utils (1.1.7-1) UNRELEASED; urgency=medium
   * Drop debian/changelog.ALSA and associated dh_installchangelogs
     override.
   * Update Standards-Version to 4.2.1.
-  * Add empty dh_installchangelogs override to avoid installing
-    a useless upstream changelog.
+  * Add new dh_installchangelogs override to avoid installing a
+    useless upstream changelog.
 
  -- Jordi Mallach <jordi@debian.org>  Sat, 03 Nov 2018 00:44:25 +0100
 

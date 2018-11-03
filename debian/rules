@@ -22,6 +22,7 @@ override_dh_install:
 	dh_install -Xusr/share/man/fr
 
 override_dh_installchangelogs:
+	dh_installchangelogs -XChangeLog
 
 override_dh_missing:
 	dh_missing --fail-missing
