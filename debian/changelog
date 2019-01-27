@@ -2,7 +2,13 @@ alsa-utils (1.1.8-1) UNRELEASED; urgency=medium
 
   * New upstream release.
   * Update Standards-Version to 4.3.0.
-  * Update patches as needed
+  * Update patches as needed.
+  * 'container-test' and 'mapper-test' for axfer take a long time.
+     They are designed to check robustness of internal
+     implementation of axfer and do not necessarily need to run in
+     a process of deb packaging. Let's suppress them.
+     Added a respective override_dh_auto_test directive.
+     Thanks Takashi Sakamoto for the hint.
 
  -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 27 Jan 2019 19:35:51 +0100
 
