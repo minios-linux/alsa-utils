@@ -1,3 +1,10 @@
+alsa-utils (1.1.8-1) UNRELEASED; urgency=medium
+
+  * New upstream release.
+  * Update Standards-Version to 4.3.0.
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sun, 27 Jan 2019 19:35:51 +0100
+
 alsa-utils (1.1.7-1) unstable; urgency=medium
 
   * New upstream release.
