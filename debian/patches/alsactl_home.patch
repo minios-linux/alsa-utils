@@ -6,7 +6,7 @@ Index: alsa-utils/configure.ac
 ===================================================================
 --- alsa-utils.orig/configure.ac
 +++ alsa-utils/configure.ac
-@@ -413,6 +413,12 @@ AC_ARG_WITH([alsactl-pidfile-dir],
+@@ -425,6 +425,12 @@ AC_ARG_WITH([alsactl-pidfile-dir],
          [ALSACTL_PIDFILE_DIR="/var/run"])
  AC_SUBST(ALSACTL_PIDFILE_DIR)
  
