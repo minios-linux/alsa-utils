@@ -3,3 +3,4 @@ udev_test_alsactl.patch
 spellfixes.patch
 systemd_Documentation_key.patch
 do-not-check-for-sys-kernel-uevent_helper.patch
+Fix-alsactl-to-restore-config.patch
