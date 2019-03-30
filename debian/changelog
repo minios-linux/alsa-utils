@@ -1,3 +1,13 @@
+alsa-utils (1.1.8-2) unstable; urgency=medium
+
+  * Introduce Fix-alsactl-to-restore-config.patch. Don't rely on undocumented
+    /etc/alsa/state-daemon.conf to start alsa-state.service.  alsa-restore.service
+    now will have an error code 99 the first time it runs. But after an reload of
+    the service or just a reboot both services will run smoothly.
+    [closes: #925455]
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Sat, 30 Mar 2019 10:18:40 +0100
+
 alsa-utils (1.1.8-1) unstable; urgency=medium
 
   * New upstream release.
