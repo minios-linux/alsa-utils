@@ -1,3 +1,13 @@
+alsa-utils (1.1.8-3) unstable; urgency=medium
+
+  * Don't run both systemd services in paralell.
+    Last release started both alsa-restore and alsa-state services concurrently.
+    Therefore removed Fix-alsactl-to-restore-config.patch and introduced
+    Don-t-run-both-systemd-services-in-paralell.patch. Thanks to Michael
+    Biebl for the hint.
+
+ -- Elimar Riesebieter <riesebie@lxtec.de>  Wed, 10 Apr 2019 14:05:53 +0200
+
 alsa-utils (1.1.8-2) unstable; urgency=medium
 
   * Introduce Fix-alsactl-to-restore-config.patch. Don't rely on undocumented
