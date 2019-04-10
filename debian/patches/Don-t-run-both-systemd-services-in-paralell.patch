@@ -1,0 +1,25 @@
+From f4df1d8bc5b54d2cbab1d93e6e7f64dbd97a7c7d Mon Sep 17 00:00:00 2001
+From: Elimar Riesebieter <riesebie@lxtec.de>
+Date: Wed, 10 Apr 2019 13:43:28 +0200
+Subject: [PATCH] Don't run both systemd services in paralell.
+
+Last release started both alsa-restore and alsa-state services concurrently.
+---
+ alsactl/alsa-restore.service.in | 1 -
+ 1 file changed, 1 deletion(-)
+
+diff --git a/alsactl/alsa-restore.service.in b/alsactl/alsa-restore.service.in
+index 38ffea7..3fd203a 100644
+--- a/alsactl/alsa-restore.service.in
++++ b/alsactl/alsa-restore.service.in
+@@ -8,7 +8,6 @@ Description=Save/Restore Sound Card State
+ Documentation=man:alsactl(1)
+ ConditionPathExists=!@daemonswitch@
+ ConditionPathExistsGlob=/dev/snd/control*
+-ConditionPathExists=@asoundrcfile@
+ 
+ [Service]
+ Type=oneshot
+-- 
+2.20.1
+
