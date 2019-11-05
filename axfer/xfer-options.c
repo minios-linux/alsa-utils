@@ -349,8 +349,11 @@ int xfer_options_parse_args(struct xfer_context *xfer,
 			xfer->multiple_cntrs = true;
 		else if (key == OPT_DUMP_HW_PARAMS)
 			xfer->dump_hw_params = true;
-		else if (key == '?')
+		else if (key == '?') {
+			free(l_opts);
+			free(s_opts);
 			return -EINVAL;
+		}
 		else if (key == OPT_MAX_FILE_TIME ||
 			 key == OPT_USE_STRFTIME ||
 			 key == OPT_PROCESS_ID_FILE ||
@@ -395,7 +398,7 @@ void xfer_options_calculate_duration(struct xfer_context *xfer,
 	uint64_t frame_count;
 
 	if (xfer->duration_seconds > 0) {
-		frame_count = xfer->duration_seconds * xfer->frames_per_second;
+		frame_count = (uint64_t)xfer->duration_seconds * (uint64_t)xfer->frames_per_second;
 		if (frame_count < *total_frame_count)
 			*total_frame_count = frame_count;
 	}

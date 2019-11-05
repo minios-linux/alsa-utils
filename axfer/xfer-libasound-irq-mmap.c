@@ -110,7 +110,7 @@ static int irq_mmap_process_frames(struct libasound_state *state,
 	// MEMO: either snd_pcm_avail_update() and snd_pcm_mmap_begin() can
 	// return the same number of available frames.
 	avail = snd_pcm_avail_update(state->handle);
-	if (avail < 0)
+	if ((snd_pcm_sframes_t)avail < 0)
 		return (int)avail;
 	if (*frame_count < avail)
 		avail = *frame_count;
