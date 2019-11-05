@@ -1,3 +1,9 @@
+alsa-utils (1.1.9-1) UNRELEASED; urgency=medium
+
+  * New upstream release.
+
+ -- Jordi Mallach <jordi@debian.org>  Tue, 05 Nov 2019 16:02:44 +0100
+
 alsa-utils (1.1.8-3) unstable; urgency=medium
 
   * Don't run alsa services paralell
