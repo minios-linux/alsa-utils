@@ -1,4 +1,5 @@
 alsactl_home.patch
+alsactl_xdg_runtime.patch
 udev_test_alsactl.patch
 spellfixes.patch
 systemd_Documentation_key.patch
