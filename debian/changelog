@@ -5,6 +5,8 @@ alsa-utils (1.1.9-1) UNRELEASED; urgency=medium
   * Update Standards-Version to 4.4.1.
   * Add patch from Antonio Russo to set XDG_RUNTIME_DIR to avoid littering
     in the wrong places when running alsactl. Thanks! (closes: #894991).
+  * Add missing -E HOME=... to alsactl invocation in init script.
+    Thanks Niels Thykier (closes: #675857, MR !1).
 
  -- Jordi Mallach <jordi@debian.org>  Tue, 05 Nov 2019 16:02:44 +0100
 
