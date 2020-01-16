@@ -108,7 +108,8 @@ am__installdirs = "$(DESTDIR)$(bindir)" "$(DESTDIR)$(man1dir)"
 PROGRAMS = $(bin_PROGRAMS)
 am_alsatplg_OBJECTS = topology.$(OBJEXT)
 alsatplg_OBJECTS = $(am_alsatplg_OBJECTS)
-alsatplg_DEPENDENCIES =
+am__DEPENDENCIES_1 =
+alsatplg_DEPENDENCIES = $(am__DEPENDENCIES_1)
 AM_V_P = $(am__v_P_@AM_V@)
 am__v_P_ = $(am__v_P_@AM_DEFAULT_V@)
 am__v_P_0 = false
@@ -201,6 +202,7 @@ ALSACTL_DAEMONSWITCH = @ALSACTL_DAEMONSWITCH@
 ALSACTL_PIDFILE_DIR = @ALSACTL_PIDFILE_DIR@
 ALSA_CFLAGS = @ALSA_CFLAGS@
 ALSA_LIBS = @ALSA_LIBS@
+ALSA_TOPOLOGY_LIBS = @ALSA_TOPOLOGY_LIBS@
 AMTAR = @AMTAR@
 AM_DEFAULT_VERBOSITY = @AM_DEFAULT_VERBOSITY@
 ASOUND_LOCK_DIR = @ASOUND_LOCK_DIR@
@@ -350,7 +352,7 @@ alsatplg_SOURCES = topology.c
 AM_CPPFLAGS = \
          -Wall -I$(top_srcdir)/include
 
-alsatplg_LDADD = -lasound
+alsatplg_LDADD = $(ALSA_TOPOLOGY_LIBS)
 EXTRA_DIST = alsatplg.rst
 CLEANFILES = alsatplg.1
 all: all-am
