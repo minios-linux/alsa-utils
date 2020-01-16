@@ -1,6 +1,7 @@
 alsa-utils (1.2.1-1) UNRELEASED; urgency=medium
 
   * New upstream release.
+  * Explicitly Build-Depend on libatopology-dev, as alsatplg needs it.
 
  -- Jordi Mallach <jordi@debian.org>  Thu, 16 Jan 2020 14:46:40 +0100
 
