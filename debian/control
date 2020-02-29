@@ -7,7 +7,7 @@ Uploaders: Jordi Mallach <jordi@debian.org>,
            Luke Yelavich <themuso@ubuntu.com>
 Build-Depends: debhelper-compat (= 12),
                libasound2-dev (>= 1.2.1),
-               libatopology-dev (>= 1.2.1),
+               libatopology-dev (>= 1.2.2),
                libfftw3-dev,
                libncursesw5-dev,
                libsamplerate-dev,
