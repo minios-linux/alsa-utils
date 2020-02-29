@@ -1,10 +1,10 @@
 Author: Antonio Russo <antonio.e.russo@gmail.com>
 Description: add new configure switch to set alsactl's runtimedir.
 
-Index: b/alsactl/90-alsa-restore.rules.in
+Index: alsa-utils/alsactl/90-alsa-restore.rules.in
 ===================================================================
---- b.orig/alsactl/90-alsa-restore.rules.in
-+++ b/alsactl/90-alsa-restore.rules.in
+--- alsa-utils.orig/alsactl/90-alsa-restore.rules.in
++++ alsa-utils/alsactl/90-alsa-restore.rules.in
 @@ -2,7 +2,7 @@ ACTION=="add", SUBSYSTEM=="sound", KERNE
  GOTO="alsa_restore_end"
  
@@ -15,11 +15,11 @@ Index: b/alsactl/90-alsa-restore.rules.in
 +TEST=="@daemonswitch@", RUN+="@sbindir@/alsactl -E HOME=@alsactlhome@ -E XDG_RUNTIME_DIR=@alsactlruntime@ nrestore $attr{device/number}"
  
  LABEL="alsa_restore_end"
-Index: b/alsactl/Makefile.am
+Index: alsa-utils/alsactl/Makefile.am
 ===================================================================
---- b.orig/alsactl/Makefile.am
-+++ b/alsactl/Makefile.am
-@@ -41,6 +41,7 @@ edit = \
+--- alsa-utils.orig/alsactl/Makefile.am
++++ alsa-utils/alsactl/Makefile.am
+@@ -43,6 +43,7 @@ edit = \
  	$(SED) -r -e 's,@sbindir\@,$(sbindir),g' \
  		  -e 's,@mydatadir\@,$(mydatadir),g' \
  		  -e 's,@alsactlhome\@,$(ALSACTL_HOME_DIR),g' \
@@ -27,10 +27,10 @@ Index: b/alsactl/Makefile.am
  		  -e 's,@daemonswitch\@,$(ALSACTL_DAEMONSWITCH),g' \
  		  -e 's,@asoundrcfile\@,$(ASOUND_STATE_DIR)/asound.state,g' \
  							< $< > $@ || rm $@
-Index: b/alsactl/alsa-restore.service.in
+Index: alsa-utils/alsactl/alsa-restore.service.in
 ===================================================================
---- b.orig/alsactl/alsa-restore.service.in
-+++ b/alsactl/alsa-restore.service.in
+--- alsa-utils.orig/alsactl/alsa-restore.service.in
++++ alsa-utils/alsactl/alsa-restore.service.in
 @@ -12,5 +12,5 @@ ConditionPathExists=@asoundrcfile@
  [Service]
  Type=oneshot
@@ -39,10 +39,10 @@ Index: b/alsactl/alsa-restore.service.in
 -ExecStop=-@sbindir@/alsactl -E HOME=@alsactlhome@ store
 +ExecStart=-@sbindir@/alsactl -E HOME=@alsactlhome@ -E XDG_RUNTIME_DIR=@alsactlruntime@ restore
 +ExecStop=-@sbindir@/alsactl -E HOME=@alsactlhome@ -E XDG_RUNTIME_DIR=@alsactlruntime@ store
-Index: b/alsactl/alsa-state.service.in
+Index: alsa-utils/alsactl/alsa-state.service.in
 ===================================================================
---- b.orig/alsactl/alsa-state.service.in
-+++ b/alsactl/alsa-state.service.in
+--- alsa-utils.orig/alsactl/alsa-state.service.in
++++ alsa-utils/alsactl/alsa-state.service.in
 @@ -9,5 +9,5 @@ ConditionPathExists=@daemonswitch@
  
  [Service]
@@ -51,11 +51,11 @@ Index: b/alsactl/alsa-state.service.in
 -ExecStop=-@sbindir@/alsactl -E HOME=@alsactlhome@ -s kill save_and_quit
 +ExecStart=-@sbindir@/alsactl -E HOME=@alsactlhome@ -E XDG_RUNTIME_DIR=@alsactlruntime@ -s -n 19 -c rdaemon
 +ExecStop=-@sbindir@/alsactl -E HOME=@alsactlhome@ -E XDG_RUNTIME_DIR=@alsactlruntime@ -s kill save_and_quit
-Index: b/configure.ac
+Index: alsa-utils/configure.ac
 ===================================================================
---- b.orig/configure.ac
-+++ b/configure.ac
-@@ -413,6 +413,12 @@ AC_ARG_WITH([alsactl-pidfile-dir],
+--- alsa-utils.orig/configure.ac
++++ alsa-utils/configure.ac
+@@ -426,6 +426,12 @@ AC_ARG_WITH([alsactl-pidfile-dir],
          [ALSACTL_PIDFILE_DIR="/var/run"])
  AC_SUBST(ALSACTL_PIDFILE_DIR)
  

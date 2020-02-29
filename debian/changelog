@@ -9,6 +9,7 @@ alsa-utils (1.2.2-1) UNRELEASED; urgency=medium
   * Patch alsa-info.sh.1 to fix references to the command without a suffix,
     and move it to section 8 (closes: #921595).
   * Drop do-not-check-for-sys-kernel-uevent_helper.patch, fixed upstream.
+  * Refresh all patches.
 
  -- Jordi Mallach <jordi@debian.org>  Sat, 29 Feb 2020 17:16:39 +0100
 
