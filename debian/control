@@ -27,9 +27,9 @@ Multi-Arch: foreign
 Provides: audio-mixer
 Depends: kmod (>= 17-1~),
          lsb-base (>= 3.0-9),
-         whiptail | dialog,
          ${misc:Depends},
          ${shlibs:Depends}
+Suggests: dialog
 Description: Utilities for configuring and using ALSA
  Included tools:
   - alsactl: advanced controls for ALSA sound drivers

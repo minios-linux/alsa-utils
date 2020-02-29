@@ -2,6 +2,9 @@ alsa-utils (1.2.2-1) UNRELEASED; urgency=medium
 
   * New upstream release.
   * Update Standards-Version to 4.5.0.
+  * Demote dialog from Depends to Suggests (since we don't ship alsaconf,
+    it's only used by alsa-info), and drop the whiptail alternative
+    (closes: #931293).
 
  -- Jordi Mallach <jordi@debian.org>  Sat, 29 Feb 2020 17:16:39 +0100
 
