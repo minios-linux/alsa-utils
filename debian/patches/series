@@ -4,5 +4,4 @@ alsactl_xdg_runtime.patch
 udev_test_alsactl.patch
 spellfixes.patch
 systemd_Documentation_key.patch
-do-not-check-for-sys-kernel-uevent_helper.patch
 Don-t-run-both-systemd-services-in-paralell.patch
