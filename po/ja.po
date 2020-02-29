@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alsa-utils 1.0.9a\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2019-11-14 17:14+0000\n"
+"POT-Creation-Date: 2020-02-19 12:07+0000\n"
 "PO-Revision-Date: 2009-05-27 15:08+0200\n"
 "Last-Translator: Takashi Iwai <tiwai@suse.de>\n"
 "Language-Team: Japanese\n"
@@ -367,23 +367,23 @@ msgstr "エラー"
 msgid "Cannot open file \"%s\"."
 msgstr "\"%s\"をオープンできません"
 
-#: aplay/aplay.c:178
+#: aplay/aplay.c:180
 msgid "raw data"
 msgstr "raw データ"
 
-#: aplay/aplay.c:179
+#: aplay/aplay.c:181
 msgid "VOC"
 msgstr "VOC"
 
-#: aplay/aplay.c:181
+#: aplay/aplay.c:183
 msgid "WAVE"
 msgstr "WAVE"
 
-#: aplay/aplay.c:182
+#: aplay/aplay.c:184
 msgid "Sparc Audio"
 msgstr "Sparc オーディオ"
 
-#: aplay/aplay.c:203
+#: aplay/aplay.c:205
 #, fuzzy, c-format
 msgid ""
 "Usage: %s [OPTION]... [FILE]...\n"
@@ -469,12 +469,12 @@ msgstr ""
 "                        テスト範囲: coef * (buffer_size / 2)\n"
 "    --test-nowait       リングバッファのウエイトを禁止 - 注意:高CPU負荷\n"
 
-#: aplay/aplay.c:248 speaker-test/speaker-test.c:945
+#: aplay/aplay.c:250 speaker-test/speaker-test.c:945
 #, c-format
 msgid "Recognized sample formats are:"
 msgstr "認識されるサンプルフォーマット:"
 
-#: aplay/aplay.c:254
+#: aplay/aplay.c:256
 #, c-format
 msgid ""
 "\n"
@@ -483,228 +483,228 @@ msgstr ""
 "\n"
 "これらのいくつかは指定のハードウェアで使用不可能な場合があります\n"
 
-#: aplay/aplay.c:255
+#: aplay/aplay.c:257
 #, fuzzy, c-format
 msgid "The available format shortcuts are:\n"
 msgstr "可能なフォーマットの省略形:\n"
 
-#: aplay/aplay.c:256
+#: aplay/aplay.c:258
 #, c-format
 msgid "-f cd (16 bit little endian, 44100, stereo)\n"
 msgstr "-f cd (16 ビット、リトルエンディアン、44100、ステレオ)\n"
 
-#: aplay/aplay.c:257
+#: aplay/aplay.c:259
 #, c-format
 msgid "-f cdr (16 bit big endian, 44100, stereo)\n"
 msgstr "-f cdr (16 ビット、ビッグエンディアン、44100、ステレオ)\n"
 
-#: aplay/aplay.c:258
+#: aplay/aplay.c:260
 #, c-format
 msgid "-f dat (16 bit little endian, 48000, stereo)\n"
 msgstr "-f dat (16 ビット、リトルエンディアン、48000、ステレオ)\n"
 
-#: aplay/aplay.c:272
+#: aplay/aplay.c:274
 msgid "no soundcards found..."
 msgstr "サウンドカードが見つかりません..."
 
-#: aplay/aplay.c:275
+#: aplay/aplay.c:277
 #, c-format
 msgid "**** List of %s Hardware Devices ****\n"
 msgstr "**** ハードウェアデバイス %s のリスト ****\n"
 
-#: aplay/aplay.c:304
+#: aplay/aplay.c:306
 #, c-format
 msgid "card %i: %s [%s], device %i: %s [%s]\n"
 msgstr "カード %i: %s [%s], デバイス %i: %s [%s]\n"
 
-#: aplay/aplay.c:310
+#: aplay/aplay.c:312
 #, c-format
 msgid "  Subdevices: %i/%i\n"
 msgstr "  サブデバイス: %i/%i\n"
 
-#: aplay/aplay.c:317
+#: aplay/aplay.c:319
 #, c-format
 msgid "  Subdevice #%i: %s\n"
 msgstr "  サブデバイス #%i: %s\n"
 
-#: aplay/aplay.c:398
+#: aplay/aplay.c:400
 #, c-format
 msgid "Aborted by signal %s...\n"
 msgstr "シグナル %s で中断...\n"
 
-#: aplay/aplay.c:553
+#: aplay/aplay.c:555
 msgid "command should be named either arecord or aplay"
 msgstr "arecord または aplay コマンドのみ可能"
 
-#: aplay/aplay.c:597
+#: aplay/aplay.c:599
 #, c-format
 msgid "unrecognized file format %s"
 msgstr "不正なファイルフォーマット %s"
 
-#: aplay/aplay.c:604
+#: aplay/aplay.c:606
 #, fuzzy, c-format
 msgid "invalid channels argument '%s'"
 msgstr "送信アドレスが不正です: %s\n"
 
-#: aplay/aplay.c:608
+#: aplay/aplay.c:610
 #, c-format
 msgid "value %i for channels is invalid"
 msgstr "不正なチャネル数 %i"
 
-#: aplay/aplay.c:627
+#: aplay/aplay.c:629
 #, c-format
 msgid "wrong extended format '%s'"
 msgstr "不正な拡張フォーマット '%s'"
 
-#: aplay/aplay.c:635
+#: aplay/aplay.c:637
 #, fuzzy, c-format
 msgid "invalid rate argument '%s'"
 msgstr "不正な送信アドレス %s\n"
 
-#: aplay/aplay.c:642
+#: aplay/aplay.c:644
 #, c-format
 msgid "bad speed value %i"
 msgstr "不正なレート値 %i"
 
-#: aplay/aplay.c:648
+#: aplay/aplay.c:650
 msgid "duration and samples arguments cannot be used together"
 msgstr ""
 
-#: aplay/aplay.c:653
+#: aplay/aplay.c:655
 #, fuzzy, c-format
 msgid "invalid duration argument '%s'"
 msgstr "受信アドレスが不正です: %s\n"
 
-#: aplay/aplay.c:660
+#: aplay/aplay.c:662
 msgid "samples and duration arguments cannot be used together"
 msgstr ""
 
-#: aplay/aplay.c:665
+#: aplay/aplay.c:667
 #, fuzzy, c-format
 msgid "invalid samples argument '%s'"
 msgstr "送信アドレスが不正です: %s\n"
 
-#: aplay/aplay.c:677
+#: aplay/aplay.c:679
 #, fuzzy, c-format
 msgid "invalid period time argument '%s'"
 msgstr "送信アドレスが不正です: %s\n"
 
-#: aplay/aplay.c:684
+#: aplay/aplay.c:686
 #, fuzzy, c-format
 msgid "invalid buffer time argument '%s'"
 msgstr "不正な送信アドレス %s\n"
 
-#: aplay/aplay.c:691
+#: aplay/aplay.c:693
 #, fuzzy, c-format
 msgid "invalid period size argument '%s'"
 msgstr "送信アドレスが不正です: %s\n"
 
-#: aplay/aplay.c:698
+#: aplay/aplay.c:700
 #, fuzzy, c-format
 msgid "invalid buffer size argument '%s'"
 msgstr "不正な送信アドレス %s\n"
 
-#: aplay/aplay.c:705
+#: aplay/aplay.c:707
 #, c-format
 msgid "invalid min available space argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:712
+#: aplay/aplay.c:714
 #, fuzzy, c-format
 msgid "invalid start delay argument '%s'"
 msgstr "送信アドレスが不正です: %s\n"
 
-#: aplay/aplay.c:719
+#: aplay/aplay.c:721
 #, fuzzy, c-format
 msgid "invalid stop delay argument '%s'"
 msgstr "送信アドレスが不正です: %s\n"
 
-#: aplay/aplay.c:774
+#: aplay/aplay.c:776
 #, fuzzy, c-format
 msgid "invalid test coef argument '%s'"
 msgstr "不正な送信アドレス %s\n"
 
-#: aplay/aplay.c:786
+#: aplay/aplay.c:788
 #, c-format
 msgid "invalid max file time argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:806 speaker-test/speaker-test.c:571
+#: aplay/aplay.c:808 speaker-test/speaker-test.c:571
 #, fuzzy, c-format
 msgid "Unable to parse channel map string: %s\n"
 msgstr "avail_min を設定できません: %s\n"
 
-#: aplay/aplay.c:812
+#: aplay/aplay.c:814
 #, c-format
 msgid "Try `%s --help' for more information.\n"
 msgstr "より詳しい情報は「%s --help」を実行してください\n"
 
-#: aplay/aplay.c:828
+#: aplay/aplay.c:830
 #, c-format
 msgid "audio open error: %s"
 msgstr ""
 
-#: aplay/aplay.c:833
+#: aplay/aplay.c:835
 #, c-format
 msgid "info error: %s"
 msgstr ""
 
-#: aplay/aplay.c:840
+#: aplay/aplay.c:842
 #, c-format
 msgid "nonblock setting error: %s"
 msgstr ""
 
-#: aplay/aplay.c:850 aplay/aplay.c:974 aplay/aplay.c:1264 aplay/aplay.c:1464
-#: aplay/aplay.c:1987 aplay/aplay.c:2017
+#: aplay/aplay.c:852 aplay/aplay.c:976 aplay/aplay.c:1266 aplay/aplay.c:1466
+#: aplay/aplay.c:1989 aplay/aplay.c:2019
 msgid "not enough memory"
 msgstr "メモリが足りません"
 
-#: aplay/aplay.c:874
+#: aplay/aplay.c:876
 #, fuzzy, c-format
 msgid "Cannot create process ID file %s: %s"
 msgstr "WAVファイルがオープンできません: %s\n"
 
-#: aplay/aplay.c:964
+#: aplay/aplay.c:966
 #, c-format
 msgid "read error (called from line %i)"
 msgstr "リードエラー (%i 行)"
 
-#: aplay/aplay.c:1031
+#: aplay/aplay.c:1033
 #, c-format
 msgid "unknown length of 'fmt ' chunk (read %u, should be %u at least)"
 msgstr ""
 
-#: aplay/aplay.c:1042
+#: aplay/aplay.c:1044
 #, c-format
 msgid ""
 "unknown length of extensible 'fmt ' chunk (read %u, should be %u at least)"
 msgstr ""
 
-#: aplay/aplay.c:1047
+#: aplay/aplay.c:1049
 msgid "wrong format tag in extensible 'fmt ' chunk"
 msgstr ""
 
-#: aplay/aplay.c:1054
+#: aplay/aplay.c:1056
 #, c-format
 msgid "can't play WAVE-file format 0x%04x which is not PCM or FLOAT encoded"
 msgstr ""
 
-#: aplay/aplay.c:1059
+#: aplay/aplay.c:1061
 #, c-format
 msgid "can't play WAVE-files with %d tracks"
 msgstr "%d トラックを含む WAVE ファイルは再生できません"
 
-#: aplay/aplay.c:1067 aplay/aplay.c:1193
+#: aplay/aplay.c:1069 aplay/aplay.c:1195
 #, c-format
 msgid "Warning: format is changed to U8\n"
 msgstr "警告: フォーマットは U8 に変更されます\n"
 
-#: aplay/aplay.c:1077 aplay/aplay.c:1090 aplay/aplay.c:1101
+#: aplay/aplay.c:1079 aplay/aplay.c:1092 aplay/aplay.c:1103
 #, fuzzy, c-format
 msgid "Warning: format is changed to %s\n"
 msgstr "警告: フォーマットは U8 に変更されます\n"
 
-#: aplay/aplay.c:1106
+#: aplay/aplay.c:1108
 #, c-format
 msgid ""
 " can't play WAVE-files with sample %d bits in %d bytes wide (%d channels)"
@@ -712,320 +712,325 @@ msgstr ""
 "%2$d バイト長 %1$d サンプルビット (%3$d チャネル) の WAVE ファイルは再生でき"
 "ません"
 
-#: aplay/aplay.c:1129
+#: aplay/aplay.c:1131
 #, c-format
 msgid " can't play WAVE-files with sample %d bits wide"
 msgstr "%d ビット長のサンプルの WAVE ファイルは再生できません"
 
-#: aplay/aplay.c:1187
+#: aplay/aplay.c:1189
 #, c-format
 msgid "Warning: format is changed to MU_LAW\n"
 msgstr "警告: フォーマットは MU_LAW に変更されます\n"
 
-#: aplay/aplay.c:1199
+#: aplay/aplay.c:1201
 #, c-format
 msgid "Warning: format is changed to S16_BE\n"
 msgstr "警告: フォーマットは S16_BE に変更されます\n"
 
-#: aplay/aplay.c:1212 aplay/aplay.c:2302 aplay/aplay.c:2309 aplay/aplay.c:2834
+#: aplay/aplay.c:1214 aplay/aplay.c:2304 aplay/aplay.c:2311 aplay/aplay.c:2836
 msgid "read error"
 msgstr "リードエラー"
 
-#: aplay/aplay.c:1242
+#: aplay/aplay.c:1244
 msgid "Channel numbers don't match between hw_params and channel map"
 msgstr ""
 
-#: aplay/aplay.c:1251
+#: aplay/aplay.c:1253
 #, c-format
 msgid "Warning: unable to get channel map\n"
 msgstr ""
 
-#: aplay/aplay.c:1285
+#: aplay/aplay.c:1287
 #, c-format
 msgid "Channel %d doesn't match with hw_parmas"
 msgstr ""
 
-#: aplay/aplay.c:1312
+#: aplay/aplay.c:1314
 msgid "Broken configuration for this PCM: no configurations available"
 msgstr "指定の PCM を使用できません: 設定がありません"
 
-#: aplay/aplay.c:1316
+#: aplay/aplay.c:1318
 #, c-format
 msgid "HW Params of device \"%s\":\n"
 msgstr ""
 
-#: aplay/aplay.c:1336
+#: aplay/aplay.c:1338
 msgid "Access type not available"
 msgstr "アクセスタイプが使用不可能"
 
-#: aplay/aplay.c:1341
+#: aplay/aplay.c:1343
 msgid "Sample format non available"
 msgstr "サンプルフォーマットが使用不可能"
 
-#: aplay/aplay.c:1347
+#: aplay/aplay.c:1349
 msgid "Channels count non available"
 msgstr "チャネル数が使用不可能"
 
-#: aplay/aplay.c:1362
+#: aplay/aplay.c:1364
 #, c-format
 msgid "Warning: rate is not accurate (requested = %iHz, got = %iHz)\n"
 msgstr "警告: レートが不正確です (要求値 = %iHz, 使用値 = %iHz)\n"
 
-#: aplay/aplay.c:1368
+#: aplay/aplay.c:1370
 #, c-format
 msgid "         please, try the plug plugin %s\n"
 msgstr "        plug プラグイン%s を使用してください\n"
 
-#: aplay/aplay.c:1405
+#: aplay/aplay.c:1407
 msgid "Unable to install hw params:"
 msgstr "hw params のインストールに失敗しました:"
 
-#: aplay/aplay.c:1412
+#: aplay/aplay.c:1414
 #, c-format
 msgid "Can't use period equal to buffer size (%lu == %lu)"
 msgstr "period と buffer サイズには同じ値を使用できません (%lu == %lu)"
 
-#: aplay/aplay.c:1418
+#: aplay/aplay.c:1420
 #, fuzzy
 msgid "Unable to get current sw params."
 msgstr "sw params のインストールに失敗しました:"
 
-#: aplay/aplay.c:1447
+#: aplay/aplay.c:1449
 msgid "unable to install sw params:"
 msgstr "sw params のインストールに失敗しました:"
 
-#: aplay/aplay.c:1482
+#: aplay/aplay.c:1484
 #, c-format
 msgid "snd_pcm_mmap_begin problem: %s"
 msgstr ""
 
-#: aplay/aplay.c:1511
+#: aplay/aplay.c:1513
 #, c-format
 msgid "stdin O_NONBLOCK flag setup failed\n"
 msgstr ""
 
-#: aplay/aplay.c:1535
+#: aplay/aplay.c:1537
 #, c-format
 msgid "\rPAUSE command ignored (no hw support)\n"
 msgstr ""
 
-#: aplay/aplay.c:1543
+#: aplay/aplay.c:1545
 #, fuzzy, c-format
 msgid "pause push error: %s"
 msgstr "ステータスエラー: %s"
 
-#: aplay/aplay.c:1554
+#: aplay/aplay.c:1556
 #, fuzzy, c-format
 msgid "pause release error: %s"
 msgstr "サスペンド: prepare エラー: %s"
 
-#: aplay/aplay.c:1570
+#: aplay/aplay.c:1572
 #, c-format
 msgid ""
 "\r=== PAUSE ===                                                            "
 msgstr ""
 
-#: aplay/aplay.c:1612
+#: aplay/aplay.c:1614
 #, c-format
 msgid "status error: %s"
 msgstr "ステータスエラー: %s"
 
-#: aplay/aplay.c:1617
+#: aplay/aplay.c:1619
 #, c-format
 msgid "fatal %s: %s"
 msgstr ""
 
-#: aplay/aplay.c:1618 aplay/aplay.c:1629 aplay/aplay.c:1632 aplay/aplay.c:1640
+#: aplay/aplay.c:1620 aplay/aplay.c:1631 aplay/aplay.c:1634 aplay/aplay.c:1642
 msgid "underrun"
 msgstr "アンダーラン"
 
-#: aplay/aplay.c:1618 aplay/aplay.c:1629 aplay/aplay.c:1640
+#: aplay/aplay.c:1620 aplay/aplay.c:1631 aplay/aplay.c:1642
 msgid "overrun"
 msgstr "オーバーラン"
 
-#: aplay/aplay.c:1628 aplay/aplay.c:1639
+#: aplay/aplay.c:1630 aplay/aplay.c:1641
 #, c-format
 msgid "%s!!! (at least %.3f ms long)\n"
 msgstr "%s!!! (少なくとも %.3f ms)\n"
 
-#: aplay/aplay.c:1644
+#: aplay/aplay.c:1646
 #, c-format
 msgid "Status:\n"
 msgstr "ステータス:\n"
 
-#: aplay/aplay.c:1648
+#: aplay/aplay.c:1650
 #, c-format
 msgid "xrun: prepare error: %s"
 msgstr ""
 
-#: aplay/aplay.c:1654
+#: aplay/aplay.c:1656
 #, c-format
 msgid "Status(DRAINING):\n"
 msgstr "ステータス(DRAINING):\n"
 
-#: aplay/aplay.c:1658
+#: aplay/aplay.c:1660
 #, c-format
 msgid "capture stream format change? attempting recover...\n"
 msgstr "録音ストリームのフォーマットが変更？ 修復を試みます...\n"
 
-#: aplay/aplay.c:1660
+#: aplay/aplay.c:1662
 #, c-format
 msgid "xrun(DRAINING): prepare error: %s"
 msgstr ""
 
-#: aplay/aplay.c:1667
+#: aplay/aplay.c:1669
 #, c-format
 msgid "Status(R/W):\n"
 msgstr "ステータス(R/W):\n"
 
-#: aplay/aplay.c:1670
+#: aplay/aplay.c:1672
 #, c-format
 msgid "read/write error, state = %s"
 msgstr "読み書きエラー, ステータス = %s"
 
-#: aplay/aplay.c:1680
+#: aplay/aplay.c:1682
 #, c-format
 msgid "Suspended. Trying resume. "
 msgstr "サスペンド中です。レジュームします。"
 
-#: aplay/aplay.c:1686
+#: aplay/aplay.c:1688
 #, c-format
 msgid "Failed. Restarting stream. "
 msgstr "失敗しました。ストリームを再スタートします。"
 
-#: aplay/aplay.c:1689
+#: aplay/aplay.c:1691
 #, c-format
 msgid "suspend: prepare error: %s"
 msgstr "サスペンド: prepare エラー: %s"
 
-#: aplay/aplay.c:1694
+#: aplay/aplay.c:1696
 #, c-format
 msgid "Done.\n"
 msgstr "終了\n"
 
-#: aplay/aplay.c:1716
+#: aplay/aplay.c:1718
 #, c-format
 msgid " !clip  "
 msgstr ""
 
-#: aplay/aplay.c:1863
+#: aplay/aplay.c:1865
 #, c-format
 msgid "Unsupported bit size %d.\n"
 msgstr ""
 
-#: aplay/aplay.c:1897
+#: aplay/aplay.c:1899
 #, c-format
 msgid "Max peak (%li samples): 0x%08x "
 msgstr "最大ピーク (%li サンプル): 0x%08x "
 
-#: aplay/aplay.c:1931
+#: aplay/aplay.c:1933
 #, c-format
 msgid ""
 "Suspicious buffer position (%li total): avail = %li, delay = %li, buffer = "
 "%li\n"
 msgstr ""
 
-#: aplay/aplay.c:2059
+#: aplay/aplay.c:2061
 #, c-format
 msgid "write error: %s"
 msgstr "書込エラー: %s"
 
-#: aplay/aplay.c:2107
+#: aplay/aplay.c:2109
 #, c-format
 msgid "writev error: %s"
 msgstr "書込(writev)エラー: %s"
 
-#: aplay/aplay.c:2151
+#: aplay/aplay.c:2153
 #, c-format
 msgid "read error: %s"
 msgstr "読込エラー: %s"
 
-#: aplay/aplay.c:2195
+#: aplay/aplay.c:2197
 #, c-format
 msgid "readv error: %s"
 msgstr "読込(readv)エラー: %s"
 
-#: aplay/aplay.c:2243
+#: aplay/aplay.c:2245
 msgid "can't allocate buffer for silence"
 msgstr "サイレンス用のバッファの取得に失敗しました"
 
-#: aplay/aplay.c:2252 aplay/aplay.c:2480 aplay/aplay.c:2485 aplay/aplay.c:2535
-#: aplay/aplay.c:2544 aplay/aplay.c:2551 aplay/aplay.c:2561 aplay/aplay.c:2567
-#: aplay/aplay.c:2639 aplay/aplay.c:2669 aplay/aplay.c:2683
+#: aplay/aplay.c:2254 aplay/aplay.c:2482 aplay/aplay.c:2487 aplay/aplay.c:2537
+#: aplay/aplay.c:2546 aplay/aplay.c:2553 aplay/aplay.c:2563 aplay/aplay.c:2569
+#: aplay/aplay.c:2641 aplay/aplay.c:2671 aplay/aplay.c:2685
 msgid "write error"
 msgstr "書込エラー"
 
-#: aplay/aplay.c:2265
+#: aplay/aplay.c:2267
 #, c-format
 msgid "voc_pcm_flush - silence error"
 msgstr ""
 
-#: aplay/aplay.c:2268
+#: aplay/aplay.c:2270
 msgid "voc_pcm_flush error"
 msgstr ""
 
-#: aplay/aplay.c:2293
+#: aplay/aplay.c:2295
 msgid "malloc error"
 msgstr "malloc エラー"
 
-#: aplay/aplay.c:2297
+#: aplay/aplay.c:2299
 #, c-format
 msgid "Playing Creative Labs Channel file '%s'...\n"
 msgstr "Creative Labs Channel ファイル '%s' を演奏中...\n"
 
-#: aplay/aplay.c:2365 aplay/aplay.c:2460
+#: aplay/aplay.c:2367 aplay/aplay.c:2462
 msgid "can't play packed .voc files"
 msgstr "packed .voc ファイルは演奏できません"
 
-#: aplay/aplay.c:2420
+#: aplay/aplay.c:2422
 #, c-format
 msgid "can't play loops; %s isn't seekable\n"
 msgstr "ループ演奏できません。%s はシーク不可能です\n"
 
-#: aplay/aplay.c:2469
+#: aplay/aplay.c:2471
 #, c-format
 msgid "unknown blocktype %d. terminate."
 msgstr "未知のブロックタイプ %d: 終了します。"
 
-#: aplay/aplay.c:2603
+#: aplay/aplay.c:2605
 #, c-format
 msgid "Wave doesn't support %s format..."
 msgstr "WAVE は %s フォーマットをサポートしません..."
 
-#: aplay/aplay.c:2663
+#: aplay/aplay.c:2665
 #, c-format
 msgid "Sparc Audio doesn't support %s format..."
 msgstr "Sparc オーディオは %s フォーマットをサポートしません..."
 
-#: aplay/aplay.c:2738
+#: aplay/aplay.c:2740
 msgid "Playing"
 msgstr "再生中"
 
-#: aplay/aplay.c:2738
+#: aplay/aplay.c:2740
 msgid "Recording"
 msgstr "録音中"
 
-#: aplay/aplay.c:2742
+#: aplay/aplay.c:2744
 #, c-format
 msgid "Rate %d Hz, "
 msgstr "レート %d Hz, "
 
-#: aplay/aplay.c:2744
+#: aplay/aplay.c:2746
 #, c-format
 msgid "Mono"
 msgstr "モノラル"
 
-#: aplay/aplay.c:2746
+#: aplay/aplay.c:2748
 #, c-format
 msgid "Stereo"
 msgstr "ステレオ"
 
-#: aplay/aplay.c:2748
+#: aplay/aplay.c:2750
 #, c-format
 msgid "Channels %i"
 msgstr "チャネル数 %i"
 
-#: aplay/aplay.c:3349 aplay/aplay.c:3402
+#: aplay/aplay.c:3351
+#, fuzzy, c-format
+msgid "You need to specify %u files"
+msgstr "%d 個のファイルを指定してください"
+
+#: aplay/aplay.c:3404
 #, c-format
 msgid "You need to specify %d files"
 msgstr "%d 個のファイルを指定してください"

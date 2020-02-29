@@ -414,6 +414,7 @@ SUBDIRS = init
 man_MANS = alsactl.1 $(am__append_1)
 EXTRA_DIST = alsactl.1 alsactl_init.xml alsa-state.service.in \
 	alsa-restore.service.in 90-alsa-restore.rules.in
+AM_CFLAGS = -D_GNU_SOURCE
 alsactl_SOURCES = alsactl.c state.c lock.c utils.c init_parse.c daemon.c \
                 monitor.c
 
