@@ -12,7 +12,7 @@ Build-Depends: debhelper-compat (= 12),
                libncursesw5-dev,
                libsamplerate-dev,
                pkg-config,
-               python-docutils,
+               python3-docutils,
                systemd,
                xmlto
 Standards-Version: 4.5.0
