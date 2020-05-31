@@ -1,3 +1,9 @@
+alsa-utils (1.2.2-2) UNRELEASED; urgency=medium
+
+  * Switch b-d from python-docutils to python3-docutils; Closes: #942905
+
+ -- Sandro Tosi <morph@debian.org>  Sat, 30 May 2020 02:43:28 -0400
+
 alsa-utils (1.2.2-1) unstable; urgency=medium
 
   * New upstream release.
