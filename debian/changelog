@@ -1,6 +1,12 @@
 alsa-utils (1.2.2-2) UNRELEASED; urgency=medium
 
+  [ Sandro Tosi ]
   * Switch b-d from python-docutils to python3-docutils; Closes: #942905
+
+  [ Jordi Mallach ]
+  * Avoid alsa-info calling home to check for updates unless explicitly
+    invoked with --update (closes: #962073). Thanks to Christoph Berg for
+    reporting this.
 
  -- Sandro Tosi <morph@debian.org>  Sat, 30 May 2020 02:43:28 -0400
 

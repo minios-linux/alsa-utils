@@ -1,3 +1,4 @@
+alsa-info_call_home.patch
 alsa-info_manpage.patch
 alsactl_home.patch
 alsactl_xdg_runtime.patch
