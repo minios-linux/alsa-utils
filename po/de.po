@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alsa-utils 1.0.23\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2020-06-07 17:24+0000\n"
+"POT-Creation-Date: 2020-10-15 11:46+0000\n"
 "PO-Revision-Date: 2010-11-09 21:12+0100\n"
 "Last-Translator: Clemens Ladisch <clemens@ladisch.de>\n"
 "Language-Team: German\n"
@@ -16,32 +16,37 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: alsamixer/card_select.c:126 alsamixer/device_name.c:126
+#: alsamixer/card_select.c:77 alsamixer/device_name.c:127
 msgid "Sound Card"
 msgstr "Soundkarte"
 
-#: alsamixer/card_select.c:181
+#: alsamixer/card_select.c:115
 msgid "(default)"
 msgstr "(Standard)"
 
-#: alsamixer/card_select.c:191
+#: alsamixer/card_select.c:125
 msgid "cannot enumerate sound cards"
 msgstr "Fehler beim Aufzählen der Soundkarten"
 
-#: alsamixer/card_select.c:215
+#: alsamixer/card_select.c:147
 msgid "enter device name..."
 msgstr "Gerätenamen eingeben..."
 
-#: alsamixer/cli.c:40
+#: alsamixer/cli.c:43
 msgid "Usage: alsamixer [options]"
 msgstr "Verwendung: alsamixer [Optionen]"
 
-#: alsamixer/cli.c:41
+#: alsamixer/cli.c:44
+#, fuzzy
 msgid ""
 "Useful options:\n"
 "  -h, --help              this help\n"
 "  -c, --card=NUMBER       sound card number or id\n"
 "  -D, --device=NAME       mixer device name\n"
+"  -m, --mouse             enable mouse\n"
+"  -M, --no-mouse          disable mouse\n"
+"  -f, --config=FILE       configuration file\n"
+"  -F, --no-config         do not load configuration file\n"
 "  -V, --view=MODE         starting view mode: playback/capture/all"
 msgstr ""
 "Optionen:\n"
@@ -51,7 +56,7 @@ msgstr ""
 "  -V, --view=MODUS        Ansicht beim Starten: playback=Wiedergabe, "
 "capture=Aufnahme, all=alle"
 
-#: alsamixer/cli.c:46
+#: alsamixer/cli.c:53
 msgid ""
 "Debugging options:\n"
 "  -g, --no-color          toggle using of colors\n"
@@ -61,22 +66,22 @@ msgstr ""
 "  -g, --no-color          keine Farben\n"
 "  -a, --abstraction=NAME  Mixer-Abstraktion: none/basic"
 
-#: alsamixer/cli.c:77
+#: alsamixer/cli.c:88
 #, c-format
 msgid "invalid card index: %s\n"
 msgstr "ungültige Karten-Nummer: %s\n"
 
-#: alsamixer/cli.c:103
+#: alsamixer/cli.c:126
 #, c-format
 msgid "unknown abstraction level: %s\n"
 msgstr "unbekannte Abstraktion: %s\n"
 
-#: alsamixer/cli.c:108
+#: alsamixer/cli.c:131
 #, c-format
 msgid "unknown option: %c\n"
 msgstr "unbekannte Option: %c\n"
 
-#: alsamixer/cli.c:110
+#: alsamixer/cli.c:133
 msgid "try `alsamixer --help' for more information\n"
 msgstr "siehe `alsamixer --help' für mehr Informationen\n"
 
@@ -89,138 +94,138 @@ msgstr "Gerätename:"
 msgid "%s: %s\n"
 msgstr "%s: %s\n"
 
-#: alsamixer/mixer_display.c:98
+#: alsamixer/mixer_display.c:99
 msgid "Card:"
 msgstr "Gerät:"
 
-#: alsamixer/mixer_display.c:99
+#: alsamixer/mixer_display.c:100
 msgid "Chip:"
 msgstr "Chip:"
 
-#: alsamixer/mixer_display.c:100
+#: alsamixer/mixer_display.c:101
 msgid "View:"
 msgstr "Ansicht:"
 
-#: alsamixer/mixer_display.c:101
+#: alsamixer/mixer_display.c:102
 msgid "Item:"
 msgstr "Element:"
 
-#: alsamixer/mixer_display.c:104
+#: alsamixer/mixer_display.c:105
 msgid "F1:  Help"
 msgstr "F1:  Hilfe"
 
-#: alsamixer/mixer_display.c:105
+#: alsamixer/mixer_display.c:106
 msgid "F2:  System information"
 msgstr "F2:  System-Informationen"
 
-#: alsamixer/mixer_display.c:106
+#: alsamixer/mixer_display.c:107
 msgid "F6:  Select sound card"
 msgstr "F6:  Soundkarte auswählen"
 
-#: alsamixer/mixer_display.c:107
+#: alsamixer/mixer_display.c:108
 msgid "Esc: Exit"
 msgstr "Esc: Beenden"
 
-#: alsamixer/mixer_display.c:174
+#: alsamixer/mixer_display.c:179
 msgid "(unplugged)"
 msgstr "(entfernt)"
 
-#: alsamixer/mixer_display.c:192
+#: alsamixer/mixer_display.c:197
 msgid "Playback"
 msgstr "Wiedergabe"
 
-#: alsamixer/mixer_display.c:193
+#: alsamixer/mixer_display.c:198
 msgid "Capture"
 msgstr "Aufnahme"
 
-#: alsamixer/mixer_display.c:194
+#: alsamixer/mixer_display.c:199
 msgid "All"
 msgstr "Alle"
 
-#: alsamixer/mixer_display.c:234
+#: alsamixer/mixer_display.c:240
 msgid "mute"
 msgstr "stumm"
 
-#: alsamixer/mixer_display.c:275 alsamixer/mixer_display.c:285
+#: alsamixer/mixer_display.c:281 alsamixer/mixer_display.c:291
 msgid "dB gain:"
 msgstr "dB-Änderung:"
 
-#: alsamixer/mixer_display.c:285
+#: alsamixer/mixer_display.c:291
 #, c-format
 msgid " [%s %s, %s]"
 msgstr " [%s %s; %s]"
 
-#: alsamixer/mixer_display.c:294 alsamixer/mixer_display.c:300
-#: alsamixer/mixer_display.c:306 alsamixer/mixer_display.c:312
+#: alsamixer/mixer_display.c:300 alsamixer/mixer_display.c:306
+#: alsamixer/mixer_display.c:312 alsamixer/mixer_display.c:318
 msgid "Off"
 msgstr "Aus"
 
-#: alsamixer/mixer_display.c:300 alsamixer/mixer_display.c:312
+#: alsamixer/mixer_display.c:306 alsamixer/mixer_display.c:318
 msgid "On"
 msgstr "An"
 
-#: alsamixer/mixer_display.c:363
+#: alsamixer/mixer_display.c:370
 msgid "The sound device was unplugged."
 msgstr "Das Gerät wurde entfernt."
 
-#: alsamixer/mixer_display.c:364
+#: alsamixer/mixer_display.c:371
 msgid "Press F6 to select another sound card."
 msgstr "Drücken Sie F6, um eine andere Soundkarte auszuwählen."
 
-#: alsamixer/mixer_display.c:379
+#: alsamixer/mixer_display.c:386
 msgid "This sound device does not have any playback controls."
 msgstr "Dieses Gerät hat keine Wiedergabe-Regler."
 
-#: alsamixer/mixer_display.c:381
+#: alsamixer/mixer_display.c:388
 msgid "This sound device does not have any capture controls."
 msgstr "Dieses Gerät hat keine Aufnahme-Regler."
 
-#: alsamixer/mixer_display.c:383
+#: alsamixer/mixer_display.c:390
 msgid "This sound device does not have any controls."
 msgstr "Dieses Gerät hat keine Regler."
 
 #. TRANSLATORS: playback on; one character
-#: alsamixer/mixer_display.c:516 alsamixer/mixer_display.c:521
+#: alsamixer/mixer_display.c:523 alsamixer/mixer_display.c:528
 msgid "O"
 msgstr "O"
 
 #. TRANSLATORS: playback muted; one character
-#: alsamixer/mixer_display.c:518 alsamixer/mixer_display.c:522
+#: alsamixer/mixer_display.c:525 alsamixer/mixer_display.c:529
 msgid "M"
 msgstr "M"
 
 #. TRANSLATORS: "left"; no more than two characters
-#: alsamixer/mixer_display.c:536
+#: alsamixer/mixer_display.c:545
 msgid "L"
 msgstr "L"
 
 #. TRANSLATORS: "right"; no more than two characters
-#: alsamixer/mixer_display.c:540
+#: alsamixer/mixer_display.c:551
 msgid "R"
 msgstr "R"
 
 #. TRANSLATORS: no more than eight characters
-#: alsamixer/mixer_display.c:542
+#: alsamixer/mixer_display.c:555
 msgid "CAPTURE"
 msgstr "AUFNAHME"
 
-#: alsamixer/mixer_display.c:592
+#: alsamixer/mixer_display.c:611
 msgid "Front"
 msgstr "Vorne"
 
-#: alsamixer/mixer_display.c:595
+#: alsamixer/mixer_display.c:614
 msgid "Rear"
 msgstr "Hinten"
 
-#: alsamixer/mixer_display.c:598 speaker-test/speaker-test.c:124
+#: alsamixer/mixer_display.c:617 speaker-test/speaker-test.c:124
 msgid "Center"
 msgstr "Mitte"
 
-#: alsamixer/mixer_display.c:601
+#: alsamixer/mixer_display.c:620
 msgid "Woofer"
 msgstr "Bass"
 
-#: alsamixer/mixer_display.c:604
+#: alsamixer/mixer_display.c:623
 msgid "Side"
 msgstr "Seiten"
 
@@ -352,11 +357,11 @@ msgstr "  Clemens Ladisch <clemens@ladisch.de>"
 msgid "Help"
 msgstr "Hilfe"
 
-#: alsamixer/proc_files.c:103
+#: alsamixer/proc_files.c:56
 msgid "Select File"
 msgstr "Datei wählen"
 
-#: alsamixer/textbox.c:52 alsamixer/textbox.c:66
+#: alsamixer/textbox.c:51 alsamixer/textbox.c:65
 msgid "Error"
 msgstr "Fehler"
 
@@ -658,7 +663,7 @@ msgid "nonblock setting error: %s"
 msgstr "Fehler beim Setzen des nonblock-Modus: %s"
 
 #: aplay/aplay.c:852 aplay/aplay.c:976 aplay/aplay.c:1266 aplay/aplay.c:1466
-#: aplay/aplay.c:1989 aplay/aplay.c:2019
+#: aplay/aplay.c:1986 aplay/aplay.c:2016
 msgid "not enough memory"
 msgstr "nicht genug Speicher"
 
@@ -733,7 +738,7 @@ msgstr "Warnung: benutztes Format ist MU_LAW\n"
 msgid "Warning: format is changed to S16_BE\n"
 msgstr "Warnung: benutztes Format ist S16_BE\n"
 
-#: aplay/aplay.c:1214 aplay/aplay.c:2304 aplay/aplay.c:2311 aplay/aplay.c:2836
+#: aplay/aplay.c:1214 aplay/aplay.c:2307 aplay/aplay.c:2314 aplay/aplay.c:2839
 msgid "read error"
 msgstr "Lesefehler"
 
@@ -748,7 +753,7 @@ msgstr ""
 
 #: aplay/aplay.c:1287
 #, c-format
-msgid "Channel %d doesn't match with hw_parmas"
+msgid "Channel %d doesn't match with hw_params"
 msgstr ""
 
 #: aplay/aplay.c:1314
@@ -917,17 +922,17 @@ msgstr "Fertig.\n"
 msgid " !clip  "
 msgstr " !clip  "
 
-#: aplay/aplay.c:1865
+#: aplay/aplay.c:1862
 #, c-format
 msgid "Unsupported bit size %d.\n"
 msgstr "%d-Bit-Samples werden nicht unterstützt.\n"
 
-#: aplay/aplay.c:1899
+#: aplay/aplay.c:1896
 #, c-format
 msgid "Max peak (%li samples): 0x%08x "
 msgstr "Höchstwert (%li Samples): 0x%08x "
 
-#: aplay/aplay.c:1933
+#: aplay/aplay.c:1930
 #, c-format
 msgid ""
 "Suspicious buffer position (%li total): avail = %li, delay = %li, buffer = "
@@ -936,113 +941,113 @@ msgstr ""
 "verdächtige Puffer-Position (total %li): avail = %li, delay = %li, buffer = "
 "%li\n"
 
-#: aplay/aplay.c:2061
+#: aplay/aplay.c:2058
 #, c-format
 msgid "write error: %s"
 msgstr "Schreibfehler: %s"
 
-#: aplay/aplay.c:2109
+#: aplay/aplay.c:2106
 #, c-format
 msgid "writev error: %s"
 msgstr "Vektor-Schreib-Fehler: %s"
 
-#: aplay/aplay.c:2153
+#: aplay/aplay.c:2152
 #, c-format
 msgid "read error: %s"
 msgstr "Lesefehler: %s"
 
-#: aplay/aplay.c:2197
+#: aplay/aplay.c:2199
 #, c-format
 msgid "readv error: %s"
 msgstr "Vektor-Lese-Fehler: %s"
 
-#: aplay/aplay.c:2245
+#: aplay/aplay.c:2248
 msgid "can't allocate buffer for silence"
 msgstr "nicht genug Speicher für Stille-Block"
 
-#: aplay/aplay.c:2254 aplay/aplay.c:2482 aplay/aplay.c:2487 aplay/aplay.c:2537
-#: aplay/aplay.c:2546 aplay/aplay.c:2553 aplay/aplay.c:2563 aplay/aplay.c:2569
-#: aplay/aplay.c:2641 aplay/aplay.c:2671 aplay/aplay.c:2685
+#: aplay/aplay.c:2257 aplay/aplay.c:2485 aplay/aplay.c:2490 aplay/aplay.c:2540
+#: aplay/aplay.c:2549 aplay/aplay.c:2556 aplay/aplay.c:2566 aplay/aplay.c:2572
+#: aplay/aplay.c:2644 aplay/aplay.c:2674 aplay/aplay.c:2688
 msgid "write error"
 msgstr "Schreibfehler"
 
-#: aplay/aplay.c:2267
+#: aplay/aplay.c:2270
 #, c-format
 msgid "voc_pcm_flush - silence error"
 msgstr "voc_pcm_flush - Fehler in set_silence"
 
-#: aplay/aplay.c:2270
+#: aplay/aplay.c:2273
 msgid "voc_pcm_flush error"
 msgstr "Schreibfehler"
 
-#: aplay/aplay.c:2295
+#: aplay/aplay.c:2298
 msgid "malloc error"
 msgstr "nicht genug Speicher"
 
-#: aplay/aplay.c:2299
+#: aplay/aplay.c:2302
 #, c-format
 msgid "Playing Creative Labs Channel file '%s'...\n"
 msgstr "Spiele Creative Labs Channel-Datei '%s'...\n"
 
-#: aplay/aplay.c:2367 aplay/aplay.c:2462
+#: aplay/aplay.c:2370 aplay/aplay.c:2465
 msgid "can't play packed .voc files"
 msgstr "kann komprimierte .voc-Dateien nicht abspielen"
 
-#: aplay/aplay.c:2422
+#: aplay/aplay.c:2425
 #, c-format
 msgid "can't play loops; %s isn't seekable\n"
 msgstr ""
 "kann Schleife nicht abspielen; Dateiposition in %s ist nicht änderbar\n"
 
-#: aplay/aplay.c:2471
+#: aplay/aplay.c:2474
 #, c-format
 msgid "unknown blocktype %d. terminate."
 msgstr "Unbekannter Block-Typ %d. Abbruch."
 
-#: aplay/aplay.c:2605
+#: aplay/aplay.c:2608
 #, c-format
 msgid "Wave doesn't support %s format..."
 msgstr "Format %s wird in WAVE nicht unterstützt ..."
 
-#: aplay/aplay.c:2665
+#: aplay/aplay.c:2668
 #, c-format
 msgid "Sparc Audio doesn't support %s format..."
 msgstr "Format %s wird in Sparc-Audio nicht unterstützt ..."
 
-#: aplay/aplay.c:2740
+#: aplay/aplay.c:2743
 msgid "Playing"
 msgstr "Wiedergabe:"
 
-#: aplay/aplay.c:2740
+#: aplay/aplay.c:2743
 msgid "Recording"
 msgstr "Aufnahme:"
 
-#: aplay/aplay.c:2744
+#: aplay/aplay.c:2747
 #, c-format
 msgid "Rate %d Hz, "
 msgstr "Rate: %d Hz, "
 
-#: aplay/aplay.c:2746
+#: aplay/aplay.c:2749
 #, c-format
 msgid "Mono"
 msgstr "mono"
 
-#: aplay/aplay.c:2748
+#: aplay/aplay.c:2751
 #, c-format
 msgid "Stereo"
 msgstr "stereo"
 
-#: aplay/aplay.c:2750
+#: aplay/aplay.c:2753
 #, c-format
 msgid "Channels %i"
 msgstr "%i Kanäle"
 
-#: aplay/aplay.c:3351
+#: aplay/aplay.c:3356
 #, fuzzy, c-format
 msgid "You need to specify %u files"
 msgstr "Es werden %d Dateien benötigt."
 
-#: aplay/aplay.c:3404
+#: aplay/aplay.c:3409
 #, c-format
 msgid "You need to specify %d files"
 msgstr "Es werden %d Dateien benötigt."
