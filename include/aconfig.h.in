@@ -28,9 +28,9 @@
 /* Define to 1 if you have the <alsa/use-case.h> header file. */
 #undef HAVE_ALSA_USE_CASE_H
 
-/* Define to 1 if you have the Mac OS X function CFLocaleCopyCurrent in the
-   CoreFoundation framework. */
-#undef HAVE_CFLOCALECOPYCURRENT
+/* Define to 1 if you have the Mac OS X function
+   CFLocaleCopyPreferredLanguages in the CoreFoundation framework. */
+#undef HAVE_CFLOCALECOPYPREFERREDLANGUAGES
 
 /* Define to 1 if you have the Mac OS X function CFPreferencesCopyAppValue in
    the CoreFoundation framework. */
@@ -78,6 +78,9 @@
 
 /* Define to 1 if you have the `tinyalsa' library (-ltinyalsa). */
 #undef HAVE_LIBTINYALSA
+
+/* Define if Linux kernel supports memfd_create system call */
+#undef HAVE_MEMFD_CREATE
 
 /* Define to 1 if you have the <memory.h> header file. */
 #undef HAVE_MEMORY_H

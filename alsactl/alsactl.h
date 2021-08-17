@@ -1,3 +1,6 @@
+#include <stdbool.h>
+#include <alsa/asoundlib.h>
+
 extern int debugflag;
 extern int force_restore;
 extern int ignore_nocards;
@@ -6,6 +9,13 @@ extern int use_syslog;
 extern char *command;
 extern char *statefile;
 extern char *lockfile;
+
+struct snd_card_iterator {
+	int card;
+	char name[16];
+	bool single;
+	bool first;
+};
 
 void info_(const char *fcn, long line, const char *fmt, ...);
 void error_(const char *fcn, long line, const char *fmt, ...);
@@ -26,20 +36,31 @@ void error_handler(const char *file, int line, const char *function, int err, co
 #endif	
 
 #define FLAG_UCM_DISABLED	(1<<0)
-#define FLAG_UCM_DEFAULTS	(1<<1)
+#define FLAG_UCM_FBOOT		(1<<1)
+#define FLAG_UCM_BOOT		(1<<2)
+#define FLAG_UCM_DEFAULTS	(1<<3)
 
-int init(const char *file, int flags, const char *cardname);
+void snd_card_iterator_init(struct snd_card_iterator *iter, int cardno);
+int snd_card_iterator_sinit(struct snd_card_iterator *iter, const char *cardname);
+const char *snd_card_iterator_next(struct snd_card_iterator *iter);
+int snd_card_iterator_error(struct snd_card_iterator *iter);
+
+int load_configuration(const char *file, snd_config_t **top, int *open_failed);
+int init(const char *cfgdir, const char *file, int flags, const char *cardname);
 int init_ucm(int flags, int cardno);
 int state_lock(const char *file, int timeout);
 int state_unlock(int fd, const char *file);
 int save_state(const char *file, const char *cardname);
-int load_state(const char *file, const char *initfile, int initflags,
+int load_state(const char *cfgdir, const char *file,
+	       const char *initfile, int initflags,
 	       const char *cardname, int do_init);
 int power(const char *argv[], int argc);
 int monitor(const char *name);
 int state_daemon(const char *file, const char *cardname, int period,
 		 const char *pidfile);
 int state_daemon_kill(const char *pidfile, const char *cmd);
+int clean(const char *cardname, char *const *extra_args);
+int snd_card_clean_cfgdir(const char *cfgdir, int cardno);
 
 /* utils */
 
