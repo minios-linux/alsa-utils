@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: alsa-utils 1.2.4\n"
+"Project-Id-Version: alsa-utils 1.2.5.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2020-10-15 11:46+0000\n"
+"POT-Creation-Date: 2021-06-14 11:46+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -29,7 +29,7 @@ msgstr ""
 msgid "cannot enumerate sound cards"
 msgstr ""
 
-#: alsamixer/card_select.c:147
+#: alsamixer/card_select.c:151
 msgid "enter device name..."
 msgstr ""
 
@@ -62,17 +62,17 @@ msgstr ""
 msgid "invalid card index: %s\n"
 msgstr ""
 
-#: alsamixer/cli.c:126
+#: alsamixer/cli.c:130
 #, c-format
 msgid "unknown abstraction level: %s\n"
 msgstr ""
 
-#: alsamixer/cli.c:131
+#: alsamixer/cli.c:135
 #, c-format
 msgid "unknown option: %c\n"
 msgstr ""
 
-#: alsamixer/cli.c:133
+#: alsamixer/cli.c:137
 msgid "try `alsamixer --help' for more information\n"
 msgstr ""
 
@@ -429,7 +429,7 @@ msgid ""
 "    --fatal-errors      treat all errors as fatal\n"
 msgstr ""
 
-#: aplay/aplay.c:250 speaker-test/speaker-test.c:945
+#: aplay/aplay.c:250 speaker-test/speaker-test.c:961
 #, c-format
 msgid "Recognized sample formats are:"
 msgstr ""
@@ -509,483 +509,509 @@ msgstr ""
 msgid "value %i for channels is invalid"
 msgstr ""
 
-#: aplay/aplay.c:629
+#: aplay/aplay.c:630
 #, c-format
 msgid "wrong extended format '%s'"
 msgstr ""
 
-#: aplay/aplay.c:637
+#: aplay/aplay.c:638
 #, c-format
 msgid "invalid rate argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:644
+#: aplay/aplay.c:645
 #, c-format
 msgid "bad speed value %i"
 msgstr ""
 
-#: aplay/aplay.c:650
+#: aplay/aplay.c:651
 msgid "duration and samples arguments cannot be used together"
 msgstr ""
 
-#: aplay/aplay.c:655
+#: aplay/aplay.c:656
 #, c-format
 msgid "invalid duration argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:662
+#: aplay/aplay.c:663
 msgid "samples and duration arguments cannot be used together"
 msgstr ""
 
-#: aplay/aplay.c:667
+#: aplay/aplay.c:668
 #, c-format
 msgid "invalid samples argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:679
+#: aplay/aplay.c:680
 #, c-format
 msgid "invalid period time argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:686
+#: aplay/aplay.c:687
 #, c-format
 msgid "invalid buffer time argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:693
+#: aplay/aplay.c:694
 #, c-format
 msgid "invalid period size argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:700
+#: aplay/aplay.c:701
 #, c-format
 msgid "invalid buffer size argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:707
+#: aplay/aplay.c:708
 #, c-format
 msgid "invalid min available space argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:714
+#: aplay/aplay.c:715
 #, c-format
 msgid "invalid start delay argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:721
+#: aplay/aplay.c:722
 #, c-format
 msgid "invalid stop delay argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:776
+#: aplay/aplay.c:777
 #, c-format
 msgid "invalid test coef argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:788
+#: aplay/aplay.c:789
 #, c-format
 msgid "invalid max file time argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:808 speaker-test/speaker-test.c:571
+#: aplay/aplay.c:809 speaker-test/speaker-test.c:587
 #, c-format
 msgid "Unable to parse channel map string: %s\n"
 msgstr ""
 
-#: aplay/aplay.c:814
+#: aplay/aplay.c:815
 #, c-format
 msgid "Try `%s --help' for more information.\n"
 msgstr ""
 
-#: aplay/aplay.c:830
+#: aplay/aplay.c:831
 #, c-format
 msgid "audio open error: %s"
 msgstr ""
 
-#: aplay/aplay.c:835
+#: aplay/aplay.c:836
 #, c-format
 msgid "info error: %s"
 msgstr ""
 
-#: aplay/aplay.c:842
+#: aplay/aplay.c:843
 #, c-format
 msgid "nonblock setting error: %s"
 msgstr ""
 
-#: aplay/aplay.c:852 aplay/aplay.c:976 aplay/aplay.c:1266 aplay/aplay.c:1466
-#: aplay/aplay.c:1986 aplay/aplay.c:2016
+#: aplay/aplay.c:861 aplay/aplay.c:985 aplay/aplay.c:1275 aplay/aplay.c:1475
+#: aplay/aplay.c:2045 aplay/aplay.c:2075
 msgid "not enough memory"
 msgstr ""
 
-#: aplay/aplay.c:876
+#: aplay/aplay.c:885
 #, c-format
 msgid "Cannot create process ID file %s: %s"
 msgstr ""
 
-#: aplay/aplay.c:966
+#: aplay/aplay.c:975
 #, c-format
 msgid "read error (called from line %i)"
 msgstr ""
 
-#: aplay/aplay.c:1033
+#: aplay/aplay.c:1042
 #, c-format
 msgid "unknown length of 'fmt ' chunk (read %u, should be %u at least)"
 msgstr ""
 
-#: aplay/aplay.c:1044
+#: aplay/aplay.c:1053
 #, c-format
 msgid ""
 "unknown length of extensible 'fmt ' chunk (read %u, should be %u at least)"
 msgstr ""
 
-#: aplay/aplay.c:1049
+#: aplay/aplay.c:1058
 msgid "wrong format tag in extensible 'fmt ' chunk"
 msgstr ""
 
-#: aplay/aplay.c:1056
+#: aplay/aplay.c:1065
 #, c-format
 msgid "can't play WAVE-file format 0x%04x which is not PCM or FLOAT encoded"
 msgstr ""
 
-#: aplay/aplay.c:1061
+#: aplay/aplay.c:1070
 #, c-format
 msgid "can't play WAVE-files with %d tracks"
 msgstr ""
 
-#: aplay/aplay.c:1069 aplay/aplay.c:1195
+#: aplay/aplay.c:1078 aplay/aplay.c:1204
 #, c-format
 msgid "Warning: format is changed to U8\n"
 msgstr ""
 
-#: aplay/aplay.c:1079 aplay/aplay.c:1092 aplay/aplay.c:1103
+#: aplay/aplay.c:1088 aplay/aplay.c:1101 aplay/aplay.c:1112
 #, c-format
 msgid "Warning: format is changed to %s\n"
 msgstr ""
 
-#: aplay/aplay.c:1108
+#: aplay/aplay.c:1117
 #, c-format
 msgid ""
 " can't play WAVE-files with sample %d bits in %d bytes wide (%d channels)"
 msgstr ""
 
-#: aplay/aplay.c:1131
+#: aplay/aplay.c:1140
 #, c-format
 msgid " can't play WAVE-files with sample %d bits wide"
 msgstr ""
 
-#: aplay/aplay.c:1189
+#: aplay/aplay.c:1198
 #, c-format
 msgid "Warning: format is changed to MU_LAW\n"
 msgstr ""
 
-#: aplay/aplay.c:1201
+#: aplay/aplay.c:1210
 #, c-format
 msgid "Warning: format is changed to S16_BE\n"
 msgstr ""
 
-#: aplay/aplay.c:1214 aplay/aplay.c:2307 aplay/aplay.c:2314 aplay/aplay.c:2839
+#: aplay/aplay.c:1223 aplay/aplay.c:2366 aplay/aplay.c:2373 aplay/aplay.c:2902
 msgid "read error"
 msgstr ""
 
-#: aplay/aplay.c:1244
+#: aplay/aplay.c:1253
 msgid "Channel numbers don't match between hw_params and channel map"
 msgstr ""
 
-#: aplay/aplay.c:1253
+#: aplay/aplay.c:1262
 #, c-format
 msgid "Warning: unable to get channel map\n"
 msgstr ""
 
-#: aplay/aplay.c:1287
+#: aplay/aplay.c:1296
 #, c-format
 msgid "Channel %d doesn't match with hw_params"
 msgstr ""
 
-#: aplay/aplay.c:1314
+#: aplay/aplay.c:1323
 msgid "Broken configuration for this PCM: no configurations available"
 msgstr ""
 
-#: aplay/aplay.c:1318
+#: aplay/aplay.c:1327
 #, c-format
 msgid "HW Params of device \"%s\":\n"
 msgstr ""
 
-#: aplay/aplay.c:1338
+#: aplay/aplay.c:1347
 msgid "Access type not available"
 msgstr ""
 
-#: aplay/aplay.c:1343
+#: aplay/aplay.c:1352
 msgid "Sample format non available"
 msgstr ""
 
-#: aplay/aplay.c:1349
+#: aplay/aplay.c:1358
 msgid "Channels count non available"
 msgstr ""
 
-#: aplay/aplay.c:1364
+#: aplay/aplay.c:1373
 #, c-format
 msgid "Warning: rate is not accurate (requested = %iHz, got = %iHz)\n"
 msgstr ""
 
-#: aplay/aplay.c:1370
+#: aplay/aplay.c:1379
 #, c-format
 msgid "         please, try the plug plugin %s\n"
 msgstr ""
 
-#: aplay/aplay.c:1407
+#: aplay/aplay.c:1416
 msgid "Unable to install hw params:"
 msgstr ""
 
-#: aplay/aplay.c:1414
+#: aplay/aplay.c:1423
 #, c-format
 msgid "Can't use period equal to buffer size (%lu == %lu)"
 msgstr ""
 
-#: aplay/aplay.c:1420
+#: aplay/aplay.c:1429
 msgid "Unable to get current sw params."
 msgstr ""
 
-#: aplay/aplay.c:1449
+#: aplay/aplay.c:1458
 msgid "unable to install sw params:"
 msgstr ""
 
-#: aplay/aplay.c:1484
+#: aplay/aplay.c:1493
 #, c-format
 msgid "snd_pcm_mmap_begin problem: %s"
 msgstr ""
 
-#: aplay/aplay.c:1513
+#: aplay/aplay.c:1522
 #, c-format
 msgid "stdin O_NONBLOCK flag setup failed\n"
 msgstr ""
 
-#: aplay/aplay.c:1537
+#: aplay/aplay.c:1559
 #, c-format
 msgid "\rPAUSE command ignored (no hw support)\n"
 msgstr ""
 
-#: aplay/aplay.c:1545
+#: aplay/aplay.c:1567
 #, c-format
 msgid "pause push error: %s"
 msgstr ""
 
-#: aplay/aplay.c:1556
+#: aplay/aplay.c:1578
 #, c-format
 msgid "pause release error: %s"
 msgstr ""
 
-#: aplay/aplay.c:1572
+#: aplay/aplay.c:1594
 #, c-format
 msgid ""
 "\r=== PAUSE ===                                                            "
 msgstr ""
 
-#: aplay/aplay.c:1614
+#: aplay/aplay.c:1636
 #, c-format
 msgid "status error: %s"
 msgstr ""
 
-#: aplay/aplay.c:1619
+#: aplay/aplay.c:1641
 #, c-format
 msgid "fatal %s: %s"
 msgstr ""
 
-#: aplay/aplay.c:1620 aplay/aplay.c:1631 aplay/aplay.c:1634 aplay/aplay.c:1642
+#: aplay/aplay.c:1642 aplay/aplay.c:1653 aplay/aplay.c:1656 aplay/aplay.c:1664
 msgid "underrun"
 msgstr ""
 
-#: aplay/aplay.c:1620 aplay/aplay.c:1631 aplay/aplay.c:1642
+#: aplay/aplay.c:1642 aplay/aplay.c:1653 aplay/aplay.c:1664
 msgid "overrun"
 msgstr ""
 
-#: aplay/aplay.c:1630 aplay/aplay.c:1641
+#: aplay/aplay.c:1652 aplay/aplay.c:1663
 #, c-format
 msgid "%s!!! (at least %.3f ms long)\n"
 msgstr ""
 
-#: aplay/aplay.c:1646
+#: aplay/aplay.c:1668
 #, c-format
 msgid "Status:\n"
 msgstr ""
 
-#: aplay/aplay.c:1650
+#: aplay/aplay.c:1672
 #, c-format
 msgid "xrun: prepare error: %s"
 msgstr ""
 
-#: aplay/aplay.c:1656
+#: aplay/aplay.c:1679
 #, c-format
 msgid "Status(DRAINING):\n"
 msgstr ""
 
-#: aplay/aplay.c:1660
+#: aplay/aplay.c:1683
 #, c-format
 msgid "capture stream format change? attempting recover...\n"
 msgstr ""
 
-#: aplay/aplay.c:1662
+#: aplay/aplay.c:1685
 #, c-format
 msgid "xrun(DRAINING): prepare error: %s"
 msgstr ""
 
-#: aplay/aplay.c:1669
+#: aplay/aplay.c:1692
 #, c-format
 msgid "Status(R/W):\n"
 msgstr ""
 
-#: aplay/aplay.c:1672
+#: aplay/aplay.c:1695
 #, c-format
 msgid "read/write error, state = %s"
 msgstr ""
 
-#: aplay/aplay.c:1682
+#: aplay/aplay.c:1705
 #, c-format
 msgid "Suspended. Trying resume. "
 msgstr ""
 
-#: aplay/aplay.c:1688
+#: aplay/aplay.c:1711
 #, c-format
 msgid "Failed. Restarting stream. "
 msgstr ""
 
-#: aplay/aplay.c:1691
+#: aplay/aplay.c:1714
 #, c-format
 msgid "suspend: prepare error: %s"
 msgstr ""
 
-#: aplay/aplay.c:1696
+#: aplay/aplay.c:1719
 #, c-format
 msgid "Done.\n"
 msgstr ""
 
-#: aplay/aplay.c:1718
+#: aplay/aplay.c:1741
 #, c-format
 msgid " !clip  "
 msgstr ""
 
-#: aplay/aplay.c:1862
+#: aplay/aplay.c:1885
 #, c-format
 msgid "Unsupported bit size %d.\n"
 msgstr ""
 
-#: aplay/aplay.c:1896
+#: aplay/aplay.c:1919
 #, c-format
 msgid "Max peak (%li samples): 0x%08x "
 msgstr ""
 
-#: aplay/aplay.c:1930
+#: aplay/aplay.c:1960
 #, c-format
 msgid ""
 "Suspicious buffer position (%li total): avail = %li, delay = %li, buffer = "
 "%li\n"
 msgstr ""
 
-#: aplay/aplay.c:2058
+#: aplay/aplay.c:1969
+#, c-format
+msgid ""
+"Suspicious status buffer position (%li total): avail = %li, delay = %li, "
+"buffer = %li\n"
+msgstr ""
+
+#: aplay/aplay.c:1973
+#, c-format
+msgid ""
+"Suspicious buffer position avail > delay (%li total): avail = %li, delay = "
+"%li\n"
+msgstr ""
+
+#: aplay/aplay.c:1977
+#, c-format
+msgid ""
+"Suspicious status buffer position avail > delay (%li total): avail = %li, "
+"delay = %li\n"
+msgstr ""
+
+#: aplay/aplay.c:2020
+#, c-format
+msgid "Status(R/W) (standalone avail=%li delay=%li):\n"
+msgstr ""
+
+#: aplay/aplay.c:2117
 #, c-format
 msgid "write error: %s"
 msgstr ""
 
-#: aplay/aplay.c:2106
+#: aplay/aplay.c:2165
 #, c-format
 msgid "writev error: %s"
 msgstr ""
 
-#: aplay/aplay.c:2152
+#: aplay/aplay.c:2211
 #, c-format
 msgid "read error: %s"
 msgstr ""
 
-#: aplay/aplay.c:2199
+#: aplay/aplay.c:2258
 #, c-format
 msgid "readv error: %s"
 msgstr ""
 
-#: aplay/aplay.c:2248
+#: aplay/aplay.c:2307
 msgid "can't allocate buffer for silence"
 msgstr ""
 
-#: aplay/aplay.c:2257 aplay/aplay.c:2485 aplay/aplay.c:2490 aplay/aplay.c:2540
-#: aplay/aplay.c:2549 aplay/aplay.c:2556 aplay/aplay.c:2566 aplay/aplay.c:2572
-#: aplay/aplay.c:2644 aplay/aplay.c:2674 aplay/aplay.c:2688
+#: aplay/aplay.c:2316 aplay/aplay.c:2544 aplay/aplay.c:2549 aplay/aplay.c:2601
+#: aplay/aplay.c:2610 aplay/aplay.c:2617 aplay/aplay.c:2627 aplay/aplay.c:2633
+#: aplay/aplay.c:2705 aplay/aplay.c:2735 aplay/aplay.c:2749
 msgid "write error"
 msgstr ""
 
-#: aplay/aplay.c:2270
+#: aplay/aplay.c:2329
 #, c-format
 msgid "voc_pcm_flush - silence error"
 msgstr ""
 
-#: aplay/aplay.c:2273
+#: aplay/aplay.c:2332
 msgid "voc_pcm_flush error"
 msgstr ""
 
-#: aplay/aplay.c:2298
+#: aplay/aplay.c:2357
 msgid "malloc error"
 msgstr ""
 
-#: aplay/aplay.c:2302
+#: aplay/aplay.c:2361
 #, c-format
 msgid "Playing Creative Labs Channel file '%s'...\n"
 msgstr ""
 
-#: aplay/aplay.c:2370 aplay/aplay.c:2465
+#: aplay/aplay.c:2429 aplay/aplay.c:2524
 msgid "can't play packed .voc files"
 msgstr ""
 
-#: aplay/aplay.c:2425
+#: aplay/aplay.c:2484
 #, c-format
 msgid "can't play loops; %s isn't seekable\n"
 msgstr ""
 
-#: aplay/aplay.c:2474
+#: aplay/aplay.c:2533
 #, c-format
 msgid "unknown blocktype %d. terminate."
 msgstr ""
 
-#: aplay/aplay.c:2608
+#: aplay/aplay.c:2669
 #, c-format
 msgid "Wave doesn't support %s format..."
 msgstr ""
 
-#: aplay/aplay.c:2668
+#: aplay/aplay.c:2729
 #, c-format
 msgid "Sparc Audio doesn't support %s format..."
 msgstr ""
 
-#: aplay/aplay.c:2743
+#: aplay/aplay.c:2804
 msgid "Playing"
 msgstr ""
 
-#: aplay/aplay.c:2743
+#: aplay/aplay.c:2804
 msgid "Recording"
 msgstr ""
 
-#: aplay/aplay.c:2747
+#: aplay/aplay.c:2808
 #, c-format
 msgid "Rate %d Hz, "
 msgstr ""
 
-#: aplay/aplay.c:2749
+#: aplay/aplay.c:2810
 #, c-format
 msgid "Mono"
 msgstr ""
 
-#: aplay/aplay.c:2751
+#: aplay/aplay.c:2812
 #, c-format
 msgid "Stereo"
 msgstr ""
 
-#: aplay/aplay.c:2753
+#: aplay/aplay.c:2814
 #, c-format
 msgid "Channels %i"
 msgstr ""
 
-#: aplay/aplay.c:3356
+#: aplay/aplay.c:3421
 #, c-format
 msgid "You need to specify %u files"
 msgstr ""
 
-#: aplay/aplay.c:3409
+#: aplay/aplay.c:3474
 #, c-format
 msgid "You need to specify %d files"
 msgstr ""
@@ -1116,7 +1142,7 @@ msgstr ""
 msgid "invalid sender address %s\n"
 msgstr ""
 
-#: seq/aconnect/aconnect.c:370 seq/aseqnet/aseqnet.c:290
+#: seq/aconnect/aconnect.c:370 seq/aseqnet/aseqnet.c:300
 #, c-format
 msgid "invalid destination address %s\n"
 msgstr ""
@@ -1141,127 +1167,132 @@ msgstr ""
 msgid "Connection failed (%s)\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:164
+#: seq/aseqnet/aseqnet.c:169
 #, c-format
 msgid "aseqnet - network client/server on ALSA sequencer\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:165
+#: seq/aseqnet/aseqnet.c:170
 #, c-format
 msgid "  Copyright (C) 1999 Takashi Iwai\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:166
+#: seq/aseqnet/aseqnet.c:171
 #, c-format
 msgid "usage:\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:167
+#: seq/aseqnet/aseqnet.c:172
 #, c-format
 msgid "  server mode: aseqnet [-options]\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:168
+#: seq/aseqnet/aseqnet.c:173
 #, c-format
 msgid "  client mode: aseqnet [-options] server_host\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:169
+#: seq/aseqnet/aseqnet.c:174
 #, c-format
 msgid "options:\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:170
+#: seq/aseqnet/aseqnet.c:175
 #, c-format
 msgid "  -p,--port # : specify TCP port (digit or service name)\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:171
+#: seq/aseqnet/aseqnet.c:176
 #, c-format
 msgid "  -s,--source addr : read from given addr (client:port)\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:172
+#: seq/aseqnet/aseqnet.c:177
 #, c-format
 msgid "  -d,--dest addr : write to given addr (client:port)\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:173
+#: seq/aseqnet/aseqnet.c:178
+#, c-format
+msgid "  -n,--name value : use a specific midi process name\n"
+msgstr ""
+
+#: seq/aseqnet/aseqnet.c:179
 #, c-format
 msgid "  -v, --verbose : print verbose messages\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:174
+#: seq/aseqnet/aseqnet.c:180
 #, c-format
 msgid "  -i, --info : print certain received events\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:188
+#: seq/aseqnet/aseqnet.c:194
 #, c-format
 msgid "can't malloc\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:213
+#: seq/aseqnet/aseqnet.c:219
 #, c-format
 msgid "closing files..\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:272
+#: seq/aseqnet/aseqnet.c:282
 #, c-format
 msgid "sequencer opened: %d:%d\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:279
+#: seq/aseqnet/aseqnet.c:289
 #, c-format
 msgid "invalid source address %s\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:309
+#: seq/aseqnet/aseqnet.c:319
 #, c-format
 msgid "service '%s' is not found in /etc/services\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:377
+#: seq/aseqnet/aseqnet.c:387
 #, c-format
 msgid "too many connections!\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:388
+#: seq/aseqnet/aseqnet.c:398
 #, c-format
 msgid "accepted[%d]\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:411
+#: seq/aseqnet/aseqnet.c:421
 #, c-format
 msgid "can't get address %s\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:422
+#: seq/aseqnet/aseqnet.c:432
 #, c-format
 msgid "ok.. connected\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:518
+#: seq/aseqnet/aseqnet.c:531
 #, c-format
 msgid "Channel %2d: Control event : %5d\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:522
+#: seq/aseqnet/aseqnet.c:535
 #, c-format
 msgid "Channel %2d: Pitchbender   : %5d\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:526
+#: seq/aseqnet/aseqnet.c:539
 #, c-format
 msgid "Channel %2d: Note On event : %5d\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:530
+#: seq/aseqnet/aseqnet.c:543
 #, c-format
 msgid "Channel %2d: Note Off event: %5d\n"
 msgstr ""
 
-#: seq/aseqnet/aseqnet.c:585
+#: seq/aseqnet/aseqnet.c:598
 #, c-format
 msgid "disconnected\n"
 msgstr ""
@@ -1326,202 +1357,202 @@ msgstr ""
 msgid "Channel 16"
 msgstr ""
 
-#: speaker-test/speaker-test.c:424
+#: speaker-test/speaker-test.c:440
 #, c-format
 msgid "Broken configuration for playback: no configurations available: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:431
+#: speaker-test/speaker-test.c:447
 #, c-format
 msgid "Access type not available for playback: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:438
+#: speaker-test/speaker-test.c:454
 #, c-format
 msgid "Sample format not available for playback: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:445
+#: speaker-test/speaker-test.c:461
 #, c-format
 msgid "Channels count (%i) not available for playbacks: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:453
+#: speaker-test/speaker-test.c:469
 #, c-format
 msgid "Rate %iHz not available for playback: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:458
+#: speaker-test/speaker-test.c:474
 #, c-format
 msgid "Rate doesn't match (requested %iHz, get %iHz, err %d)\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:462
+#: speaker-test/speaker-test.c:478
 #, c-format
 msgid "Rate set to %iHz (requested %iHz)\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:468
+#: speaker-test/speaker-test.c:484
 #, c-format
 msgid "Buffer size range from %lu to %lu\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:469
+#: speaker-test/speaker-test.c:485
 #, c-format
 msgid "Period size range from %lu to %lu\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:471
+#: speaker-test/speaker-test.c:487
 #, c-format
 msgid "Requested period time %u us\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:474
+#: speaker-test/speaker-test.c:490
 #, c-format
 msgid "Unable to set period time %u us for playback: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:480
+#: speaker-test/speaker-test.c:496
 #, c-format
 msgid "Requested buffer time %u us\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:483
+#: speaker-test/speaker-test.c:499
 #, c-format
 msgid "Unable to set buffer time %u us for playback: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:492
+#: speaker-test/speaker-test.c:508
 #, c-format
 msgid "Using max buffer size %lu\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:495
+#: speaker-test/speaker-test.c:511
 #, c-format
 msgid "Unable to set buffer size %lu for playback: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:501
+#: speaker-test/speaker-test.c:517
 #, c-format
 msgid "Periods = %u\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:504
+#: speaker-test/speaker-test.c:520
 #, c-format
 msgid "Unable to set nperiods %u for playback: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:513
+#: speaker-test/speaker-test.c:529
 #, c-format
 msgid "Unable to set hw params for playback: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:519
+#: speaker-test/speaker-test.c:535
 #, c-format
 msgid "was set period_size = %lu\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:520
+#: speaker-test/speaker-test.c:536
 #, c-format
 msgid "was set buffer_size = %lu\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:522
+#: speaker-test/speaker-test.c:538
 #, c-format
 msgid "buffer to small, could not use\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:535
+#: speaker-test/speaker-test.c:551
 #, c-format
 msgid "Unable to determine current swparams for playback: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:542
+#: speaker-test/speaker-test.c:558
 #, c-format
 msgid "Unable to set start threshold mode for playback: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:549
+#: speaker-test/speaker-test.c:565
 #, c-format
 msgid "Unable to set avail min for playback: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:556
+#: speaker-test/speaker-test.c:572
 #, c-format
 msgid "Unable to set sw params for playback: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:576
+#: speaker-test/speaker-test.c:592
 #, c-format
 msgid "Unable to set channel map: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:601
+#: speaker-test/speaker-test.c:617
 #, c-format
 msgid "Can't recovery from underrun, prepare failed: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:612
+#: speaker-test/speaker-test.c:628
 #, c-format
 msgid "Can't recovery from suspend, prepare failed: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:676 speaker-test/speaker-test.c:1191
+#: speaker-test/speaker-test.c:692 speaker-test/speaker-test.c:1207
 #, c-format
 msgid "No enough memory\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:681
+#: speaker-test/speaker-test.c:697
 #, c-format
 msgid "Cannot open WAV file %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:685 speaker-test/speaker-test.c:714
+#: speaker-test/speaker-test.c:701 speaker-test/speaker-test.c:730
 #, c-format
 msgid "Invalid WAV file %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:690
+#: speaker-test/speaker-test.c:706
 #, c-format
 msgid "Not a WAV file: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:694
+#: speaker-test/speaker-test.c:710
 #, c-format
 msgid "Unsupported WAV format %d for %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:699
+#: speaker-test/speaker-test.c:715
 #, c-format
 msgid "%s is not a mono stream (%d channels)\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:704
+#: speaker-test/speaker-test.c:720
 #, c-format
 msgid "Sample rate doesn't match (%d) for %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:709
+#: speaker-test/speaker-test.c:725
 #, c-format
 msgid "Unsupported sample format bits %d for %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:770
+#: speaker-test/speaker-test.c:786
 #, c-format
 msgid "Undefined channel %d\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:821
+#: speaker-test/speaker-test.c:837
 #, c-format
 msgid "Write error: %d,%s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:823
+#: speaker-test/speaker-test.c:839
 #, c-format
 msgid "xrun_recovery failed: %d,%s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:926
+#: speaker-test/speaker-test.c:942
 #, c-format
 msgid ""
 "Usage: speaker-test [OPTION]... \n"
@@ -1545,72 +1576,72 @@ msgid ""
 "\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1058
+#: speaker-test/speaker-test.c:1074
 #, c-format
 msgid "Invalid number of periods %d\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1074 speaker-test/speaker-test.c:1078
+#: speaker-test/speaker-test.c:1090 speaker-test/speaker-test.c:1094
 #, c-format
 msgid "Invalid test type %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1111
+#: speaker-test/speaker-test.c:1127
 #, c-format
 msgid "Unknown option '%c'\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1125
+#: speaker-test/speaker-test.c:1141
 #, c-format
 msgid "Invalid parameter for -s option.\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1140
+#: speaker-test/speaker-test.c:1156
 #, c-format
 msgid "Playback device is %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1141
+#: speaker-test/speaker-test.c:1157
 #, c-format
 msgid "Stream parameters are %iHz, %s, %i channels\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1144
+#: speaker-test/speaker-test.c:1160
 #, c-format
 msgid "Using 16 octaves of pink noise\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1147
+#: speaker-test/speaker-test.c:1163
 #, c-format
 msgid "Sine wave rate is %.4fHz\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1150
+#: speaker-test/speaker-test.c:1166
 #, c-format
 msgid "WAV file(s)\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1160
+#: speaker-test/speaker-test.c:1176
 #, c-format
 msgid "Playback open error: %d,%s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1166
+#: speaker-test/speaker-test.c:1182
 #, c-format
 msgid "Setting of hwparams failed: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1170
+#: speaker-test/speaker-test.c:1186
 #, c-format
 msgid "Setting of swparams failed: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1216 speaker-test/speaker-test.c:1238
+#: speaker-test/speaker-test.c:1232 speaker-test/speaker-test.c:1254
 #, c-format
 msgid "Transfer failed: %s\n"
 msgstr ""
 
-#: speaker-test/speaker-test.c:1224
+#: speaker-test/speaker-test.c:1240
 #, c-format
 msgid "Time per period = %lf\n"
 msgstr ""
