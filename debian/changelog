@@ -4,6 +4,7 @@ alsa-utils (1.2.5.1-1) UNRELEASED; urgency=low
   * New upstream release.
   * Add additional upstream metadata entries.
   * Refresh patches.
+  * Update to Standards-Version 4.6.0, no changes needed.
 
   [ Debian Janitor ]
   * Set upstream metadata fields: Repository.
