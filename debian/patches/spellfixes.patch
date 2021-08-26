@@ -1,11 +1,11 @@
 Author: Elimar Riesebieter <riesebie@lxtec.de>
 Description: fix some spell errorrs in alsactl binary.
 
-Index: alsa-utils-1.1.3/alsactl/alsactl.c
+Index: alsa-utils/alsactl/alsactl.c
 ===================================================================
---- alsa-utils-1.1.3.orig/alsactl/alsactl.c
-+++ alsa-utils-1.1.3/alsactl/alsactl.c
-@@ -90,7 +90,7 @@ static struct arg args[] = {
+--- alsa-utils.orig/alsactl/alsactl.c
++++ alsa-utils/alsactl/alsactl.c
+@@ -93,7 +93,7 @@ static struct arg args[] = {
  { FILEARG | 'e', "pid-file", "pathname for the process id (daemon mode)" },
  { HEADER, NULL, "Available init options:" },
  { ENVARG | 'E', "env", "set environment variable for init phase (NAME=VALUE)" },
@@ -14,10 +14,10 @@ Index: alsa-utils-1.1.3/alsactl/alsactl.c
  { 0, NULL, "  (default " DATADIR "/init/00main)" },
  { 'b', "background", "run daemon in background" },
  { 's', "syslog", "use syslog for messages" },
-Index: alsa-utils-1.1.3/alsactl/init_parse.c
+Index: alsa-utils/alsactl/init_parse.c
 ===================================================================
---- alsa-utils-1.1.3.orig/alsactl/init_parse.c
-+++ alsa-utils-1.1.3/alsactl/init_parse.c
+--- alsa-utils.orig/alsactl/init_parse.c
++++ alsa-utils/alsactl/init_parse.c
 @@ -939,7 +939,7 @@ static int get_key(char **line, char **k
  }
  
@@ -63,10 +63,10 @@ Index: alsa-utils-1.1.3/alsactl/init_parse.c
  		return EXIT_SUCCESS;
  	}
  	Perror(space, "unknown buildin command '%s'", command0);
-Index: alsa-utils-1.1.3/alsactl/init_utils_run.c
+Index: alsa-utils/alsactl/init_utils_run.c
 ===================================================================
---- alsa-utils-1.1.3.orig/alsactl/init_utils_run.c
-+++ alsa-utils-1.1.3/alsactl/init_utils_run.c
+--- alsa-utils.orig/alsactl/init_utils_run.c
++++ alsa-utils/alsactl/init_utils_run.c
 @@ -24,12 +24,12 @@
  static
  int run_program1(struct space *space,
@@ -109,11 +109,11 @@ Index: alsa-utils-1.1.3/alsactl/init_utils_run.c
 +		return run_program1(space, command0, result, resize, reslen, log);
 +	return run_program0(space, command0, result, resize, reslen, log);
  }
-Index: alsa-utils-1.1.3/alsactl/state.c
+Index: alsa-utils/alsactl/state.c
 ===================================================================
---- alsa-utils-1.1.3.orig/alsactl/state.c
-+++ alsa-utils-1.1.3/alsactl/state.c
-@@ -1160,7 +1160,7 @@ static int restore_config_value(snd_ctl_
+--- alsa-utils.orig/alsactl/state.c
++++ alsa-utils/alsactl/state.c
+@@ -1168,7 +1168,7 @@ static int restore_config_value(snd_ctl_
  	case SND_CTL_ELEM_TYPE_IEC958:
  		break;
  	default:

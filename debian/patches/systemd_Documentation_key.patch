@@ -12,7 +12,7 @@ Index: alsa-utils/alsactl/alsa-restore.service.in
 +Documentation=man:alsactl(1)
  ConditionPathExists=!@daemonswitch@
  ConditionPathExistsGlob=/dev/snd/control*
- ConditionPathExists=@asoundrcfile@
+ 
 Index: alsa-utils/alsactl/alsa-state.service.in
 ===================================================================
 --- alsa-utils.orig/alsactl/alsa-state.service.in

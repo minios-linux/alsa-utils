@@ -3,6 +3,7 @@ alsa-utils (1.2.5.1-1) UNRELEASED; urgency=low
   [ Jordi Mallach ]
   * New upstream release.
   * Add additional upstream metadata entries.
+  * Refresh patches.
 
   [ Debian Janitor ]
   * Set upstream metadata fields: Repository.

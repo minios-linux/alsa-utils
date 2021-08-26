@@ -31,7 +31,7 @@ Index: alsa-utils/alsactl/alsa-restore.service.in
 ===================================================================
 --- alsa-utils.orig/alsactl/alsa-restore.service.in
 +++ alsa-utils/alsactl/alsa-restore.service.in
-@@ -12,5 +12,5 @@ ConditionPathExists=@asoundrcfile@
+@@ -11,5 +11,5 @@ ConditionPathExistsGlob=/dev/snd/control
  [Service]
  Type=oneshot
  RemainAfterExit=true
@@ -55,7 +55,7 @@ Index: alsa-utils/configure.ac
 ===================================================================
 --- alsa-utils.orig/configure.ac
 +++ alsa-utils/configure.ac
-@@ -426,6 +426,12 @@ AC_ARG_WITH([alsactl-pidfile-dir],
+@@ -431,6 +431,12 @@ AC_ARG_WITH([alsactl-pidfile-dir],
          [ALSACTL_PIDFILE_DIR="/var/run"])
  AC_SUBST(ALSACTL_PIDFILE_DIR)
  
