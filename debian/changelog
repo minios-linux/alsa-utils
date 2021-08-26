@@ -1,4 +1,4 @@
-alsa-utils (1.2.5.1-1) UNRELEASED; urgency=low
+alsa-utils (1.2.5.1-1) unstable; urgency=low
 
   [ Jordi Mallach ]
   * New upstream release.
@@ -10,7 +10,7 @@ alsa-utils (1.2.5.1-1) UNRELEASED; urgency=low
   * Set upstream metadata fields: Repository.
   * Fix day-of-week for changelog entry 1.0.20-1.
 
- -- Debian Janitor <janitor@jelmer.uk>  Mon, 31 Aug 2020 11:14:59 -0000
+ -- Jordi Mallach <jordi@debian.org>  Thu, 26 Aug 2021 17:54:15 +0200
 
 alsa-utils (1.2.4-1) unstable; urgency=medium
 
