@@ -1,11 +1,11 @@
-alsa-utils (1.2.6-1) UNRELEASED; urgency=medium
+alsa-utils (1.2.6-1) unstable; urgency=medium
 
   * New upstream release.
   * Import upstream signing key and configure watch file to check for
     sigs.
   * Update copyright years.
 
- -- Jordi Mallach <jordi@debian.org>  Wed, 12 Jan 2022 09:16:47 +0100
+ -- Jordi Mallach <jordi@debian.org>  Wed, 12 Jan 2022 10:42:19 +0100
 
 alsa-utils (1.2.5.1-1) unstable; urgency=low
 
