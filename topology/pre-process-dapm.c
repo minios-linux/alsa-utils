@@ -19,10 +19,7 @@
 */
 #include <errno.h>
 #include <stdio.h>
-#include <alsa/input.h>
-#include <alsa/output.h>
-#include <alsa/conf.h>
-#include <alsa/error.h>
+#include <alsa/asoundlib.h>
 #include "topology.h"
 #include "pre-processor.h"
 
@@ -114,6 +111,10 @@ static int tplg_build_control(struct tplg_pre_processor *tplg_pp, snd_config_t *
 	ret = tplg_build_object_from_template(tplg_pp, obj_cfg, &cfg, NULL, false);
 	if (ret < 0)
 		return ret;
+
+	ret = tplg_add_object_data(tplg_pp, obj_cfg, cfg, NULL);
+	if (ret < 0)
+		SNDERR("Failed to add data section for %s\n", name);
 
 	return tplg_parent_update(tplg_pp, parent, type, name);
 }
@@ -406,7 +407,7 @@ int tplg_build_dapm_route_object(struct tplg_pre_processor *tplg_pp, snd_config_
 		goto err;
 	}
 
-	line_str = tplg_snprintf("%s, %s, %s", src_widget_name, control, sink_widget_name);
+	line_str = tplg_snprintf("%s, %s, %s", sink_widget_name, control, src_widget_name);
 	if (!line_str) {
 		ret = -ENOMEM;
 		goto err;
@@ -421,4 +422,113 @@ err:
 	free(src_widget_name);
 	free(sink_widget_name);
 	return ret;
+}
+
+static int tplg_get_sample_size_from_format(const char *format)
+{
+	if (!strcmp(format, "s32le") || !strcmp(format, "s24le") || !strcmp(format, "float"))
+		return 4;
+
+	if (!strcmp(format, "s16le"))
+		return 2;
+
+	SNDERR("Unsupported format: %s\n", format);
+	return -EINVAL;
+}
+
+int tplg_update_buffer_auto_attr(struct tplg_pre_processor *tplg_pp,
+				 snd_config_t *buffer_cfg, snd_config_t *parent)
+{
+	snd_config_iterator_t i, next;
+	snd_config_t *n, *pipeline_cfg, *child;
+	const char *buffer_id, *format;
+	long periods, channels, sample_size;
+	long sched_period, rate, frames;
+	long buffer_size;
+	int err;
+
+	if (snd_config_get_id(buffer_cfg, &buffer_id) < 0)
+		return -EINVAL;
+
+	if (!parent) {
+		SNDERR("No parent for buffer %s\n", buffer_id);
+		return -EINVAL;
+	}
+
+	/* acquire attributes from buffer config */
+	snd_config_for_each(i, next, buffer_cfg) {
+		const char *id;
+
+		n = snd_config_iterator_entry(i);
+		if (snd_config_get_id(n, &id) < 0)
+			continue;
+
+		if (!strcmp(id, "periods")) {
+			if (snd_config_get_integer(n, &periods)) {
+				SNDERR("Invalid number of periods for buffer %s\n", buffer_id);
+				return -EINVAL;
+			}
+		}
+
+		if (!strcmp(id, "channels")) {
+			if (snd_config_get_integer(n, &channels)) {
+				SNDERR("Invalid number of channels for buffer %s\n", buffer_id);
+				return -EINVAL;
+			}
+		}
+
+		if (!strcmp(id, "format")) {
+			if (snd_config_get_string(n, &format)) {
+				SNDERR("Invalid format for buffer %s\n", buffer_id);
+				return -EINVAL;
+			}
+		}
+	}
+
+	pipeline_cfg = tplg_object_get_instance_config(tplg_pp, parent);
+
+	/* acquire some other attributes from parent pipeline config */
+	snd_config_for_each(i, next, pipeline_cfg) {
+		const char *id;
+
+		n = snd_config_iterator_entry(i);
+		if (snd_config_get_id(n, &id) < 0)
+			continue;
+
+		if (!strcmp(id, "period")) {
+			if (snd_config_get_integer(n, &sched_period)) {
+				SNDERR("Invalid period for buffer %s\n", buffer_id);
+				return -EINVAL;
+			}
+		}
+
+		if (!strcmp(id, "rate")) {
+			if (snd_config_get_integer(n, &rate)) {
+				SNDERR("Invalid rate for buffer %s\n", buffer_id);
+				return -EINVAL;
+			}
+		}
+	}
+
+	/* calculate buffer size */
+	sample_size = tplg_get_sample_size_from_format(format);
+	if (sample_size < 0) {
+		SNDERR("Invalid sample size value for %s\n", buffer_id);
+		return sample_size;
+	}
+	frames = (rate * sched_period) / 1000000;
+	buffer_size = periods * sample_size * channels * frames;
+
+	/* add size child config to buffer config */
+	err = tplg_config_make_add(&child, "size", SND_CONFIG_TYPE_INTEGER, buffer_cfg);
+	if (err < 0) {
+		SNDERR("Error creating size config for %s\n", buffer_id);
+		return err;
+	}
+
+	err = snd_config_set_integer(child, buffer_size);
+	if (err < 0)
+		SNDERR("Error setting size config for %s\n", buffer_id);
+
+	return err;
 }
