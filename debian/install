@@ -2,5 +2,6 @@ debian/utils.sh /usr/share/alsa
 lib/systemd
 lib/udev
 usr/bin
+usr/lib/*/alsa-topology/*.so
 usr/sbin
 usr/share
