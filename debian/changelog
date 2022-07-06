@@ -1,6 +1,7 @@
 alsa-utils (1.2.7-1) UNRELEASED; urgency=medium
 
   * New upstream release.
+  * Update Standards-Version to 4.6.1 (no changes needed).
 
  -- Jordi Mallach <jordi@debian.org>  Wed, 06 Jul 2022 02:57:01 +0200
 
