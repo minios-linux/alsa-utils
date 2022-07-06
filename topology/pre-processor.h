@@ -26,6 +26,7 @@
 #define ARRAY_SIZE(a) (sizeof (a) / sizeof (a)[0])
 
 #define MAX_CONFIGS_IN_TEMPLATE	32
+
 struct config_template_items {
 	char *int_config_ids[MAX_CONFIGS_IN_TEMPLATE];
 	char *string_config_ids[MAX_CONFIGS_IN_TEMPLATE];
@@ -81,8 +82,6 @@ int tplg_build_pcm_caps_object(struct tplg_pre_processor *tplg_pp,
 			       snd_config_t *obj_cfg, snd_config_t *parent);
 int tplg_parent_update(struct tplg_pre_processor *tplg_pp, snd_config_t *parent,
 			  const char *section_name, const char *item_name);
-int tplg_update_buffer_auto_attr(struct tplg_pre_processor *tplg_pp,
-				 snd_config_t *buffer_cfg, snd_config_t *parent);
 int tplg_add_object_data(struct tplg_pre_processor *tplg_pp, snd_config_t *obj_cfg,
 			 snd_config_t *top, const char *array_name);
 
