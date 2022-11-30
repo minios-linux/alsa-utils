@@ -107,9 +107,10 @@ mkinstalldirs = $(install_sh) -d
 CONFIG_HEADER = $(top_builddir)/include/aconfig.h
 CONFIG_CLEAN_FILES =
 CONFIG_CLEAN_VPATH_FILES =
-am_container_test_OBJECTS = container.$(OBJEXT) \
-	container-riff-wave.$(OBJEXT) container-au.$(OBJEXT) \
-	container-voc.$(OBJEXT) container-raw.$(OBJEXT) \
+am__dirstamp = $(am__leading_dot)dirstamp
+am_container_test_OBJECTS = ../container.$(OBJEXT) \
+	../container-riff-wave.$(OBJEXT) ../container-au.$(OBJEXT) \
+	../container-voc.$(OBJEXT) ../container-raw.$(OBJEXT) \
 	generator.$(OBJEXT) container-test.$(OBJEXT)
 container_test_OBJECTS = $(am_container_test_OBJECTS)
 container_test_LDADD = $(LDADD)
@@ -117,11 +118,11 @@ AM_V_lt = $(am__v_lt_@AM_V@)
 am__v_lt_ = $(am__v_lt_@AM_DEFAULT_V@)
 am__v_lt_0 = --silent
 am__v_lt_1 = 
-am_mapper_test_OBJECTS = container.$(OBJEXT) \
-	container-riff-wave.$(OBJEXT) container-au.$(OBJEXT) \
-	container-voc.$(OBJEXT) container-raw.$(OBJEXT) \
-	mapper.$(OBJEXT) mapper-single.$(OBJEXT) \
-	mapper-multiple.$(OBJEXT) generator.$(OBJEXT) \
+am_mapper_test_OBJECTS = ../container.$(OBJEXT) \
+	../container-riff-wave.$(OBJEXT) ../container-au.$(OBJEXT) \
+	../container-voc.$(OBJEXT) ../container-raw.$(OBJEXT) \
+	../mapper.$(OBJEXT) ../mapper-single.$(OBJEXT) \
+	../mapper-multiple.$(OBJEXT) generator.$(OBJEXT) \
 	mapper-test.$(OBJEXT)
 mapper_test_OBJECTS = $(am_mapper_test_OBJECTS)
 mapper_test_LDADD = $(LDADD)
@@ -140,13 +141,13 @@ am__v_at_1 =
 DEFAULT_INCLUDES = -I.@am__isrc@ -I$(top_builddir)/include
 depcomp = $(SHELL) $(top_srcdir)/depcomp
 am__maybe_remake_depfiles = depfiles
-am__depfiles_remade = ./$(DEPDIR)/container-au.Po \
-	./$(DEPDIR)/container-raw.Po \
-	./$(DEPDIR)/container-riff-wave.Po \
-	./$(DEPDIR)/container-test.Po ./$(DEPDIR)/container-voc.Po \
-	./$(DEPDIR)/container.Po ./$(DEPDIR)/generator.Po \
-	./$(DEPDIR)/mapper-multiple.Po ./$(DEPDIR)/mapper-single.Po \
-	./$(DEPDIR)/mapper-test.Po ./$(DEPDIR)/mapper.Po
+am__depfiles_remade = ../$(DEPDIR)/container-au.Po \
+	../$(DEPDIR)/container-raw.Po \
+	../$(DEPDIR)/container-riff-wave.Po \
+	../$(DEPDIR)/container-voc.Po ../$(DEPDIR)/container.Po \
+	../$(DEPDIR)/mapper-multiple.Po ../$(DEPDIR)/mapper-single.Po \
+	../$(DEPDIR)/mapper.Po ./$(DEPDIR)/container-test.Po \
+	./$(DEPDIR)/generator.Po ./$(DEPDIR)/mapper-test.Po
 am__mv = mv -f
 COMPILE = $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) \
 	$(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS)
@@ -637,10 +638,31 @@ clean-checkPROGRAMS:
 	list=`for p in $$list; do echo "$$p"; done | sed 's/$(EXEEXT)$$//'`; \
 	echo " rm -f" $$list; \
 	rm -f $$list
+../$(am__dirstamp):
+	@$(MKDIR_P) ..
+	@: > ../$(am__dirstamp)
+../$(DEPDIR)/$(am__dirstamp):
+	@$(MKDIR_P) ../$(DEPDIR)
+	@: > ../$(DEPDIR)/$(am__dirstamp)
+../container.$(OBJEXT): ../$(am__dirstamp) \
+	../$(DEPDIR)/$(am__dirstamp)
+../container-riff-wave.$(OBJEXT): ../$(am__dirstamp) \
+	../$(DEPDIR)/$(am__dirstamp)
+../container-au.$(OBJEXT): ../$(am__dirstamp) \
+	../$(DEPDIR)/$(am__dirstamp)
+../container-voc.$(OBJEXT): ../$(am__dirstamp) \
+	../$(DEPDIR)/$(am__dirstamp)
+../container-raw.$(OBJEXT): ../$(am__dirstamp) \
+	../$(DEPDIR)/$(am__dirstamp)
 
 container-test$(EXEEXT): $(container_test_OBJECTS) $(container_test_DEPENDENCIES) $(EXTRA_container_test_DEPENDENCIES) 
 	@rm -f container-test$(EXEEXT)
 	$(AM_V_CCLD)$(LINK) $(container_test_OBJECTS) $(container_test_LDADD) $(LIBS)
+../mapper.$(OBJEXT): ../$(am__dirstamp) ../$(DEPDIR)/$(am__dirstamp)
+../mapper-single.$(OBJEXT): ../$(am__dirstamp) \
+	../$(DEPDIR)/$(am__dirstamp)
+../mapper-multiple.$(OBJEXT): ../$(am__dirstamp) \
+	../$(DEPDIR)/$(am__dirstamp)
 
 mapper-test$(EXEEXT): $(mapper_test_OBJECTS) $(mapper_test_DEPENDENCIES) $(EXTRA_mapper_test_DEPENDENCIES) 
 	@rm -f mapper-test$(EXEEXT)
@@ -648,21 +670,22 @@ mapper-test$(EXEEXT): $(mapper_test_OBJECTS) $(mapper_test_DEPENDENCIES) $(EXTRA
 
 mostlyclean-compile:
 	-rm -f *.$(OBJEXT)
+	-rm -f ../*.$(OBJEXT)
 
 distclean-compile:
 	-rm -f *.tab.c
 
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/container-au.Po@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/container-raw.Po@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/container-riff-wave.Po@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@../$(DEPDIR)/container-au.Po@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@../$(DEPDIR)/container-raw.Po@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@../$(DEPDIR)/container-riff-wave.Po@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@../$(DEPDIR)/container-voc.Po@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@../$(DEPDIR)/container.Po@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@../$(DEPDIR)/mapper-multiple.Po@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@../$(DEPDIR)/mapper-single.Po@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@../$(DEPDIR)/mapper.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/container-test.Po@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/container-voc.Po@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/container.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/generator.Po@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/mapper-multiple.Po@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/mapper-single.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/mapper-test.Po@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/mapper.Po@am__quote@ # am--include-marker
 
 $(am__depfiles_remade):
 	@$(MKDIR_P) $(@D)
@@ -671,137 +694,28 @@ $(am__depfiles_remade):
 am--depfiles: $(am__depfiles_remade)
 
 .c.o:
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(COMPILE) -MT $@ -MD -MP -MF $(DEPDIR)/$*.Tpo -c -o $@ $<
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/$*.Tpo $(DEPDIR)/$*.Po
+@am__fastdepCC_TRUE@	$(AM_V_CC)depbase=`echo $@ | sed 's|[^/]*$$|$(DEPDIR)/&|;s|\.o$$||'`;\
+@am__fastdepCC_TRUE@	$(COMPILE) -MT $@ -MD -MP -MF $$depbase.Tpo -c -o $@ $< &&\
+@am__fastdepCC_TRUE@	$(am__mv) $$depbase.Tpo $$depbase.Po
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='$<' object='$@' libtool=no @AMDEPBACKSLASH@
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(COMPILE) -c -o $@ $<
 
 .c.obj:
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(COMPILE) -MT $@ -MD -MP -MF $(DEPDIR)/$*.Tpo -c -o $@ `$(CYGPATH_W) '$<'`
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/$*.Tpo $(DEPDIR)/$*.Po
+@am__fastdepCC_TRUE@	$(AM_V_CC)depbase=`echo $@ | sed 's|[^/]*$$|$(DEPDIR)/&|;s|\.obj$$||'`;\
+@am__fastdepCC_TRUE@	$(COMPILE) -MT $@ -MD -MP -MF $$depbase.Tpo -c -o $@ `$(CYGPATH_W) '$<'` &&\
+@am__fastdepCC_TRUE@	$(am__mv) $$depbase.Tpo $$depbase.Po
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='$<' object='$@' libtool=no @AMDEPBACKSLASH@
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(COMPILE) -c -o $@ `$(CYGPATH_W) '$<'`
 
 .c.lo:
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(LTCOMPILE) -MT $@ -MD -MP -MF $(DEPDIR)/$*.Tpo -c -o $@ $<
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/$*.Tpo $(DEPDIR)/$*.Plo
+@am__fastdepCC_TRUE@	$(AM_V_CC)depbase=`echo $@ | sed 's|[^/]*$$|$(DEPDIR)/&|;s|\.lo$$||'`;\
+@am__fastdepCC_TRUE@	$(LTCOMPILE) -MT $@ -MD -MP -MF $$depbase.Tpo -c -o $@ $< &&\
+@am__fastdepCC_TRUE@	$(am__mv) $$depbase.Tpo $$depbase.Plo
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='$<' object='$@' libtool=yes @AMDEPBACKSLASH@
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LTCOMPILE) -c -o $@ $<
-
-container.o: ../container.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT container.o -MD -MP -MF $(DEPDIR)/container.Tpo -c -o container.o `test -f '../container.c' || echo '$(srcdir)/'`../container.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/container.Tpo $(DEPDIR)/container.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../container.c' object='container.o' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o container.o `test -f '../container.c' || echo '$(srcdir)/'`../container.c
-
-container.obj: ../container.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT container.obj -MD -MP -MF $(DEPDIR)/container.Tpo -c -o container.obj `if test -f '../container.c'; then $(CYGPATH_W) '../container.c'; else $(CYGPATH_W) '$(srcdir)/../container.c'; fi`
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/container.Tpo $(DEPDIR)/container.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../container.c' object='container.obj' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o container.obj `if test -f '../container.c'; then $(CYGPATH_W) '../container.c'; else $(CYGPATH_W) '$(srcdir)/../container.c'; fi`
-
-container-riff-wave.o: ../container-riff-wave.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT container-riff-wave.o -MD -MP -MF $(DEPDIR)/container-riff-wave.Tpo -c -o container-riff-wave.o `test -f '../container-riff-wave.c' || echo '$(srcdir)/'`../container-riff-wave.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/container-riff-wave.Tpo $(DEPDIR)/container-riff-wave.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../container-riff-wave.c' object='container-riff-wave.o' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o container-riff-wave.o `test -f '../container-riff-wave.c' || echo '$(srcdir)/'`../container-riff-wave.c
-
-container-riff-wave.obj: ../container-riff-wave.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT container-riff-wave.obj -MD -MP -MF $(DEPDIR)/container-riff-wave.Tpo -c -o container-riff-wave.obj `if test -f '../container-riff-wave.c'; then $(CYGPATH_W) '../container-riff-wave.c'; else $(CYGPATH_W) '$(srcdir)/../container-riff-wave.c'; fi`
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/container-riff-wave.Tpo $(DEPDIR)/container-riff-wave.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../container-riff-wave.c' object='container-riff-wave.obj' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o container-riff-wave.obj `if test -f '../container-riff-wave.c'; then $(CYGPATH_W) '../container-riff-wave.c'; else $(CYGPATH_W) '$(srcdir)/../container-riff-wave.c'; fi`
-
-container-au.o: ../container-au.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT container-au.o -MD -MP -MF $(DEPDIR)/container-au.Tpo -c -o container-au.o `test -f '../container-au.c' || echo '$(srcdir)/'`../container-au.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/container-au.Tpo $(DEPDIR)/container-au.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../container-au.c' object='container-au.o' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o container-au.o `test -f '../container-au.c' || echo '$(srcdir)/'`../container-au.c
-
-container-au.obj: ../container-au.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT container-au.obj -MD -MP -MF $(DEPDIR)/container-au.Tpo -c -o container-au.obj `if test -f '../container-au.c'; then $(CYGPATH_W) '../container-au.c'; else $(CYGPATH_W) '$(srcdir)/../container-au.c'; fi`
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/container-au.Tpo $(DEPDIR)/container-au.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../container-au.c' object='container-au.obj' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o container-au.obj `if test -f '../container-au.c'; then $(CYGPATH_W) '../container-au.c'; else $(CYGPATH_W) '$(srcdir)/../container-au.c'; fi`
-
-container-voc.o: ../container-voc.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT container-voc.o -MD -MP -MF $(DEPDIR)/container-voc.Tpo -c -o container-voc.o `test -f '../container-voc.c' || echo '$(srcdir)/'`../container-voc.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/container-voc.Tpo $(DEPDIR)/container-voc.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../container-voc.c' object='container-voc.o' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o container-voc.o `test -f '../container-voc.c' || echo '$(srcdir)/'`../container-voc.c
-
-container-voc.obj: ../container-voc.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT container-voc.obj -MD -MP -MF $(DEPDIR)/container-voc.Tpo -c -o container-voc.obj `if test -f '../container-voc.c'; then $(CYGPATH_W) '../container-voc.c'; else $(CYGPATH_W) '$(srcdir)/../container-voc.c'; fi`
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/container-voc.Tpo $(DEPDIR)/container-voc.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../container-voc.c' object='container-voc.obj' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o container-voc.obj `if test -f '../container-voc.c'; then $(CYGPATH_W) '../container-voc.c'; else $(CYGPATH_W) '$(srcdir)/../container-voc.c'; fi`
-
-container-raw.o: ../container-raw.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT container-raw.o -MD -MP -MF $(DEPDIR)/container-raw.Tpo -c -o container-raw.o `test -f '../container-raw.c' || echo '$(srcdir)/'`../container-raw.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/container-raw.Tpo $(DEPDIR)/container-raw.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../container-raw.c' object='container-raw.o' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o container-raw.o `test -f '../container-raw.c' || echo '$(srcdir)/'`../container-raw.c
-
-container-raw.obj: ../container-raw.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT container-raw.obj -MD -MP -MF $(DEPDIR)/container-raw.Tpo -c -o container-raw.obj `if test -f '../container-raw.c'; then $(CYGPATH_W) '../container-raw.c'; else $(CYGPATH_W) '$(srcdir)/../container-raw.c'; fi`
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/container-raw.Tpo $(DEPDIR)/container-raw.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../container-raw.c' object='container-raw.obj' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o container-raw.obj `if test -f '../container-raw.c'; then $(CYGPATH_W) '../container-raw.c'; else $(CYGPATH_W) '$(srcdir)/../container-raw.c'; fi`
-
-mapper.o: ../mapper.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT mapper.o -MD -MP -MF $(DEPDIR)/mapper.Tpo -c -o mapper.o `test -f '../mapper.c' || echo '$(srcdir)/'`../mapper.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/mapper.Tpo $(DEPDIR)/mapper.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../mapper.c' object='mapper.o' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o mapper.o `test -f '../mapper.c' || echo '$(srcdir)/'`../mapper.c
-
-mapper.obj: ../mapper.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT mapper.obj -MD -MP -MF $(DEPDIR)/mapper.Tpo -c -o mapper.obj `if test -f '../mapper.c'; then $(CYGPATH_W) '../mapper.c'; else $(CYGPATH_W) '$(srcdir)/../mapper.c'; fi`
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/mapper.Tpo $(DEPDIR)/mapper.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../mapper.c' object='mapper.obj' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o mapper.obj `if test -f '../mapper.c'; then $(CYGPATH_W) '../mapper.c'; else $(CYGPATH_W) '$(srcdir)/../mapper.c'; fi`
-
-mapper-single.o: ../mapper-single.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT mapper-single.o -MD -MP -MF $(DEPDIR)/mapper-single.Tpo -c -o mapper-single.o `test -f '../mapper-single.c' || echo '$(srcdir)/'`../mapper-single.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/mapper-single.Tpo $(DEPDIR)/mapper-single.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../mapper-single.c' object='mapper-single.o' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o mapper-single.o `test -f '../mapper-single.c' || echo '$(srcdir)/'`../mapper-single.c
-
-mapper-single.obj: ../mapper-single.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT mapper-single.obj -MD -MP -MF $(DEPDIR)/mapper-single.Tpo -c -o mapper-single.obj `if test -f '../mapper-single.c'; then $(CYGPATH_W) '../mapper-single.c'; else $(CYGPATH_W) '$(srcdir)/../mapper-single.c'; fi`
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/mapper-single.Tpo $(DEPDIR)/mapper-single.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../mapper-single.c' object='mapper-single.obj' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o mapper-single.obj `if test -f '../mapper-single.c'; then $(CYGPATH_W) '../mapper-single.c'; else $(CYGPATH_W) '$(srcdir)/../mapper-single.c'; fi`
-
-mapper-multiple.o: ../mapper-multiple.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT mapper-multiple.o -MD -MP -MF $(DEPDIR)/mapper-multiple.Tpo -c -o mapper-multiple.o `test -f '../mapper-multiple.c' || echo '$(srcdir)/'`../mapper-multiple.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/mapper-multiple.Tpo $(DEPDIR)/mapper-multiple.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../mapper-multiple.c' object='mapper-multiple.o' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o mapper-multiple.o `test -f '../mapper-multiple.c' || echo '$(srcdir)/'`../mapper-multiple.c
-
-mapper-multiple.obj: ../mapper-multiple.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT mapper-multiple.obj -MD -MP -MF $(DEPDIR)/mapper-multiple.Tpo -c -o mapper-multiple.obj `if test -f '../mapper-multiple.c'; then $(CYGPATH_W) '../mapper-multiple.c'; else $(CYGPATH_W) '$(srcdir)/../mapper-multiple.c'; fi`
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/mapper-multiple.Tpo $(DEPDIR)/mapper-multiple.Po
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='../mapper-multiple.c' object='mapper-multiple.obj' libtool=no @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o mapper-multiple.obj `if test -f '../mapper-multiple.c'; then $(CYGPATH_W) '../mapper-multiple.c'; else $(CYGPATH_W) '$(srcdir)/../mapper-multiple.c'; fi`
 
 mostlyclean-libtool:
 	-rm -f *.lo
@@ -1099,6 +1013,8 @@ clean-generic:
 distclean-generic:
 	-test -z "$(CONFIG_CLEAN_FILES)" || rm -f $(CONFIG_CLEAN_FILES)
 	-test . = "$(srcdir)" || test -z "$(CONFIG_CLEAN_VPATH_FILES)" || rm -f $(CONFIG_CLEAN_VPATH_FILES)
+	-rm -f ../$(DEPDIR)/$(am__dirstamp)
+	-rm -f ../$(am__dirstamp)
 
 maintainer-clean-generic:
 	@echo "This command is intended for maintainers to use"
@@ -1109,17 +1025,17 @@ clean-am: clean-checkPROGRAMS clean-generic clean-libtool \
 	mostlyclean-am
 
 distclean: distclean-am
-		-rm -f ./$(DEPDIR)/container-au.Po
-	-rm -f ./$(DEPDIR)/container-raw.Po
-	-rm -f ./$(DEPDIR)/container-riff-wave.Po
+		-rm -f ../$(DEPDIR)/container-au.Po
+	-rm -f ../$(DEPDIR)/container-raw.Po
+	-rm -f ../$(DEPDIR)/container-riff-wave.Po
+	-rm -f ../$(DEPDIR)/container-voc.Po
+	-rm -f ../$(DEPDIR)/container.Po
+	-rm -f ../$(DEPDIR)/mapper-multiple.Po
+	-rm -f ../$(DEPDIR)/mapper-single.Po
+	-rm -f ../$(DEPDIR)/mapper.Po
 	-rm -f ./$(DEPDIR)/container-test.Po
-	-rm -f ./$(DEPDIR)/container-voc.Po
-	-rm -f ./$(DEPDIR)/container.Po
 	-rm -f ./$(DEPDIR)/generator.Po
-	-rm -f ./$(DEPDIR)/mapper-multiple.Po
-	-rm -f ./$(DEPDIR)/mapper-single.Po
 	-rm -f ./$(DEPDIR)/mapper-test.Po
-	-rm -f ./$(DEPDIR)/mapper.Po
 	-rm -f Makefile
 distclean-am: clean-am distclean-compile distclean-generic \
 	distclean-tags
@@ -1165,17 +1081,17 @@ install-ps-am:
 installcheck-am:
 
 maintainer-clean: maintainer-clean-am
-		-rm -f ./$(DEPDIR)/container-au.Po
-	-rm -f ./$(DEPDIR)/container-raw.Po
-	-rm -f ./$(DEPDIR)/container-riff-wave.Po
+		-rm -f ../$(DEPDIR)/container-au.Po
+	-rm -f ../$(DEPDIR)/container-raw.Po
+	-rm -f ../$(DEPDIR)/container-riff-wave.Po
+	-rm -f ../$(DEPDIR)/container-voc.Po
+	-rm -f ../$(DEPDIR)/container.Po
+	-rm -f ../$(DEPDIR)/mapper-multiple.Po
+	-rm -f ../$(DEPDIR)/mapper-single.Po
+	-rm -f ../$(DEPDIR)/mapper.Po
 	-rm -f ./$(DEPDIR)/container-test.Po
-	-rm -f ./$(DEPDIR)/container-voc.Po
-	-rm -f ./$(DEPDIR)/container.Po
 	-rm -f ./$(DEPDIR)/generator.Po
-	-rm -f ./$(DEPDIR)/mapper-multiple.Po
-	-rm -f ./$(DEPDIR)/mapper-single.Po
 	-rm -f ./$(DEPDIR)/mapper-test.Po
-	-rm -f ./$(DEPDIR)/mapper.Po
 	-rm -f Makefile
 maintainer-clean-am: distclean-am maintainer-clean-generic
 

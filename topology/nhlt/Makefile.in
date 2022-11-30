@@ -138,19 +138,18 @@ am__uninstall_files_from_dir = { \
 am__installdirs = "$(DESTDIR)$(alsatplg_module_nhltdir)"
 LTLIBRARIES = $(alsatplg_module_nhlt_LTLIBRARIES)
 libalsatplg_module_nhlt_la_DEPENDENCIES =
+am__dirstamp = $(am__leading_dot)dirstamp
 am_libalsatplg_module_nhlt_la_OBJECTS = nhlt-processor.lo \
-	intel-nhlt.lo dmic-nhlt.lo dmic-debug.lo dmic-process.lo \
-	ssp-nhlt.lo ssp-debug.lo ssp-process.lo
+	intel/intel-nhlt.lo intel/dmic-nhlt.lo \
+	intel/dmic/dmic-debug.lo intel/dmic/dmic-process.lo \
+	intel/ssp-nhlt.lo intel/ssp/ssp-debug.lo \
+	intel/ssp/ssp-process.lo
 libalsatplg_module_nhlt_la_OBJECTS =  \
 	$(am_libalsatplg_module_nhlt_la_OBJECTS)
 AM_V_lt = $(am__v_lt_@AM_V@)
 am__v_lt_ = $(am__v_lt_@AM_DEFAULT_V@)
 am__v_lt_0 = --silent
 am__v_lt_1 = 
-libalsatplg_module_nhlt_la_LINK = $(LIBTOOL) $(AM_V_lt) --tag=CC \
-	$(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=link $(CCLD) \
-	$(AM_CFLAGS) $(CFLAGS) $(libalsatplg_module_nhlt_la_LDFLAGS) \
-	$(LDFLAGS) -o $@
 AM_V_P = $(am__v_P_@AM_V@)
 am__v_P_ = $(am__v_P_@AM_DEFAULT_V@)
 am__v_P_0 = false
@@ -166,11 +165,13 @@ am__v_at_1 =
 DEFAULT_INCLUDES = -I.@am__isrc@ -I$(top_builddir)/include
 depcomp = $(SHELL) $(top_srcdir)/depcomp
 am__maybe_remake_depfiles = depfiles
-am__depfiles_remade = ./$(DEPDIR)/dmic-debug.Plo \
-	./$(DEPDIR)/dmic-nhlt.Plo ./$(DEPDIR)/dmic-process.Plo \
-	./$(DEPDIR)/intel-nhlt.Plo ./$(DEPDIR)/nhlt-processor.Plo \
-	./$(DEPDIR)/ssp-debug.Plo ./$(DEPDIR)/ssp-nhlt.Plo \
-	./$(DEPDIR)/ssp-process.Plo
+am__depfiles_remade = ./$(DEPDIR)/nhlt-processor.Plo \
+	intel/$(DEPDIR)/dmic-nhlt.Plo intel/$(DEPDIR)/intel-nhlt.Plo \
+	intel/$(DEPDIR)/ssp-nhlt.Plo \
+	intel/dmic/$(DEPDIR)/dmic-debug.Plo \
+	intel/dmic/$(DEPDIR)/dmic-process.Plo \
+	intel/ssp/$(DEPDIR)/ssp-debug.Plo \
+	intel/ssp/$(DEPDIR)/ssp-process.Plo
 am__mv = mv -f
 COMPILE = $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) \
 	$(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS)
@@ -414,7 +415,6 @@ noinst_HEADERS = nhlt.h \
 		intel/ssp/ssp-process.h \
 		intel/ssp/ssp-internal.h
 
-libalsatplg_module_nhlt_la_LDFLAGS = -shared $(AM_LDFLAGS)
 libalsatplg_module_nhlt_la_LIBADD = @ALSA_LIBS@
 all: all-am
 
@@ -484,24 +484,62 @@ clean-alsatplg_module_nhltLTLIBRARIES:
 	  echo rm -f $${locs}; \
 	  rm -f $${locs}; \
 	}
+intel/$(am__dirstamp):
+	@$(MKDIR_P) intel
+	@: > intel/$(am__dirstamp)
+intel/$(DEPDIR)/$(am__dirstamp):
+	@$(MKDIR_P) intel/$(DEPDIR)
+	@: > intel/$(DEPDIR)/$(am__dirstamp)
+intel/intel-nhlt.lo: intel/$(am__dirstamp) \
+	intel/$(DEPDIR)/$(am__dirstamp)
+intel/dmic-nhlt.lo: intel/$(am__dirstamp) \
+	intel/$(DEPDIR)/$(am__dirstamp)
+intel/dmic/$(am__dirstamp):
+	@$(MKDIR_P) intel/dmic
+	@: > intel/dmic/$(am__dirstamp)
+intel/dmic/$(DEPDIR)/$(am__dirstamp):
+	@$(MKDIR_P) intel/dmic/$(DEPDIR)
+	@: > intel/dmic/$(DEPDIR)/$(am__dirstamp)
+intel/dmic/dmic-debug.lo: intel/dmic/$(am__dirstamp) \
+	intel/dmic/$(DEPDIR)/$(am__dirstamp)
+intel/dmic/dmic-process.lo: intel/dmic/$(am__dirstamp) \
+	intel/dmic/$(DEPDIR)/$(am__dirstamp)
+intel/ssp-nhlt.lo: intel/$(am__dirstamp) \
+	intel/$(DEPDIR)/$(am__dirstamp)
+intel/ssp/$(am__dirstamp):
+	@$(MKDIR_P) intel/ssp
+	@: > intel/ssp/$(am__dirstamp)
+intel/ssp/$(DEPDIR)/$(am__dirstamp):
+	@$(MKDIR_P) intel/ssp/$(DEPDIR)
+	@: > intel/ssp/$(DEPDIR)/$(am__dirstamp)
+intel/ssp/ssp-debug.lo: intel/ssp/$(am__dirstamp) \
+	intel/ssp/$(DEPDIR)/$(am__dirstamp)
+intel/ssp/ssp-process.lo: intel/ssp/$(am__dirstamp) \
+	intel/ssp/$(DEPDIR)/$(am__dirstamp)
 
 libalsatplg_module_nhlt.la: $(libalsatplg_module_nhlt_la_OBJECTS) $(libalsatplg_module_nhlt_la_DEPENDENCIES) $(EXTRA_libalsatplg_module_nhlt_la_DEPENDENCIES) 
-	$(AM_V_CCLD)$(libalsatplg_module_nhlt_la_LINK) -rpath $(alsatplg_module_nhltdir) $(libalsatplg_module_nhlt_la_OBJECTS) $(libalsatplg_module_nhlt_la_LIBADD) $(LIBS)
+	$(AM_V_CCLD)$(LINK) -rpath $(alsatplg_module_nhltdir) $(libalsatplg_module_nhlt_la_OBJECTS) $(libalsatplg_module_nhlt_la_LIBADD) $(LIBS)
 
 mostlyclean-compile:
 	-rm -f *.$(OBJEXT)
+	-rm -f intel/*.$(OBJEXT)
+	-rm -f intel/*.lo
+	-rm -f intel/dmic/*.$(OBJEXT)
+	-rm -f intel/dmic/*.lo
+	-rm -f intel/ssp/*.$(OBJEXT)
+	-rm -f intel/ssp/*.lo
 
 distclean-compile:
 	-rm -f *.tab.c
 
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/dmic-debug.Plo@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/dmic-nhlt.Plo@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/dmic-process.Plo@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/intel-nhlt.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/nhlt-processor.Plo@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/ssp-debug.Plo@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/ssp-nhlt.Plo@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/ssp-process.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@intel/$(DEPDIR)/dmic-nhlt.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@intel/$(DEPDIR)/intel-nhlt.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@intel/$(DEPDIR)/ssp-nhlt.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@intel/dmic/$(DEPDIR)/dmic-debug.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@intel/dmic/$(DEPDIR)/dmic-process.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@intel/ssp/$(DEPDIR)/ssp-debug.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@intel/ssp/$(DEPDIR)/ssp-process.Plo@am__quote@ # am--include-marker
 
 $(am__depfiles_remade):
 	@$(MKDIR_P) $(@D)
@@ -510,80 +548,37 @@ $(am__depfiles_remade):
 am--depfiles: $(am__depfiles_remade)
 
 .c.o:
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(COMPILE) -MT $@ -MD -MP -MF $(DEPDIR)/$*.Tpo -c -o $@ $<
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/$*.Tpo $(DEPDIR)/$*.Po
+@am__fastdepCC_TRUE@	$(AM_V_CC)depbase=`echo $@ | sed 's|[^/]*$$|$(DEPDIR)/&|;s|\.o$$||'`;\
+@am__fastdepCC_TRUE@	$(COMPILE) -MT $@ -MD -MP -MF $$depbase.Tpo -c -o $@ $< &&\
+@am__fastdepCC_TRUE@	$(am__mv) $$depbase.Tpo $$depbase.Po
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='$<' object='$@' libtool=no @AMDEPBACKSLASH@
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(COMPILE) -c -o $@ $<
 
 .c.obj:
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(COMPILE) -MT $@ -MD -MP -MF $(DEPDIR)/$*.Tpo -c -o $@ `$(CYGPATH_W) '$<'`
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/$*.Tpo $(DEPDIR)/$*.Po
+@am__fastdepCC_TRUE@	$(AM_V_CC)depbase=`echo $@ | sed 's|[^/]*$$|$(DEPDIR)/&|;s|\.obj$$||'`;\
+@am__fastdepCC_TRUE@	$(COMPILE) -MT $@ -MD -MP -MF $$depbase.Tpo -c -o $@ `$(CYGPATH_W) '$<'` &&\
+@am__fastdepCC_TRUE@	$(am__mv) $$depbase.Tpo $$depbase.Po
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='$<' object='$@' libtool=no @AMDEPBACKSLASH@
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(COMPILE) -c -o $@ `$(CYGPATH_W) '$<'`
 
 .c.lo:
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(LTCOMPILE) -MT $@ -MD -MP -MF $(DEPDIR)/$*.Tpo -c -o $@ $<
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/$*.Tpo $(DEPDIR)/$*.Plo
+@am__fastdepCC_TRUE@	$(AM_V_CC)depbase=`echo $@ | sed 's|[^/]*$$|$(DEPDIR)/&|;s|\.lo$$||'`;\
+@am__fastdepCC_TRUE@	$(LTCOMPILE) -MT $@ -MD -MP -MF $$depbase.Tpo -c -o $@ $< &&\
+@am__fastdepCC_TRUE@	$(am__mv) $$depbase.Tpo $$depbase.Plo
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='$<' object='$@' libtool=yes @AMDEPBACKSLASH@
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LTCOMPILE) -c -o $@ $<
-
-intel-nhlt.lo: intel/intel-nhlt.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT intel-nhlt.lo -MD -MP -MF $(DEPDIR)/intel-nhlt.Tpo -c -o intel-nhlt.lo `test -f 'intel/intel-nhlt.c' || echo '$(srcdir)/'`intel/intel-nhlt.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/intel-nhlt.Tpo $(DEPDIR)/intel-nhlt.Plo
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='intel/intel-nhlt.c' object='intel-nhlt.lo' libtool=yes @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o intel-nhlt.lo `test -f 'intel/intel-nhlt.c' || echo '$(srcdir)/'`intel/intel-nhlt.c
-
-dmic-nhlt.lo: intel/dmic-nhlt.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT dmic-nhlt.lo -MD -MP -MF $(DEPDIR)/dmic-nhlt.Tpo -c -o dmic-nhlt.lo `test -f 'intel/dmic-nhlt.c' || echo '$(srcdir)/'`intel/dmic-nhlt.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/dmic-nhlt.Tpo $(DEPDIR)/dmic-nhlt.Plo
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='intel/dmic-nhlt.c' object='dmic-nhlt.lo' libtool=yes @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o dmic-nhlt.lo `test -f 'intel/dmic-nhlt.c' || echo '$(srcdir)/'`intel/dmic-nhlt.c
-
-dmic-debug.lo: intel/dmic/dmic-debug.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT dmic-debug.lo -MD -MP -MF $(DEPDIR)/dmic-debug.Tpo -c -o dmic-debug.lo `test -f 'intel/dmic/dmic-debug.c' || echo '$(srcdir)/'`intel/dmic/dmic-debug.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/dmic-debug.Tpo $(DEPDIR)/dmic-debug.Plo
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='intel/dmic/dmic-debug.c' object='dmic-debug.lo' libtool=yes @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o dmic-debug.lo `test -f 'intel/dmic/dmic-debug.c' || echo '$(srcdir)/'`intel/dmic/dmic-debug.c
-
-dmic-process.lo: intel/dmic/dmic-process.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT dmic-process.lo -MD -MP -MF $(DEPDIR)/dmic-process.Tpo -c -o dmic-process.lo `test -f 'intel/dmic/dmic-process.c' || echo '$(srcdir)/'`intel/dmic/dmic-process.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/dmic-process.Tpo $(DEPDIR)/dmic-process.Plo
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='intel/dmic/dmic-process.c' object='dmic-process.lo' libtool=yes @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o dmic-process.lo `test -f 'intel/dmic/dmic-process.c' || echo '$(srcdir)/'`intel/dmic/dmic-process.c
-
-ssp-nhlt.lo: intel/ssp-nhlt.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT ssp-nhlt.lo -MD -MP -MF $(DEPDIR)/ssp-nhlt.Tpo -c -o ssp-nhlt.lo `test -f 'intel/ssp-nhlt.c' || echo '$(srcdir)/'`intel/ssp-nhlt.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/ssp-nhlt.Tpo $(DEPDIR)/ssp-nhlt.Plo
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='intel/ssp-nhlt.c' object='ssp-nhlt.lo' libtool=yes @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o ssp-nhlt.lo `test -f 'intel/ssp-nhlt.c' || echo '$(srcdir)/'`intel/ssp-nhlt.c
-
-ssp-debug.lo: intel/ssp/ssp-debug.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT ssp-debug.lo -MD -MP -MF $(DEPDIR)/ssp-debug.Tpo -c -o ssp-debug.lo `test -f 'intel/ssp/ssp-debug.c' || echo '$(srcdir)/'`intel/ssp/ssp-debug.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/ssp-debug.Tpo $(DEPDIR)/ssp-debug.Plo
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='intel/ssp/ssp-debug.c' object='ssp-debug.lo' libtool=yes @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o ssp-debug.lo `test -f 'intel/ssp/ssp-debug.c' || echo '$(srcdir)/'`intel/ssp/ssp-debug.c
-
-ssp-process.lo: intel/ssp/ssp-process.c
-@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT ssp-process.lo -MD -MP -MF $(DEPDIR)/ssp-process.Tpo -c -o ssp-process.lo `test -f 'intel/ssp/ssp-process.c' || echo '$(srcdir)/'`intel/ssp/ssp-process.c
-@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/ssp-process.Tpo $(DEPDIR)/ssp-process.Plo
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='intel/ssp/ssp-process.c' object='ssp-process.lo' libtool=yes @AMDEPBACKSLASH@
-@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
-@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o ssp-process.lo `test -f 'intel/ssp/ssp-process.c' || echo '$(srcdir)/'`intel/ssp/ssp-process.c
 
 mostlyclean-libtool:
 	-rm -f *.lo
 
 clean-libtool:
 	-rm -rf .libs _libs
+	-rm -rf intel/.libs intel/_libs
+	-rm -rf intel/dmic/.libs intel/dmic/_libs
+	-rm -rf intel/ssp/.libs intel/ssp/_libs
 
 ID: $(am__tagged_files)
 	$(am__define_uniq_tagged_files); mkid -fID $$unique
@@ -703,6 +698,12 @@ clean-generic:
 distclean-generic:
 	-test -z "$(CONFIG_CLEAN_FILES)" || rm -f $(CONFIG_CLEAN_FILES)
 	-test . = "$(srcdir)" || test -z "$(CONFIG_CLEAN_VPATH_FILES)" || rm -f $(CONFIG_CLEAN_VPATH_FILES)
+	-rm -f intel/$(DEPDIR)/$(am__dirstamp)
+	-rm -f intel/$(am__dirstamp)
+	-rm -f intel/dmic/$(DEPDIR)/$(am__dirstamp)
+	-rm -f intel/dmic/$(am__dirstamp)
+	-rm -f intel/ssp/$(DEPDIR)/$(am__dirstamp)
+	-rm -f intel/ssp/$(am__dirstamp)
 
 maintainer-clean-generic:
 	@echo "This command is intended for maintainers to use"
@@ -713,14 +714,14 @@ clean-am: clean-alsatplg_module_nhltLTLIBRARIES clean-generic \
 	clean-libtool mostlyclean-am
 
 distclean: distclean-am
-		-rm -f ./$(DEPDIR)/dmic-debug.Plo
-	-rm -f ./$(DEPDIR)/dmic-nhlt.Plo
-	-rm -f ./$(DEPDIR)/dmic-process.Plo
-	-rm -f ./$(DEPDIR)/intel-nhlt.Plo
-	-rm -f ./$(DEPDIR)/nhlt-processor.Plo
-	-rm -f ./$(DEPDIR)/ssp-debug.Plo
-	-rm -f ./$(DEPDIR)/ssp-nhlt.Plo
-	-rm -f ./$(DEPDIR)/ssp-process.Plo
+		-rm -f ./$(DEPDIR)/nhlt-processor.Plo
+	-rm -f intel/$(DEPDIR)/dmic-nhlt.Plo
+	-rm -f intel/$(DEPDIR)/intel-nhlt.Plo
+	-rm -f intel/$(DEPDIR)/ssp-nhlt.Plo
+	-rm -f intel/dmic/$(DEPDIR)/dmic-debug.Plo
+	-rm -f intel/dmic/$(DEPDIR)/dmic-process.Plo
+	-rm -f intel/ssp/$(DEPDIR)/ssp-debug.Plo
+	-rm -f intel/ssp/$(DEPDIR)/ssp-process.Plo
 	-rm -f Makefile
 distclean-am: clean-am distclean-compile distclean-generic \
 	distclean-tags
@@ -766,14 +767,14 @@ install-ps-am:
 installcheck-am:
 
 maintainer-clean: maintainer-clean-am
-		-rm -f ./$(DEPDIR)/dmic-debug.Plo
-	-rm -f ./$(DEPDIR)/dmic-nhlt.Plo
-	-rm -f ./$(DEPDIR)/dmic-process.Plo
-	-rm -f ./$(DEPDIR)/intel-nhlt.Plo
-	-rm -f ./$(DEPDIR)/nhlt-processor.Plo
-	-rm -f ./$(DEPDIR)/ssp-debug.Plo
-	-rm -f ./$(DEPDIR)/ssp-nhlt.Plo
-	-rm -f ./$(DEPDIR)/ssp-process.Plo
+		-rm -f ./$(DEPDIR)/nhlt-processor.Plo
+	-rm -f intel/$(DEPDIR)/dmic-nhlt.Plo
+	-rm -f intel/$(DEPDIR)/intel-nhlt.Plo
+	-rm -f intel/$(DEPDIR)/ssp-nhlt.Plo
+	-rm -f intel/dmic/$(DEPDIR)/dmic-debug.Plo
+	-rm -f intel/dmic/$(DEPDIR)/dmic-process.Plo
+	-rm -f intel/ssp/$(DEPDIR)/ssp-debug.Plo
+	-rm -f intel/ssp/$(DEPDIR)/ssp-process.Plo
 	-rm -f Makefile
 maintainer-clean-am: distclean-am maintainer-clean-generic
 
