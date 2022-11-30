@@ -1,6 +1,8 @@
 alsa-utils (1.2.8-1) UNRELEASED; urgency=medium
 
   * New upstream release.
+  * Apply patch from Jörg-Volker Peetz to properly initialise and
+    use $ALSACTLRUNTIME in the init script (closes: #1004150).
 
  -- Jordi Mallach <jordi@debian.org>  Wed, 30 Nov 2022 18:28:24 +0100
 
