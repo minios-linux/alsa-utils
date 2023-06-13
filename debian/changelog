@@ -3,6 +3,7 @@ alsa-utils (1.2.9-1) UNRELEASED; urgency=medium
   * New upstream release.
   * Update copyright years.
   * Update Standards-Version to 4.6.2, with no changes needed.
+  * Drop dependency on obsolete lsb-base.
 
  -- Jordi Mallach <jordi@debian.org>  Tue, 13 Jun 2023 12:27:31 +0200
 

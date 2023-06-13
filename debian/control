@@ -26,7 +26,6 @@ Architecture: linux-any
 Multi-Arch: foreign
 Provides: audio-mixer
 Depends: kmod (>= 17-1~),
-         lsb-base (>= 3.0-9),
          ${misc:Depends},
          ${shlibs:Depends}
 Suggests: dialog
