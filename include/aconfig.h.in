@@ -85,6 +85,9 @@
 /* Define to 1 if you have the `tinyalsa' library (-ltinyalsa). */
 #undef HAVE_LIBTINYALSA
 
+/* Define to 1 if you have the <malloc.h> header file. */
+#undef HAVE_MALLOC_H
+
 /* Define if Linux kernel supports memfd_create system call */
 #undef HAVE_MEMFD_CREATE
 
