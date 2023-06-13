@@ -1,6 +1,7 @@
 alsa-utils (1.2.9-1) UNRELEASED; urgency=medium
 
   * New upstream release.
+  * Update copyright years.
 
  -- Jordi Mallach <jordi@debian.org>  Tue, 13 Jun 2023 12:27:31 +0200
 
