@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alsa-utils 1.0.9a\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-05-04 07:29+0000\n"
+"POT-Creation-Date: 2023-09-01 16:02+0000\n"
 "PO-Revision-Date: 2009-05-27 15:08+0200\n"
 "Last-Translator: Takashi Iwai <tiwai@suse.de>\n"
 "Language-Team: Japanese\n"
@@ -225,7 +225,7 @@ msgstr "フロント"
 msgid "Rear"
 msgstr "リア"
 
-#: alsamixer/mixer_display.c:617 speaker-test/speaker-test.c:125
+#: alsamixer/mixer_display.c:617 speaker-test/speaker-test.c:126
 msgid "Center"
 msgstr "センター"
 
@@ -481,7 +481,7 @@ msgstr ""
 "                        テスト範囲: coef * (buffer_size / 2)\n"
 "    --test-nowait       リングバッファのウエイトを禁止 - 注意:高CPU負荷\n"
 
-#: aplay/aplay.c:253 speaker-test/speaker-test.c:962
+#: aplay/aplay.c:253 speaker-test/speaker-test.c:965
 #, c-format
 msgid "Recognized sample formats are:"
 msgstr "認識されるサンプルフォーマット:"
@@ -641,7 +641,7 @@ msgstr "不正な送信アドレス %s\n"
 msgid "invalid max file time argument '%s'"
 msgstr ""
 
-#: aplay/aplay.c:812 speaker-test/speaker-test.c:588
+#: aplay/aplay.c:812 speaker-test/speaker-test.c:589
 #, fuzzy, c-format
 msgid "Unable to parse channel map string: %s\n"
 msgstr "avail_min を設定できません: %s\n"
@@ -1080,153 +1080,159 @@ msgstr "%d 個のファイルを指定してください"
 msgid "You need to specify %d files"
 msgstr "%d 個のファイルを指定してください"
 
-#: seq/aconnect/aconnect.c:49
+#: seq/aconnect/aconnect.c:56
 #, c-format
 msgid "aconnect - ALSA sequencer connection manager\n"
 msgstr "aconnect - ALSA sequencer 接続マネージャ\n"
 
-#: seq/aconnect/aconnect.c:50
+#: seq/aconnect/aconnect.c:57
 #, c-format
 msgid "Copyright (C) 1999-2000 Takashi Iwai\n"
 msgstr ""
 
-#: seq/aconnect/aconnect.c:51
+#: seq/aconnect/aconnect.c:58
 #, c-format
 msgid "Usage:\n"
 msgstr "使用法:\n"
 
-#: seq/aconnect/aconnect.c:52
+#: seq/aconnect/aconnect.c:59
 #, c-format
 msgid " * Connection/disconnection between two ports\n"
 msgstr " * 二つのポートの接続／切り離し\n"
 
-#: seq/aconnect/aconnect.c:53
+#: seq/aconnect/aconnect.c:60
 #, c-format
 msgid "   aconnect [-options] sender receiver\n"
 msgstr "   aconnect [-オプション] 送信 受信\n"
 
-#: seq/aconnect/aconnect.c:54
+#: seq/aconnect/aconnect.c:61
 #, c-format
 msgid "     sender, receiver = client:port pair\n"
 msgstr "     送信, 受信 = クライアント:ポートの組\n"
 
-#: seq/aconnect/aconnect.c:55
+#: seq/aconnect/aconnect.c:62
 #, c-format
 msgid "     -d,--disconnect     disconnect\n"
 msgstr "     -d,--disconnect     切り離し\n"
 
-#: seq/aconnect/aconnect.c:56
+#: seq/aconnect/aconnect.c:63
 #, c-format
 msgid "     -e,--exclusive      exclusive connection\n"
 msgstr "     -e,--exclusive      排他接続\n"
 
-#: seq/aconnect/aconnect.c:57
+#: seq/aconnect/aconnect.c:64
 #, c-format
 msgid "     -r,--real #         convert real-time-stamp on queue\n"
 msgstr "     -r,--real #         キューのリアルタイムスタンプに変換\n"
 
-#: seq/aconnect/aconnect.c:58
+#: seq/aconnect/aconnect.c:65
 #, c-format
 msgid "     -t,--tick #         convert tick-time-stamp on queue\n"
 msgstr "    -t,--tick #          キューのティックタイムスタンプに変換\n"
 
-#: seq/aconnect/aconnect.c:59
+#: seq/aconnect/aconnect.c:66
 #, c-format
 msgid " * List connected ports (no subscription action)\n"
 msgstr " * 接続済みのポートの一覧\n"
 
-#: seq/aconnect/aconnect.c:60
+#: seq/aconnect/aconnect.c:67
 #, c-format
 msgid "   aconnect -i|-o [-options]\n"
 msgstr "   aconnect -i|-o [-オプション]\n"
 
-#: seq/aconnect/aconnect.c:61
+#: seq/aconnect/aconnect.c:68
 #, c-format
 msgid "     -i,--input          list input (readable) ports\n"
 msgstr "     -i,--input          入力 (読込) ポートの一覧\n"
 
-#: seq/aconnect/aconnect.c:62
+#: seq/aconnect/aconnect.c:69
 #, c-format
 msgid "     -o,--output         list output (writable) ports\n"
 msgstr "     -o,--output         主力 (書込) ポートの一覧\n"
 
-#: seq/aconnect/aconnect.c:63
+#: seq/aconnect/aconnect.c:71
+#, fuzzy, c-format
+#| msgid "     -i,--input          list input (readable) ports\n"
+msgid "     -a,--all            show inactive ports, too\n"
+msgstr "     -i,--input          入力 (読込) ポートの一覧\n"
+
+#: seq/aconnect/aconnect.c:73
 #, c-format
 msgid "     -l,--list           list current connections of each port\n"
 msgstr "     -l,--list           各ポートの現在の接続を表示\n"
 
-#: seq/aconnect/aconnect.c:64
+#: seq/aconnect/aconnect.c:74
 #, c-format
 msgid " * Remove all exported connections\n"
 msgstr " * 全てのエクスポートされた接続を切り離す\n"
 
-#: seq/aconnect/aconnect.c:65
+#: seq/aconnect/aconnect.c:75
 #, c-format
 msgid "     -x, --removeall\n"
 msgstr "     -x, --removall\n"
 
-#: seq/aconnect/aconnect.c:132
+#: seq/aconnect/aconnect.c:155
 msgid "Connecting To"
 msgstr "接続先"
 
-#: seq/aconnect/aconnect.c:133
+#: seq/aconnect/aconnect.c:156
 msgid "Connected From"
 msgstr "接続元"
 
-#: seq/aconnect/aconnect.c:171
+#: seq/aconnect/aconnect.c:202
 #, fuzzy, c-format
 msgid "client %d: '%s' [type=%s"
 msgstr "クライアント %d: '%s' [タイプ=%s]\n"
 
-#: seq/aconnect/aconnect.c:175
+#: seq/aconnect/aconnect.c:206
 msgid "user"
 msgstr "ユーザ"
 
-#: seq/aconnect/aconnect.c:175
+#: seq/aconnect/aconnect.c:206
 msgid "kernel"
 msgstr "カーネル"
 
-#: seq/aconnect/aconnect.c:323
+#: seq/aconnect/aconnect.c:382
 #, c-format
 msgid "can't open sequencer\n"
 msgstr "sequencer をオープンできません\n"
 
-#: seq/aconnect/aconnect.c:351
+#: seq/aconnect/aconnect.c:410
 #, c-format
 msgid "can't get client id\n"
 msgstr "クライアント ID を取得できません\n"
 
-#: seq/aconnect/aconnect.c:358
+#: seq/aconnect/aconnect.c:417
 #, c-format
 msgid "can't set client info\n"
 msgstr "クライアント情報を取得できません\n"
 
-#: seq/aconnect/aconnect.c:365
+#: seq/aconnect/aconnect.c:424
 #, c-format
 msgid "invalid sender address %s\n"
 msgstr "送信アドレスが不正です: %s\n"
 
-#: seq/aconnect/aconnect.c:370 seq/aseqnet/aseqnet.c:303
+#: seq/aconnect/aconnect.c:429 seq/aseqnet/aseqnet.c:303
 #, c-format
 msgid "invalid destination address %s\n"
 msgstr "受信アドレスが不正です: %s\n"
 
-#: seq/aconnect/aconnect.c:384
+#: seq/aconnect/aconnect.c:443
 #, c-format
 msgid "No subscription is found\n"
 msgstr "接続が見つかりません\n"
 
-#: seq/aconnect/aconnect.c:389
+#: seq/aconnect/aconnect.c:448
 #, c-format
 msgid "Disconnection failed (%s)\n"
 msgstr "切り離しに失敗 (%s)\n"
 
-#: seq/aconnect/aconnect.c:395
+#: seq/aconnect/aconnect.c:454
 #, c-format
 msgid "Connection is already subscribed\n"
 msgstr "既に接続されています\n"
 
-#: seq/aconnect/aconnect.c:400
+#: seq/aconnect/aconnect.c:459
 #, c-format
 msgid "Connection failed (%s)\n"
 msgstr "接続に失敗 (%s)\n"
@@ -1373,262 +1379,262 @@ msgstr "チャネル %2d: ノートオフ   : %5d\n"
 msgid "disconnected\n"
 msgstr "切り離し\n"
 
-#: speaker-test/speaker-test.c:121
+#: speaker-test/speaker-test.c:122
 msgid "Front Left"
 msgstr ""
 
-#: speaker-test/speaker-test.c:122
+#: speaker-test/speaker-test.c:123
 msgid "Front Right"
 msgstr ""
 
-#: speaker-test/speaker-test.c:123
+#: speaker-test/speaker-test.c:124
 msgid "Rear Left"
 msgstr ""
 
-#: speaker-test/speaker-test.c:124
+#: speaker-test/speaker-test.c:125
 msgid "Rear Right"
 msgstr ""
 
-#: speaker-test/speaker-test.c:126
+#: speaker-test/speaker-test.c:127
 msgid "LFE"
 msgstr ""
 
-#: speaker-test/speaker-test.c:127
+#: speaker-test/speaker-test.c:128
 msgid "Side Left"
 msgstr ""
 
-#: speaker-test/speaker-test.c:128
+#: speaker-test/speaker-test.c:129
 msgid "Side Right"
 msgstr ""
 
-#: speaker-test/speaker-test.c:129
+#: speaker-test/speaker-test.c:130
 msgid "Channel 9"
 msgstr ""
 
-#: speaker-test/speaker-test.c:130
+#: speaker-test/speaker-test.c:131
 msgid "Channel 10"
 msgstr ""
 
-#: speaker-test/speaker-test.c:131
+#: speaker-test/speaker-test.c:132
 msgid "Channel 11"
 msgstr ""
 
-#: speaker-test/speaker-test.c:132
+#: speaker-test/speaker-test.c:133
 msgid "Channel 12"
 msgstr ""
 
-#: speaker-test/speaker-test.c:133
+#: speaker-test/speaker-test.c:134
 msgid "Channel 13"
 msgstr ""
 
-#: speaker-test/speaker-test.c:134
+#: speaker-test/speaker-test.c:135
 msgid "Channel 14"
 msgstr ""
 
-#: speaker-test/speaker-test.c:135
+#: speaker-test/speaker-test.c:136
 msgid "Channel 15"
 msgstr ""
 
-#: speaker-test/speaker-test.c:136
+#: speaker-test/speaker-test.c:137
 msgid "Channel 16"
 msgstr ""
 
-#: speaker-test/speaker-test.c:441
+#: speaker-test/speaker-test.c:442
 #, c-format
 msgid "Broken configuration for playback: no configurations available: %s\n"
 msgstr "再生用に設定できません: 設定がみつかりません: %s\n"
 
-#: speaker-test/speaker-test.c:448
+#: speaker-test/speaker-test.c:449
 #, c-format
 msgid "Access type not available for playback: %s\n"
 msgstr "アクセスタイプが不正です: %s\n"
 
-#: speaker-test/speaker-test.c:455
+#: speaker-test/speaker-test.c:456
 #, c-format
 msgid "Sample format not available for playback: %s\n"
 msgstr "指定のサンプルフォーマットを使用できません: %s\n"
 
-#: speaker-test/speaker-test.c:462
+#: speaker-test/speaker-test.c:463
 #, c-format
 msgid "Channels count (%i) not available for playbacks: %s\n"
 msgstr "チャネル数 (%i) を使用できません: %s\n"
 
-#: speaker-test/speaker-test.c:470
+#: speaker-test/speaker-test.c:471
 #, c-format
 msgid "Rate %iHz not available for playback: %s\n"
 msgstr "レート %iHz を使用できません: %s\n"
 
-#: speaker-test/speaker-test.c:475
+#: speaker-test/speaker-test.c:476
 #, c-format
 msgid "Rate doesn't match (requested %iHz, get %iHz, err %d)\n"
 msgstr "設定レートが一致しません< (要求値 %iHz, 取得値 %iHz, エラー %d)\n"
 
-#: speaker-test/speaker-test.c:479
+#: speaker-test/speaker-test.c:480
 #, c-format
 msgid "Rate set to %iHz (requested %iHz)\n"
 msgstr "レート %iHz (要求値 %iHz)\n"
 
-#: speaker-test/speaker-test.c:485
+#: speaker-test/speaker-test.c:486
 #, c-format
 msgid "Buffer size range from %lu to %lu\n"
 msgstr "バッファサイズ範囲 %lu 〜 %lu\n"
 
-#: speaker-test/speaker-test.c:486
+#: speaker-test/speaker-test.c:487
 #, c-format
 msgid "Period size range from %lu to %lu\n"
 msgstr "ピリオドサイズ範囲 %lu 〜 %lu\n"
 
-#: speaker-test/speaker-test.c:488
+#: speaker-test/speaker-test.c:489
 #, c-format
 msgid "Requested period time %u us\n"
 msgstr "要求されたピリオド長 %u us\n"
 
-#: speaker-test/speaker-test.c:491
+#: speaker-test/speaker-test.c:492
 #, c-format
 msgid "Unable to set period time %u us for playback: %s\n"
 msgstr "ピリオド長 %u us を設定できません: %s\n"
 
-#: speaker-test/speaker-test.c:497
+#: speaker-test/speaker-test.c:498
 #, c-format
 msgid "Requested buffer time %u us\n"
 msgstr "要求されたバッファ長 %u us\n"
 
-#: speaker-test/speaker-test.c:500
+#: speaker-test/speaker-test.c:501
 #, c-format
 msgid "Unable to set buffer time %u us for playback: %s\n"
 msgstr "バッファ長 %u us を設定できません: %s\n"
 
-#: speaker-test/speaker-test.c:509
+#: speaker-test/speaker-test.c:510
 #, c-format
 msgid "Using max buffer size %lu\n"
 msgstr "最大バッファサイズ %lu を使用\n"
 
-#: speaker-test/speaker-test.c:512
+#: speaker-test/speaker-test.c:513
 #, c-format
 msgid "Unable to set buffer size %lu for playback: %s\n"
 msgstr "バッファサイズ %lu を設定できません: %s\n"
 
-#: speaker-test/speaker-test.c:518
+#: speaker-test/speaker-test.c:519
 #, c-format
 msgid "Periods = %u\n"
 msgstr "ピリオド数 = %u\n"
 
-#: speaker-test/speaker-test.c:521
+#: speaker-test/speaker-test.c:522
 #, c-format
 msgid "Unable to set nperiods %u for playback: %s\n"
 msgstr "ピリオド数 %u を設定できません: %s\n"
 
-#: speaker-test/speaker-test.c:530
+#: speaker-test/speaker-test.c:531
 #, c-format
 msgid "Unable to set hw params for playback: %s\n"
 msgstr "hw params を設定できません: %s\n"
 
-#: speaker-test/speaker-test.c:536
+#: speaker-test/speaker-test.c:537
 #, c-format
 msgid "was set period_size = %lu\n"
 msgstr "period_size = %lu で設定\n"
 
-#: speaker-test/speaker-test.c:537
+#: speaker-test/speaker-test.c:538
 #, c-format
 msgid "was set buffer_size = %lu\n"
 msgstr "buffer_size = %lu で設定\n"
 
-#: speaker-test/speaker-test.c:539
+#: speaker-test/speaker-test.c:540
 #, c-format
 msgid "buffer to small, could not use\n"
 msgstr "バッファが小さすぎます\n"
 
-#: speaker-test/speaker-test.c:552
+#: speaker-test/speaker-test.c:553
 #, c-format
 msgid "Unable to determine current swparams for playback: %s\n"
 msgstr "現在の swparams を取得できません: %s\n"
 
-#: speaker-test/speaker-test.c:559
+#: speaker-test/speaker-test.c:560
 #, c-format
 msgid "Unable to set start threshold mode for playback: %s\n"
 msgstr "start_threshold モードを設定できません: %s\n"
 
-#: speaker-test/speaker-test.c:566
+#: speaker-test/speaker-test.c:567
 #, c-format
 msgid "Unable to set avail min for playback: %s\n"
 msgstr "avail_min を設定できません: %s\n"
 
-#: speaker-test/speaker-test.c:573
+#: speaker-test/speaker-test.c:574
 #, c-format
 msgid "Unable to set sw params for playback: %s\n"
 msgstr "再生用の sw params を設定できません: %s\n"
 
-#: speaker-test/speaker-test.c:593
+#: speaker-test/speaker-test.c:594
 #, fuzzy, c-format
 msgid "Unable to set channel map: %s\n"
 msgstr "avail_min を設定できません: %s\n"
 
-#: speaker-test/speaker-test.c:618
+#: speaker-test/speaker-test.c:619
 #, c-format
 msgid "Can't recovery from underrun, prepare failed: %s\n"
 msgstr "アンダーランから復帰失敗: %s\n"
 
-#: speaker-test/speaker-test.c:629
+#: speaker-test/speaker-test.c:630
 #, c-format
 msgid "Can't recovery from suspend, prepare failed: %s\n"
 msgstr "サスペンドから復帰失敗: %s\n"
 
-#: speaker-test/speaker-test.c:693 speaker-test/speaker-test.c:1208
+#: speaker-test/speaker-test.c:694 speaker-test/speaker-test.c:1211
 #, c-format
 msgid "No enough memory\n"
 msgstr "メモリが足りません\n"
 
-#: speaker-test/speaker-test.c:698
+#: speaker-test/speaker-test.c:699
 #, c-format
 msgid "Cannot open WAV file %s\n"
 msgstr "WAVファイルがオープンできません: %s\n"
 
-#: speaker-test/speaker-test.c:702 speaker-test/speaker-test.c:731
+#: speaker-test/speaker-test.c:703 speaker-test/speaker-test.c:732
 #, c-format
 msgid "Invalid WAV file %s\n"
 msgstr "不正なWAVファイルです: %s\n"
 
-#: speaker-test/speaker-test.c:707
+#: speaker-test/speaker-test.c:708
 #, c-format
 msgid "Not a WAV file: %s\n"
 msgstr "WAVファイルではありません: %s\n"
 
-#: speaker-test/speaker-test.c:711
+#: speaker-test/speaker-test.c:712
 #, c-format
 msgid "Unsupported WAV format %d for %s\n"
 msgstr "未サポートのWAVフォーマット %d: %s\n"
 
-#: speaker-test/speaker-test.c:716
+#: speaker-test/speaker-test.c:717
 #, c-format
 msgid "%s is not a mono stream (%d channels)\n"
 msgstr "%s はモノストリームではありません (%d チャネル)\n"
 
-#: speaker-test/speaker-test.c:721
+#: speaker-test/speaker-test.c:722
 #, c-format
 msgid "Sample rate doesn't match (%d) for %s\n"
 msgstr "サンプルレートが不一致です(%d): %s\n"
 
-#: speaker-test/speaker-test.c:726
+#: speaker-test/speaker-test.c:727
 #, c-format
 msgid "Unsupported sample format bits %d for %s\n"
 msgstr "未サポートのサンプルフォーマットビット %d: %s\n"
 
-#: speaker-test/speaker-test.c:787
+#: speaker-test/speaker-test.c:788
 #, c-format
 msgid "Undefined channel %d\n"
 msgstr "未定義のチャネル %d\n"
 
-#: speaker-test/speaker-test.c:838
+#: speaker-test/speaker-test.c:839
 #, c-format
 msgid "Write error: %d,%s\n"
 msgstr "書込エラー: %d,%s\n"
 
-#: speaker-test/speaker-test.c:840
+#: speaker-test/speaker-test.c:841
 #, c-format
 msgid "xrun_recovery failed: %d,%s\n"
 msgstr "xrun_recovery 失敗: %d,%s\n"
 
-#: speaker-test/speaker-test.c:943
+#: speaker-test/speaker-test.c:946
 #, fuzzy, c-format
 msgid ""
 "Usage: speaker-test [OPTION]... \n"
@@ -1670,72 +1676,72 @@ msgstr ""
 "-X,--force-frequency\t30-8000Hz範囲外許可\n"
 "\n"
 
-#: speaker-test/speaker-test.c:1075
+#: speaker-test/speaker-test.c:1078
 #, c-format
 msgid "Invalid number of periods %d\n"
 msgstr "不正なピリオド数 %d\n"
 
-#: speaker-test/speaker-test.c:1091 speaker-test/speaker-test.c:1095
+#: speaker-test/speaker-test.c:1094 speaker-test/speaker-test.c:1098
 #, c-format
 msgid "Invalid test type %s\n"
 msgstr "不正なテストタイプ %s\n"
 
-#: speaker-test/speaker-test.c:1128
+#: speaker-test/speaker-test.c:1131
 #, c-format
 msgid "Unknown option '%c'\n"
 msgstr "未知のオプション '%c'\n"
 
-#: speaker-test/speaker-test.c:1142
+#: speaker-test/speaker-test.c:1145
 #, c-format
 msgid "Invalid parameter for -s option.\n"
 msgstr "-s オプションの値が不正です\n"
 
-#: speaker-test/speaker-test.c:1157
+#: speaker-test/speaker-test.c:1160
 #, c-format
 msgid "Playback device is %s\n"
 msgstr "再生デバイス: %s\n"
 
-#: speaker-test/speaker-test.c:1158
+#: speaker-test/speaker-test.c:1161
 #, c-format
 msgid "Stream parameters are %iHz, %s, %i channels\n"
 msgstr "ストリームパラメータ: %iHz, %s, %i チャネル\n"
 
-#: speaker-test/speaker-test.c:1161
+#: speaker-test/speaker-test.c:1164
 #, c-format
 msgid "Using 16 octaves of pink noise\n"
 msgstr "16 オクターブのピンクノイズを使用\n"
 
-#: speaker-test/speaker-test.c:1164
+#: speaker-test/speaker-test.c:1167
 #, c-format
 msgid "Sine wave rate is %.4fHz\n"
 msgstr "正弦波レート: %.4fHz\n"
 
-#: speaker-test/speaker-test.c:1167
+#: speaker-test/speaker-test.c:1170
 #, c-format
 msgid "WAV file(s)\n"
 msgstr "WAV ファイル\n"
 
-#: speaker-test/speaker-test.c:1177
+#: speaker-test/speaker-test.c:1180
 #, c-format
 msgid "Playback open error: %d,%s\n"
 msgstr "再生オープンエラー: %d,%s\n"
 
-#: speaker-test/speaker-test.c:1183
+#: speaker-test/speaker-test.c:1186
 #, c-format
 msgid "Setting of hwparams failed: %s\n"
 msgstr "hwparams の設定に失敗: %s\n"
 
-#: speaker-test/speaker-test.c:1187
+#: speaker-test/speaker-test.c:1190
 #, c-format
 msgid "Setting of swparams failed: %s\n"
 msgstr "swparams の設定に失敗: %s\n"
 
-#: speaker-test/speaker-test.c:1233 speaker-test/speaker-test.c:1255
+#: speaker-test/speaker-test.c:1236 speaker-test/speaker-test.c:1258
 #, c-format
 msgid "Transfer failed: %s\n"
 msgstr "転送に失敗しました: %s\n"
 
-#: speaker-test/speaker-test.c:1241
+#: speaker-test/speaker-test.c:1244
 #, c-format
 msgid "Time per period = %lf\n"
 msgstr "ピリオド時間 = %lf\n"

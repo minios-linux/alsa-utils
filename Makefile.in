@@ -97,6 +97,7 @@ host_triplet = @host@
 @HAVE_SEQ_TRUE@am__append_8 = seq
 @HAVE_UCM_TRUE@am__append_9 = alsaucm
 @HAVE_TOPOLOGY_TRUE@am__append_10 = topology
+@NHLT_TRUE@am__append_11 = nhlt
 subdir = .
 ACLOCAL_M4 = $(top_srcdir)/aclocal.m4
 am__aclocal_m4_deps = $(top_srcdir)/m4/gettext.m4 \
@@ -175,7 +176,7 @@ CTAGS = ctags
 CSCOPE = cscope
 DIST_SUBDIRS = include alsactl utils m4 po alsa-info alsamixer amixer \
 	amidi alsaconf aplay iecset speaker-test axfer alsaloop bat \
-	seq alsaucm topology
+	seq alsaucm topology nhlt
 am__DIST_COMMON = $(srcdir)/Makefile.in \
 	$(top_srcdir)/alsaconf/po/Makefile.in ABOUT-NLS COPYING \
 	ChangeLog INSTALL TODO compile config.guess config.rpath \
@@ -396,7 +397,8 @@ AM_CPPFLAGS = -I$(top_srcdir)/include
 SUBDIRS = include alsactl utils m4 po alsa-info $(am__append_1) \
 	$(am__append_2) $(am__append_3) $(am__append_4) \
 	$(am__append_5) $(am__append_6) $(am__append_7) \
-	$(am__append_8) $(am__append_9) $(am__append_10)
+	$(am__append_8) $(am__append_9) $(am__append_10) \
+	$(am__append_11)
 EXTRA_DIST = README.md TODO gitcompile
 AUTOMAKE_OPTIONS = foreign
 ACLOCAL_AMFLAGS = -I m4

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alsa-utils 1.2.7\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-05-04 07:29+0000\n"
+"POT-Creation-Date: 2023-09-01 16:02+0000\n"
 "PO-Revision-Date: 2022-09-09 10:28+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -235,7 +235,7 @@ msgstr "წინა"
 msgid "Rear"
 msgstr "უკანა"
 
-#: alsamixer/mixer_display.c:617 speaker-test/speaker-test.c:125
+#: alsamixer/mixer_display.c:617 speaker-test/speaker-test.c:126
 msgid "Center"
 msgstr "ცენტრი"
 
@@ -504,7 +504,7 @@ msgstr ""
 "    --dump-hw-params    მოწყობილობის აპარატურული პარამეტრების ფაილში ჩაწერა\n"
 "    --fatal-errors      ყველა შეცდომის ფატალურად ჩათვლა\n"
 
-#: aplay/aplay.c:253 speaker-test/speaker-test.c:962
+#: aplay/aplay.c:253 speaker-test/speaker-test.c:965
 #, c-format
 msgid "Recognized sample formats are:"
 msgstr "სემპლის მისაღები ფორმატებია:"
@@ -664,7 +664,7 @@ msgstr "სატესტო კოეფიც. არასწორი ა�
 msgid "invalid max file time argument '%s'"
 msgstr "მაქსიმალური ფაილის დროის არასწორი არგუმენტი:'%s'"
 
-#: aplay/aplay.c:812 speaker-test/speaker-test.c:588
+#: aplay/aplay.c:812 speaker-test/speaker-test.c:589
 #, c-format
 msgid "Unable to parse channel map string: %s\n"
 msgstr "არხების რუკის სტრიქონის დამუშავების შეცდომა: %s\n"
@@ -1113,153 +1113,159 @@ msgstr "საჭიროა %u ფაილის მითითება"
 msgid "You need to specify %d files"
 msgstr "საჭიროა %d ფაილის მითითება"
 
-#: seq/aconnect/aconnect.c:49
+#: seq/aconnect/aconnect.c:56
 #, c-format
 msgid "aconnect - ALSA sequencer connection manager\n"
 msgstr "aconnect - ALSA -ის სეკვენსერთან მიერთების მმართველი\n"
 
-#: seq/aconnect/aconnect.c:50
+#: seq/aconnect/aconnect.c:57
 #, c-format
 msgid "Copyright (C) 1999-2000 Takashi Iwai\n"
 msgstr "(C) 1999-2000 Takashi Iwai, ყველა უფლება დაცულია\n"
 
-#: seq/aconnect/aconnect.c:51
+#: seq/aconnect/aconnect.c:58
 #, c-format
 msgid "Usage:\n"
 msgstr "გამოყენება:\n"
 
-#: seq/aconnect/aconnect.c:52
+#: seq/aconnect/aconnect.c:59
 #, c-format
 msgid " * Connection/disconnection between two ports\n"
 msgstr " * ორ პორტს შორის კავშირი/გათიშვა\n"
 
-#: seq/aconnect/aconnect.c:53
+#: seq/aconnect/aconnect.c:60
 #, c-format
 msgid "   aconnect [-options] sender receiver\n"
 msgstr "   aconnect [-პარამეტრები] გამგზავნი მიმღები\n"
 
-#: seq/aconnect/aconnect.c:54
+#: seq/aconnect/aconnect.c:61
 #, c-format
 msgid "     sender, receiver = client:port pair\n"
 msgstr "     გამგზავნი, მიმღები = კლიენტი:პორტი წყვილებს\n"
 
-#: seq/aconnect/aconnect.c:55
+#: seq/aconnect/aconnect.c:62
 #, c-format
 msgid "     -d,--disconnect     disconnect\n"
 msgstr "     -d,--disconnect     disconnecგათიშვაt\n"
 
-#: seq/aconnect/aconnect.c:56
+#: seq/aconnect/aconnect.c:63
 #, c-format
 msgid "     -e,--exclusive      exclusive connection\n"
 msgstr "     -e,--exclusive      ექსკლუზიური შეერთება\n"
 
-#: seq/aconnect/aconnect.c:57
+#: seq/aconnect/aconnect.c:64
 #, c-format
 msgid "     -r,--real #         convert real-time-stamp on queue\n"
 msgstr "     -r,--real #         რიგში real-time-stamp -ის გარდაქმნა\n"
 
-#: seq/aconnect/aconnect.c:58
+#: seq/aconnect/aconnect.c:65
 #, c-format
 msgid "     -t,--tick #         convert tick-time-stamp on queue\n"
 msgstr "     -t,--tick #         რიგში tick-time-stamp -ის გარდაქმნა\n"
 
-#: seq/aconnect/aconnect.c:59
+#: seq/aconnect/aconnect.c:66
 #, c-format
 msgid " * List connected ports (no subscription action)\n"
 msgstr " * მიერთებული პორტების სია (გამოწერის ქმედების გარეშე)\n"
 
-#: seq/aconnect/aconnect.c:60
+#: seq/aconnect/aconnect.c:67
 #, c-format
 msgid "   aconnect -i|-o [-options]\n"
 msgstr "   aconnect -i|-o [-პარამეტრები]\n"
 
-#: seq/aconnect/aconnect.c:61
+#: seq/aconnect/aconnect.c:68
 #, c-format
 msgid "     -i,--input          list input (readable) ports\n"
 msgstr "     -i,--input          შეტანის (წაკითხვადი) პორტების სია\n"
 
-#: seq/aconnect/aconnect.c:62
+#: seq/aconnect/aconnect.c:69
 #, c-format
 msgid "     -o,--output         list output (writable) ports\n"
 msgstr "     -o,--output         გამოტანის (ჩაწერადი) პორტების სია\n"
 
-#: seq/aconnect/aconnect.c:63
+#: seq/aconnect/aconnect.c:71
+#, fuzzy, c-format
+#| msgid "     -i,--input          list input (readable) ports\n"
+msgid "     -a,--all            show inactive ports, too\n"
+msgstr "     -i,--input          შეტანის (წაკითხვადი) პორტების სია\n"
+
+#: seq/aconnect/aconnect.c:73
 #, c-format
 msgid "     -l,--list           list current connections of each port\n"
 msgstr "     -l,--list           თითოეულ პორტზე მიმდინარე შეერთებების სია\n"
 
-#: seq/aconnect/aconnect.c:64
+#: seq/aconnect/aconnect.c:74
 #, c-format
 msgid " * Remove all exported connections\n"
 msgstr " * ყველა გატანილი შეერთების მოცილება\n"
 
-#: seq/aconnect/aconnect.c:65
+#: seq/aconnect/aconnect.c:75
 #, c-format
 msgid "     -x, --removeall\n"
 msgstr "     -x, --removeall\n"
 
-#: seq/aconnect/aconnect.c:132
+#: seq/aconnect/aconnect.c:155
 msgid "Connecting To"
 msgstr "დაკავშირების სამიზნე"
 
-#: seq/aconnect/aconnect.c:133
+#: seq/aconnect/aconnect.c:156
 msgid "Connected From"
 msgstr "დაკავშირების წყარო"
 
-#: seq/aconnect/aconnect.c:171
+#: seq/aconnect/aconnect.c:202
 #, c-format
 msgid "client %d: '%s' [type=%s"
 msgstr "კლიენტი %d: '%s' [ტიპი=%s"
 
-#: seq/aconnect/aconnect.c:175
+#: seq/aconnect/aconnect.c:206
 msgid "user"
 msgstr "მომხმარებელი"
 
-#: seq/aconnect/aconnect.c:175
+#: seq/aconnect/aconnect.c:206
 msgid "kernel"
 msgstr "ბირთვი"
 
-#: seq/aconnect/aconnect.c:323
+#: seq/aconnect/aconnect.c:382
 #, c-format
 msgid "can't open sequencer\n"
 msgstr "სეკვენსერის გახსნის შეცდომა\n"
 
-#: seq/aconnect/aconnect.c:351
+#: seq/aconnect/aconnect.c:410
 #, c-format
 msgid "can't get client id\n"
 msgstr "კლიენტის ID-ის მიღების შეცდოა\n"
 
-#: seq/aconnect/aconnect.c:358
+#: seq/aconnect/aconnect.c:417
 #, c-format
 msgid "can't set client info\n"
 msgstr "კლიენტის ინფორმაციის დაყენების შეცდომა\n"
 
-#: seq/aconnect/aconnect.c:365
+#: seq/aconnect/aconnect.c:424
 #, c-format
 msgid "invalid sender address %s\n"
 msgstr "გამგზავნის მისამართის დაყენების შეცდომა: %s\n"
 
-#: seq/aconnect/aconnect.c:370 seq/aseqnet/aseqnet.c:303
+#: seq/aconnect/aconnect.c:429 seq/aseqnet/aseqnet.c:303
 #, c-format
 msgid "invalid destination address %s\n"
 msgstr "არასწორი სამიზნე მისამართი: %s\n"
 
-#: seq/aconnect/aconnect.c:384
+#: seq/aconnect/aconnect.c:443
 #, c-format
 msgid "No subscription is found\n"
 msgstr "გამოწერის გარეშე\n"
 
-#: seq/aconnect/aconnect.c:389
+#: seq/aconnect/aconnect.c:448
 #, c-format
 msgid "Disconnection failed (%s)\n"
 msgstr "გათიშვის შეცდომა (%s)\n"
 
-#: seq/aconnect/aconnect.c:395
+#: seq/aconnect/aconnect.c:454
 #, c-format
 msgid "Connection is already subscribed\n"
 msgstr "შეერთება უკვე გამოწერილია\n"
 
-#: seq/aconnect/aconnect.c:400
+#: seq/aconnect/aconnect.c:459
 #, c-format
 msgid "Connection failed (%s)\n"
 msgstr "შეერთების შეცდომა (%s)\n"
@@ -1405,264 +1411,264 @@ msgstr "არხი %2d: ნოტის გამორთვის მოვ�
 msgid "disconnected\n"
 msgstr "გათიშულია\n"
 
-#: speaker-test/speaker-test.c:121
+#: speaker-test/speaker-test.c:122
 msgid "Front Left"
 msgstr "წინა მარცხენა"
 
-#: speaker-test/speaker-test.c:122
+#: speaker-test/speaker-test.c:123
 msgid "Front Right"
 msgstr "წინა მარჯვენა"
 
-#: speaker-test/speaker-test.c:123
+#: speaker-test/speaker-test.c:124
 msgid "Rear Left"
 msgstr "უკანა მარცხენა"
 
-#: speaker-test/speaker-test.c:124
+#: speaker-test/speaker-test.c:125
 msgid "Rear Right"
 msgstr "უკანა მარკვენა"
 
-#: speaker-test/speaker-test.c:126
+#: speaker-test/speaker-test.c:127
 msgid "LFE"
 msgstr "LFE"
 
-#: speaker-test/speaker-test.c:127
+#: speaker-test/speaker-test.c:128
 msgid "Side Left"
 msgstr "მარცხენა მხარეს"
 
-#: speaker-test/speaker-test.c:128
+#: speaker-test/speaker-test.c:129
 msgid "Side Right"
 msgstr "მარჯვენა მხარეს"
 
-#: speaker-test/speaker-test.c:129
+#: speaker-test/speaker-test.c:130
 msgid "Channel 9"
 msgstr "არხი 9"
 
-#: speaker-test/speaker-test.c:130
+#: speaker-test/speaker-test.c:131
 msgid "Channel 10"
 msgstr "არხი 10"
 
-#: speaker-test/speaker-test.c:131
+#: speaker-test/speaker-test.c:132
 msgid "Channel 11"
 msgstr "არხი 11"
 
-#: speaker-test/speaker-test.c:132
+#: speaker-test/speaker-test.c:133
 msgid "Channel 12"
 msgstr "არხი 12"
 
-#: speaker-test/speaker-test.c:133
+#: speaker-test/speaker-test.c:134
 msgid "Channel 13"
 msgstr "არხი 13"
 
-#: speaker-test/speaker-test.c:134
+#: speaker-test/speaker-test.c:135
 msgid "Channel 14"
 msgstr "არხი 14"
 
-#: speaker-test/speaker-test.c:135
+#: speaker-test/speaker-test.c:136
 msgid "Channel 15"
 msgstr "არხი 15"
 
-#: speaker-test/speaker-test.c:136
+#: speaker-test/speaker-test.c:137
 msgid "Channel 16"
 msgstr "არხი 16"
 
-#: speaker-test/speaker-test.c:441
+#: speaker-test/speaker-test.c:442
 #, c-format
 msgid "Broken configuration for playback: no configurations available: %s\n"
 msgstr "დაკვრის კონფიგურაცია დაზიანებულია: კონფიგურაციის გარეშე: %s\n"
 
-#: speaker-test/speaker-test.c:448
+#: speaker-test/speaker-test.c:449
 #, c-format
 msgid "Access type not available for playback: %s\n"
 msgstr "წვდომის ტიპი დასაკრავად ხელმიუწვდომელია: %s\n"
 
-#: speaker-test/speaker-test.c:455
+#: speaker-test/speaker-test.c:456
 #, c-format
 msgid "Sample format not available for playback: %s\n"
 msgstr "სემპლის ტიპი დასაკრავად ხელმიუწვდომელია: %s\n"
 
-#: speaker-test/speaker-test.c:462
+#: speaker-test/speaker-test.c:463
 #, c-format
 msgid "Channels count (%i) not available for playbacks: %s\n"
 msgstr "არხების რაოდენობა (%i) დასაკრავად ხელმიუწვდომელია: %s\n"
 
-#: speaker-test/speaker-test.c:470
+#: speaker-test/speaker-test.c:471
 #, c-format
 msgid "Rate %iHz not available for playback: %s\n"
 msgstr "სიხშირე %iჰც დასაკრავად მიუწვდომელია: %s\n"
 
-#: speaker-test/speaker-test.c:475
+#: speaker-test/speaker-test.c:476
 #, c-format
 msgid "Rate doesn't match (requested %iHz, get %iHz, err %d)\n"
 msgstr "სიხშირე არ ემთხვევა (მოთხოვნილი %iჰც, მიღებული %iჰც, შეცდომა %d)\n"
 
-#: speaker-test/speaker-test.c:479
+#: speaker-test/speaker-test.c:480
 #, c-format
 msgid "Rate set to %iHz (requested %iHz)\n"
 msgstr "სიხშირე დაყენებულია %iჰც-ზე (მოთხოვნილია %iჰც)\n"
 
-#: speaker-test/speaker-test.c:485
+#: speaker-test/speaker-test.c:486
 #, c-format
 msgid "Buffer size range from %lu to %lu\n"
 msgstr "ბუფერის ზომის დიაპაზონია %lu-დან %lu-მდე\n"
 
-#: speaker-test/speaker-test.c:486
+#: speaker-test/speaker-test.c:487
 #, c-format
 msgid "Period size range from %lu to %lu\n"
 msgstr ""
 "პერიოდის ზომის დიაპაზონია %lu-დან %lu-მდე\n"
 "\n"
 
-#: speaker-test/speaker-test.c:488
+#: speaker-test/speaker-test.c:489
 #, c-format
 msgid "Requested period time %u us\n"
 msgstr "მოთხოვნილი პერიოდის დროა %u მიკროწამი\n"
 
-#: speaker-test/speaker-test.c:491
+#: speaker-test/speaker-test.c:492
 #, c-format
 msgid "Unable to set period time %u us for playback: %s\n"
 msgstr "დაკვრისთვის პერიოდის დროდ %u მკწმ-ის დაყენების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:497
+#: speaker-test/speaker-test.c:498
 #, c-format
 msgid "Requested buffer time %u us\n"
 msgstr "მოთხოვნილი ბუფერის დროა %u მიკროწამი\n"
 
-#: speaker-test/speaker-test.c:500
+#: speaker-test/speaker-test.c:501
 #, c-format
 msgid "Unable to set buffer time %u us for playback: %s\n"
 msgstr "დაკვრისთვის ბაფერის დროდ %u მკწმ-ის დაყენების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:509
+#: speaker-test/speaker-test.c:510
 #, c-format
 msgid "Using max buffer size %lu\n"
 msgstr "გამოიყენება ბუფერის მაქსიმალური ზომა %lu\n"
 
-#: speaker-test/speaker-test.c:512
+#: speaker-test/speaker-test.c:513
 #, c-format
 msgid "Unable to set buffer size %lu for playback: %s\n"
 msgstr "დაკვრისთვის ბაფერის ზომად %lu-ის დაყენების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:518
+#: speaker-test/speaker-test.c:519
 #, c-format
 msgid "Periods = %u\n"
 msgstr "პერიოდები = %u\n"
 
-#: speaker-test/speaker-test.c:521
+#: speaker-test/speaker-test.c:522
 #, c-format
 msgid "Unable to set nperiods %u for playback: %s\n"
 msgstr "დაკვრისთვის nperiods-ის %u-ზე დაყენების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:530
+#: speaker-test/speaker-test.c:531
 #, c-format
 msgid "Unable to set hw params for playback: %s\n"
 msgstr "დაკვრისთვის აპარატურული პარამეტრების დაყენების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:536
+#: speaker-test/speaker-test.c:537
 #, c-format
 msgid "was set period_size = %lu\n"
 msgstr "period_size დაყენებულ იყო= %lu\n"
 
-#: speaker-test/speaker-test.c:537
+#: speaker-test/speaker-test.c:538
 #, c-format
 msgid "was set buffer_size = %lu\n"
 msgstr "buffer_size დაყენებული იყო = %lu\n"
 
-#: speaker-test/speaker-test.c:539
+#: speaker-test/speaker-test.c:540
 #, c-format
 msgid "buffer to small, could not use\n"
 msgstr "ბაფერი მეტისმეტად პატარაა. ვერ გამოვიყენებ\n"
 
-#: speaker-test/speaker-test.c:552
+#: speaker-test/speaker-test.c:553
 #, c-format
 msgid "Unable to determine current swparams for playback: %s\n"
 msgstr "დაკვრისთვის მიმდინარე პროგრამული პარამეტრების დადგენის შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:559
+#: speaker-test/speaker-test.c:560
 #, c-format
 msgid "Unable to set start threshold mode for playback: %s\n"
 msgstr "დაკვრისთვის დასაწყისის ზღვარის რეჟიმის დაყენების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:566
+#: speaker-test/speaker-test.c:567
 #, c-format
 msgid "Unable to set avail min for playback: %s\n"
 msgstr "დაკვრისთვის ხელმისაწვდომი მინიმუმის დაყენების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:573
+#: speaker-test/speaker-test.c:574
 #, c-format
 msgid "Unable to set sw params for playback: %s\n"
 msgstr "დაკვრისთვის პროგრამული პარამეტრების დაყენების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:593
+#: speaker-test/speaker-test.c:594
 #, c-format
 msgid "Unable to set channel map: %s\n"
 msgstr "არხების რუკის დაყენების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:618
+#: speaker-test/speaker-test.c:619
 #, c-format
 msgid "Can't recovery from underrun, prepare failed: %s\n"
 msgstr "ბაფერის ვერშევსებიდან აღდგენა შეუძლებელია. მომზადების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:629
+#: speaker-test/speaker-test.c:630
 #, c-format
 msgid "Can't recovery from suspend, prepare failed: %s\n"
 msgstr "შეჩერებიდან აღდგენა შეუძლებელია. მომზადების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:693 speaker-test/speaker-test.c:1208
+#: speaker-test/speaker-test.c:694 speaker-test/speaker-test.c:1211
 #, c-format
 msgid "No enough memory\n"
 msgstr "არასაკმარისი მეხსიერება\n"
 
-#: speaker-test/speaker-test.c:698
+#: speaker-test/speaker-test.c:699
 #, c-format
 msgid "Cannot open WAV file %s\n"
 msgstr "WAV ფაილის გახსნის შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:702 speaker-test/speaker-test.c:731
+#: speaker-test/speaker-test.c:703 speaker-test/speaker-test.c:732
 #, c-format
 msgid "Invalid WAV file %s\n"
 msgstr "არასწორი WAV ფაილი: %s\n"
 
-#: speaker-test/speaker-test.c:707
+#: speaker-test/speaker-test.c:708
 #, c-format
 msgid "Not a WAV file: %s\n"
 msgstr "არასწორი WAV ფაილი: %s\n"
 
-#: speaker-test/speaker-test.c:711
+#: speaker-test/speaker-test.c:712
 #, c-format
 msgid "Unsupported WAV format %d for %s\n"
 msgstr "WAV ფაილის არასწორი ფორმატი \"%d\" \"%s\"-სთვის\n"
 
-#: speaker-test/speaker-test.c:716
+#: speaker-test/speaker-test.c:717
 #, c-format
 msgid "%s is not a mono stream (%d channels)\n"
 msgstr "%s მონო ნაკადს არ წარმოადგენს (%d არხი)\n"
 
-#: speaker-test/speaker-test.c:721
+#: speaker-test/speaker-test.c:722
 #, c-format
 msgid "Sample rate doesn't match (%d) for %s\n"
 msgstr "სემპლინგის სიჩქარე არ ემთხვევა (%d) %s-სთვის\n"
 
-#: speaker-test/speaker-test.c:726
+#: speaker-test/speaker-test.c:727
 #, c-format
 msgid "Unsupported sample format bits %d for %s\n"
 msgstr "სემპლის მხარდაუჭერელი ბიტები (%d) %s-სთვის\n"
 
-#: speaker-test/speaker-test.c:787
+#: speaker-test/speaker-test.c:788
 #, c-format
 msgid "Undefined channel %d\n"
 msgstr "აღუწერელი არხი %d\n"
 
-#: speaker-test/speaker-test.c:838
+#: speaker-test/speaker-test.c:839
 #, c-format
 msgid "Write error: %d,%s\n"
 msgstr "ჩაწერის შეცდომა: %d,%s\n"
 
-#: speaker-test/speaker-test.c:840
+#: speaker-test/speaker-test.c:841
 #, c-format
 msgid "xrun_recovery failed: %d,%s\n"
 msgstr "xrun_recovery -ის შეცდომა: %d,%s\n"
 
-#: speaker-test/speaker-test.c:943
+#: speaker-test/speaker-test.c:946
 #, c-format
 msgid ""
 "Usage: speaker-test [OPTION]... \n"
@@ -1706,72 +1712,72 @@ msgstr ""
 "-S,--scale\tსატესტო ტონების გაძლიერება პროცენტებში (ნაგულისხმები=80)\n"
 "\n"
 
-#: speaker-test/speaker-test.c:1075
+#: speaker-test/speaker-test.c:1078
 #, c-format
 msgid "Invalid number of periods %d\n"
 msgstr "პერიოდების არასწორი რიცხვი: %d\n"
 
-#: speaker-test/speaker-test.c:1091 speaker-test/speaker-test.c:1095
+#: speaker-test/speaker-test.c:1094 speaker-test/speaker-test.c:1098
 #, c-format
 msgid "Invalid test type %s\n"
 msgstr "ტესტის არასწორი ტიპი %s\n"
 
-#: speaker-test/speaker-test.c:1128
+#: speaker-test/speaker-test.c:1131
 #, c-format
 msgid "Unknown option '%c'\n"
 msgstr "უცნობი პარამეტრი '%c'\n"
 
-#: speaker-test/speaker-test.c:1142
+#: speaker-test/speaker-test.c:1145
 #, c-format
 msgid "Invalid parameter for -s option.\n"
 msgstr "-s პარამეტრის არასწორი მნიშვნელობა.\n"
 
-#: speaker-test/speaker-test.c:1157
+#: speaker-test/speaker-test.c:1160
 #, c-format
 msgid "Playback device is %s\n"
 msgstr "დამკვრელი მოწყობილობაა %s\n"
 
-#: speaker-test/speaker-test.c:1158
+#: speaker-test/speaker-test.c:1161
 #, c-format
 msgid "Stream parameters are %iHz, %s, %i channels\n"
 msgstr "ნაკადის პარამეტრებია %iჰც, %s, %i არხი\n"
 
-#: speaker-test/speaker-test.c:1161
+#: speaker-test/speaker-test.c:1164
 #, c-format
 msgid "Using 16 octaves of pink noise\n"
 msgstr "ვარდისფერი ხმაურისთვის 16 ოქტავის გამოყენება\n"
 
-#: speaker-test/speaker-test.c:1164
+#: speaker-test/speaker-test.c:1167
 #, c-format
 msgid "Sine wave rate is %.4fHz\n"
 msgstr "სინუსოიდალური ტალღის სიხშირე %.4fჰც-ა\n"
 
-#: speaker-test/speaker-test.c:1167
+#: speaker-test/speaker-test.c:1170
 #, c-format
 msgid "WAV file(s)\n"
 msgstr "WAV ფაილ(ებ)-ი\n"
 
-#: speaker-test/speaker-test.c:1177
+#: speaker-test/speaker-test.c:1180
 #, c-format
 msgid "Playback open error: %d,%s\n"
 msgstr "დაკვრის მოწყობილობის გახსნის შეცდომა: %d,%s\n"
 
-#: speaker-test/speaker-test.c:1183
+#: speaker-test/speaker-test.c:1186
 #, c-format
 msgid "Setting of hwparams failed: %s\n"
 msgstr "აპარატურული პარამეტრების დაყენების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:1187
+#: speaker-test/speaker-test.c:1190
 #, c-format
 msgid "Setting of swparams failed: %s\n"
 msgstr "პროგრამული პარამეტრების დაყენების შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:1233 speaker-test/speaker-test.c:1255
+#: speaker-test/speaker-test.c:1236 speaker-test/speaker-test.c:1258
 #, c-format
 msgid "Transfer failed: %s\n"
 msgstr "გადატანის შეცდომა: %s\n"
 
-#: speaker-test/speaker-test.c:1241
+#: speaker-test/speaker-test.c:1244
 #, c-format
 msgid "Time per period = %lf\n"
 msgstr "დრო თითოეულ პერიოდში = %lf\n"
