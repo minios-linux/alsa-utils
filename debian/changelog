@@ -1,3 +1,11 @@
+alsa-utils (1.2.10-2) UNRELEASED; urgency=medium
+
+  * Ack 1.2.10-1.1 NMU by Chris Hofstaedtler, thanks!
+  * Remove "temporary" Build-Depend on systemd, introduced in 2018. The
+    switch to systemd-dev happened in the 1.2.10-1.1 NMU. (closes: #1060488).
+
+ -- Jordi Mallach <jordi@debian.org>  Mon, 15 Jan 2024 11:35:50 +0100
+
 alsa-utils (1.2.10-1.1) unstable; urgency=medium
 
   * Non-maintainer upload.

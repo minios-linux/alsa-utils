@@ -13,7 +13,6 @@ Build-Depends: debhelper-compat (= 13),
                libsamplerate-dev,
                pkg-config,
                python3-docutils,
-               systemd,
                systemd-dev,
                xmlto
 Standards-Version: 4.6.2
