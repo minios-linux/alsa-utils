@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: alsa-utils
 Upstream-Contact: Jarsolav Kysela <perex@suse.cz>
-Source: ftp://ftp.alsa-project.org/pub/utils
+Source: https://ftp.alsa-project.org/files/pub/utils/
 Comment: This package was debianized by Wichert Akkerman 7 Jun 1998.
          Masato Taruishi took over on 17 Oct 1999.
          Since September 2002 it has been maintained by the participants in
