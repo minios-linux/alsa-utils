@@ -7,6 +7,7 @@ alsa-utils (1.2.11-1) UNRELEASED; urgency=medium
   * Update watch and copyright files for new https-based download URL.
   * Update copyright years.
   * Refresh patches.
+  * Build-Depend on pkgconf instead of obsolete pkg-config.
 
  -- Jordi Mallach <jordi@debian.org>  Mon, 04 Mar 2024 00:28:21 +0100
 

@@ -11,7 +11,7 @@ Build-Depends: debhelper-compat (= 13),
                libfftw3-dev,
                libncurses-dev,
                libsamplerate-dev,
-               pkg-config,
+               pkgconf,
                python3-docutils,
                systemd-dev,
                xmlto
