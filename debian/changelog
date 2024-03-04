@@ -5,6 +5,7 @@ alsa-utils (1.2.11-1) UNRELEASED; urgency=medium
   * Remove "temporary" Build-Depend on systemd, introduced in 2018. The
     switch to systemd-dev happened in the 1.2.10-1.1 NMU. (closes: #1060488).
   * Update watch and copyright files for new https-based download URL.
+  * Update copyright years.
 
  -- Jordi Mallach <jordi@debian.org>  Mon, 04 Mar 2024 00:28:21 +0100
 
