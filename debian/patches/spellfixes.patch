@@ -5,7 +5,7 @@ Index: alsa-utils/alsactl/alsactl.c
 ===================================================================
 --- alsa-utils.orig/alsactl/alsactl.c
 +++ alsa-utils/alsactl/alsactl.c
-@@ -93,7 +93,7 @@ static struct arg args[] = {
+@@ -96,7 +96,7 @@ static struct arg args[] = {
  { FILEARG | 'e', "pid-file", "pathname for the process id (daemon mode)" },
  { HEADER, NULL, "Available init options:" },
  { ENVARG | 'E', "env", "set environment variable for init phase (NAME=VALUE)" },

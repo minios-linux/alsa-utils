@@ -6,6 +6,7 @@ alsa-utils (1.2.11-1) UNRELEASED; urgency=medium
     switch to systemd-dev happened in the 1.2.10-1.1 NMU. (closes: #1060488).
   * Update watch and copyright files for new https-based download URL.
   * Update copyright years.
+  * Refresh patches.
 
  -- Jordi Mallach <jordi@debian.org>  Mon, 04 Mar 2024 00:28:21 +0100
 
