@@ -357,7 +357,7 @@ top_builddir = @top_builddir@
 top_srcdir = @top_srcdir@
 udevrulesdir = @udevrulesdir@
 xmlto_available = @xmlto_available@
-SUBDIRS = aconnect aplaymidi aseqdump aseqnet
+SUBDIRS = aconnect aplaymidi aseqdump aseqnet aseqsend
 all: all-recursive
 
 .SUFFIXES:
