@@ -103,15 +103,6 @@
 /* Define to 1 if you have the <samplerate.h> header file. */
 #undef HAVE_SAMPLERATE_H
 
-/* alsa-lib supports snd_seq_client_info_get_card */
-#undef HAVE_SEQ_CLIENT_INFO_GET_CARD
-
-/* alsa-lib supports snd_seq_client_info_get_midi_version */
-#undef HAVE_SEQ_CLIENT_INFO_GET_MIDI_VERSION
-
-/* alsa-lib supports snd_seq_client_info_get_pid */
-#undef HAVE_SEQ_CLIENT_INFO_GET_PID
-
 /* Define to 1 if you have the <stdint.h> header file. */
 #undef HAVE_STDINT_H
 

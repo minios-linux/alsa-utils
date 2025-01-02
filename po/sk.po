@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alsa-utils 1.0.23\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-10 09:22+0000\n"
+"POT-Creation-Date: 2024-11-12 09:47+0000\n"
 "PO-Revision-Date: 2020-10-18 15:13+0200\n"
 "Last-Translator: Jose Riha <jose1711@gmail.com>\n"
 "Language-Team: Slovak\n"
@@ -925,17 +925,17 @@ msgstr "\rpríkaz PAUSE ignorovaný (chýba podpora v hardvéri)\n"
 msgid "pause push error: %s"
 msgstr "chyba pri pozastavení: %s"
 
-#: aplay/aplay.c:1629
-#, c-format
-msgid "pause release error: %s"
-msgstr "chyba pri ukončovaní pozastavenia: %s"
-
-#: aplay/aplay.c:1645
+#: aplay/aplay.c:1621
 #, c-format
 msgid ""
 "\r=== PAUSE ===                                                            "
 msgstr ""
 "\r=== PAUZA ===                                                            "
+
+#: aplay/aplay.c:1631
+#, c-format
+msgid "pause release error: %s"
+msgstr "chyba pri ukončovaní pozastavenia: %s"
 
 #: aplay/aplay.c:1687
 #, c-format
@@ -1190,164 +1190,164 @@ msgstr "Musíte zadať %u súborov"
 msgid "You need to specify %d files"
 msgstr "Musíte zadať %d súborov."
 
-#: seq/aconnect/aconnect.c:56
+#: seq/aconnect/aconnect.c:51
 #, c-format
 msgid "aconnect - ALSA sequencer connection manager\n"
 msgstr "aconnect - Správca spojení pre ALSA sekvencér\n"
 
-#: seq/aconnect/aconnect.c:57
+#: seq/aconnect/aconnect.c:52
 #, c-format
 msgid "Copyright (C) 1999-2000 Takashi Iwai\n"
 msgstr "Autorské práva © 1999-2000 Takashi Iwai\n"
 
-#: seq/aconnect/aconnect.c:58
+#: seq/aconnect/aconnect.c:53
 #, c-format
 msgid "Usage:\n"
 msgstr "Syntax:\n"
 
-#: seq/aconnect/aconnect.c:59
+#: seq/aconnect/aconnect.c:54
 #, c-format
 msgid " * Connection/disconnection between two ports\n"
 msgstr " * Vytvorenie/zrušenie spojenia dvoch prípojok (portov)\n"
 
-#: seq/aconnect/aconnect.c:60
+#: seq/aconnect/aconnect.c:55
 #, c-format
 msgid "   aconnect [-options] sender receiver\n"
 msgstr "   aconnect [-možnosti] odosielateľ prijímateľ\n"
 
-#: seq/aconnect/aconnect.c:61
+#: seq/aconnect/aconnect.c:56
 #, c-format
 msgid "     sender, receiver = client:port pair\n"
 msgstr "     odosielateľ, prijímateľ = pár klient:port\n"
 
-#: seq/aconnect/aconnect.c:62
+#: seq/aconnect/aconnect.c:57
 #, c-format
 msgid "     -d,--disconnect     disconnect\n"
 msgstr "     -d,--disconnect     zrušiť spojenie\n"
 
-#: seq/aconnect/aconnect.c:63
+#: seq/aconnect/aconnect.c:58
 #, c-format
 msgid "     -e,--exclusive      exclusive connection\n"
 msgstr "     -e,--exclusive      výhradné spojenie\n"
 
-#: seq/aconnect/aconnect.c:64
+#: seq/aconnect/aconnect.c:59
 #, c-format
 msgid "     -r,--real #         convert real-time-stamp on queue\n"
 msgstr "     -r,--real #         konvertovať príznak reálneho času zdroja\n"
 
-#: seq/aconnect/aconnect.c:65
+#: seq/aconnect/aconnect.c:60
 #, c-format
 msgid "     -t,--tick #         convert tick-time-stamp on queue\n"
 msgstr "     -t,--tick #         konvertovať príznak tiknutia času zdroja\n"
 
-#: seq/aconnect/aconnect.c:66
+#: seq/aconnect/aconnect.c:61
 #, c-format
 msgid " * List connected ports (no subscription action)\n"
 msgstr " * Zobraziť pripojené prípojky (porty), bez vytvárania spojení\n"
 
-#: seq/aconnect/aconnect.c:67
+#: seq/aconnect/aconnect.c:62
 #, c-format
 msgid "   aconnect -i|-o [-options]\n"
 msgstr "   aconnect -i|-o [-možnosti]\n"
 
-#: seq/aconnect/aconnect.c:68
+#: seq/aconnect/aconnect.c:63
 #, c-format
 msgid "     -i,--input          list input (readable) ports\n"
 msgstr ""
 "     -i,--input          zobraziť vstupné (čitateľné) prípojky (porty)\n"
 
-#: seq/aconnect/aconnect.c:69
+#: seq/aconnect/aconnect.c:64
 #, c-format
 msgid "     -o,--output         list output (writable) ports\n"
 msgstr ""
 "     -o,--output         zobraziť výstupné (zapisovateľné) prípojky (porty)\n"
 
-#: seq/aconnect/aconnect.c:71
+#: seq/aconnect/aconnect.c:65
 #, fuzzy, c-format
 #| msgid "     -i,--input          list input (readable) ports\n"
 msgid "     -a,--all            show inactive ports, too\n"
 msgstr ""
 "     -i,--input          zobraziť vstupné (čitateľné) prípojky (porty)\n"
 
-#: seq/aconnect/aconnect.c:73
+#: seq/aconnect/aconnect.c:66
 #, c-format
 msgid "     -l,--list           list current connections of each port\n"
 msgstr ""
 "     -l,--list           zobraziť aktuálne spojenia pri každej prípojke "
 "(porte)\n"
 
-#: seq/aconnect/aconnect.c:74
+#: seq/aconnect/aconnect.c:67
 #, c-format
 msgid " * Remove all exported connections\n"
 msgstr " * Odstrániť všetky exportované spojenia\n"
 
-#: seq/aconnect/aconnect.c:75
+#: seq/aconnect/aconnect.c:68
 #, c-format
 msgid "     -x, --removeall\n"
 msgstr "     -x,--removeall\n"
 
-#: seq/aconnect/aconnect.c:155
+#: seq/aconnect/aconnect.c:144
 msgid "Connecting To"
 msgstr "Pripájam k"
 
-#: seq/aconnect/aconnect.c:156
+#: seq/aconnect/aconnect.c:145
 msgid "Connected From"
 msgstr "Pripojené z"
 
-#: seq/aconnect/aconnect.c:203
+#: seq/aconnect/aconnect.c:188
 #, c-format
 msgid "client %d: '%s' [type=%s"
 msgstr "klient %d: '%s' [typ=%s"
 
-#: seq/aconnect/aconnect.c:207
+#: seq/aconnect/aconnect.c:192
 msgid "user"
 msgstr "Používateľ"
 
-#: seq/aconnect/aconnect.c:207
+#: seq/aconnect/aconnect.c:192
 msgid "kernel"
 msgstr "Jadro"
 
-#: seq/aconnect/aconnect.c:385
+#: seq/aconnect/aconnect.c:355
 #, c-format
 msgid "can't open sequencer\n"
 msgstr "Chyba pri otváraní sekvencéra\n"
 
-#: seq/aconnect/aconnect.c:413
+#: seq/aconnect/aconnect.c:383
 #, c-format
 msgid "can't get client id\n"
 msgstr "Chyba pri čítaní id klienta\n"
 
-#: seq/aconnect/aconnect.c:420
+#: seq/aconnect/aconnect.c:390
 #, c-format
 msgid "can't set client info\n"
 msgstr "Chyba pri nastavovaní informácií o klientovi\n"
 
-#: seq/aconnect/aconnect.c:427
+#: seq/aconnect/aconnect.c:397
 #, c-format
 msgid "invalid sender address %s\n"
 msgstr "Neplatná adresa odosielateľa %s\n"
 
-#: seq/aconnect/aconnect.c:432 seq/aseqnet/aseqnet.c:303
+#: seq/aconnect/aconnect.c:402 seq/aseqnet/aseqnet.c:303
 #, c-format
 msgid "invalid destination address %s\n"
 msgstr "Neplatná adresa cieľa %s\n"
 
-#: seq/aconnect/aconnect.c:446
+#: seq/aconnect/aconnect.c:416
 #, c-format
 msgid "No subscription is found\n"
 msgstr "Spojenie sa nenašlo\n"
 
-#: seq/aconnect/aconnect.c:451
+#: seq/aconnect/aconnect.c:421
 #, c-format
 msgid "Disconnection failed (%s)\n"
 msgstr "Chyba pri rušení spojenia (%s)\n"
 
-#: seq/aconnect/aconnect.c:457
+#: seq/aconnect/aconnect.c:427
 #, c-format
 msgid "Connection is already subscribed\n"
 msgstr "Spojenie je už zaregistrované\n"
 
-#: seq/aconnect/aconnect.c:462
+#: seq/aconnect/aconnect.c:432
 #, c-format
 msgid "Connection failed (%s)\n"
 msgstr "Chyba spojenia (%s)\n"

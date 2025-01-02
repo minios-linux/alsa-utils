@@ -275,6 +275,8 @@ am__relativize = \
 ACLOCAL = @ACLOCAL@
 ALSACTL_DAEMONSWITCH = @ALSACTL_DAEMONSWITCH@
 ALSACTL_PIDFILE_DIR = @ALSACTL_PIDFILE_DIR@
+ALSACTL_UDEV_ARGS = @ALSACTL_UDEV_ARGS@
+ALSACTL_UDEV_EXTRATEST = @ALSACTL_UDEV_EXTRATEST@
 ALSA_CFLAGS = @ALSA_CFLAGS@
 ALSA_LIBS = @ALSA_LIBS@
 ALSA_TOPOLOGY_LIBS = @ALSA_TOPOLOGY_LIBS@
@@ -468,10 +470,14 @@ udevrules_DATA = \
 @HAVE_SYSTEMD_TRUE@	alsa-restore.service
 
 edit = \
+	extratest=$$(echo ' $(ALSACTL_UDEV_EXTRATEST)' | sed -e 's/__/ /g' -e 's/^ $$//'); \
+	args=$$(echo ' $(ALSACTL_UDEV_ARGS)' | sed -e 's/__/ /g' -e 's/^ $$//'); \
 	$(SED) -r -e 's,@sbindir\@,$(sbindir),g' \
 		  -e 's,@mydatadir\@,$(mydatadir),g' \
 		  -e 's,@daemonswitch\@,$(ALSACTL_DAEMONSWITCH),g' \
 		  -e 's,@asoundrcfile\@,$(ASOUND_STATE_DIR)/asound.state,g' \
+		  -e "s;@extratest\@;$${extratest};g" \
+		  -e "s;@args\@;$${args};g" \
 							< $< > $@ || rm $@
 
 CLEANFILES = \
