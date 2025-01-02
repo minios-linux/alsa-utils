@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alsa-utils 1.0.23\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-10 09:22+0000\n"
+"POT-Creation-Date: 2024-11-12 09:47+0000\n"
 "PO-Revision-Date: 2020-07-26 12:01+0200\n"
 "Last-Translator: Porrumentzio <porrumentzio@riseup.net>\n"
 "Language-Team: Librezale <librezale@librezale.eus>\n"
@@ -923,17 +923,17 @@ msgstr "\rPAUSE komandoa ezikusi da (ez du hw sostengurik)\n"
 msgid "pause push error: %s"
 msgstr "pause push errorea: %s"
 
-#: aplay/aplay.c:1629
-#, c-format
-msgid "pause release error: %s"
-msgstr "pause release errorea: %s"
-
-#: aplay/aplay.c:1645
+#: aplay/aplay.c:1621
 #, c-format
 msgid ""
 "\r=== PAUSE ===                                                            "
 msgstr ""
 "\r=== PAUSE ===                                                            "
+
+#: aplay/aplay.c:1631
+#, c-format
+msgid "pause release error: %s"
+msgstr "pause release errorea: %s"
 
 #: aplay/aplay.c:1687
 #, c-format
@@ -1189,79 +1189,79 @@ msgstr "%d fitxategiak zehaztu behar dituzu"
 msgid "You need to specify %d files"
 msgstr "%d fitxategiak zehaztu behar dituzu"
 
-#: seq/aconnect/aconnect.c:56
+#: seq/aconnect/aconnect.c:51
 #, c-format
 msgid "aconnect - ALSA sequencer connection manager\n"
 msgstr "aconnect - ALSA konexio sekuentziadorearen kudeatzailea\n"
 
-#: seq/aconnect/aconnect.c:57
+#: seq/aconnect/aconnect.c:52
 #, c-format
 msgid "Copyright (C) 1999-2000 Takashi Iwai\n"
 msgstr "Copyright (C) 1999-2000 Takashi Iwai\n"
 
-#: seq/aconnect/aconnect.c:58
+#: seq/aconnect/aconnect.c:53
 #, c-format
 msgid "Usage:\n"
 msgstr "Erabilera:\n"
 
-#: seq/aconnect/aconnect.c:59
+#: seq/aconnect/aconnect.c:54
 #, c-format
 msgid " * Connection/disconnection between two ports\n"
 msgstr " * Bi ataken arteko konexio/deskonexioak\n"
 
-#: seq/aconnect/aconnect.c:60
+#: seq/aconnect/aconnect.c:55
 #, c-format
 msgid "   aconnect [-options] sender receiver\n"
 msgstr "   aconnect [-aukerak] bidaltzailea hartzailea\n"
 
-#: seq/aconnect/aconnect.c:61
+#: seq/aconnect/aconnect.c:56
 #, c-format
 msgid "     sender, receiver = client:port pair\n"
 msgstr "     bidaltzailea, hartzailea = bezeroa:ataka parea\n"
 
-#: seq/aconnect/aconnect.c:62
+#: seq/aconnect/aconnect.c:57
 #, c-format
 msgid "     -d,--disconnect     disconnect\n"
 msgstr "     -d,--disconnect     deskonektatu\n"
 
-#: seq/aconnect/aconnect.c:63
+#: seq/aconnect/aconnect.c:58
 #, c-format
 msgid "     -e,--exclusive      exclusive connection\n"
 msgstr "     -e,--exclusive      konexio esklusiboa\n"
 
-#: seq/aconnect/aconnect.c:64
+#: seq/aconnect/aconnect.c:59
 #, c-format
 msgid "     -r,--real #         convert real-time-stamp on queue\n"
 msgstr "     -r,--real #         sartu denbora-errealeko-zigilua ilaran\n"
 
-#: seq/aconnect/aconnect.c:65
+#: seq/aconnect/aconnect.c:60
 #, c-format
 msgid "     -t,--tick #         convert tick-time-stamp on queue\n"
 msgstr "     -t,--tick #         sartu denbora-marka-zigilua ilaran\n"
 
-#: seq/aconnect/aconnect.c:66
+#: seq/aconnect/aconnect.c:61
 #, c-format
 msgid " * List connected ports (no subscription action)\n"
 msgstr " * Zerrendatu konektatutako atakak (harpidetza-ekintzarik ez)\n"
 
-#: seq/aconnect/aconnect.c:67
+#: seq/aconnect/aconnect.c:62
 #, c-format
 msgid "   aconnect -i|-o [-options]\n"
 msgstr "   aconnect -i|-o [-aukerak]\n"
 
-#: seq/aconnect/aconnect.c:68
+#: seq/aconnect/aconnect.c:63
 #, c-format
 msgid "     -i,--input          list input (readable) ports\n"
 msgstr ""
 "     -i,--input          zerrendatu sarrera-atakak (irakurgarriak)\n"
 "\n"
 
-#: seq/aconnect/aconnect.c:69
+#: seq/aconnect/aconnect.c:64
 #, c-format
 msgid "     -o,--output         list output (writable) ports\n"
 msgstr "     -o,--output         zerrendatu irteera-atakak (idazgarriak)\n"
 
-#: seq/aconnect/aconnect.c:71
+#: seq/aconnect/aconnect.c:65
 #, fuzzy, c-format
 #| msgid "     -i,--input          list input (readable) ports\n"
 msgid "     -a,--all            show inactive ports, too\n"
@@ -1269,86 +1269,86 @@ msgstr ""
 "     -i,--input          zerrendatu sarrera-atakak (irakurgarriak)\n"
 "\n"
 
-#: seq/aconnect/aconnect.c:73
+#: seq/aconnect/aconnect.c:66
 #, c-format
 msgid "     -l,--list           list current connections of each port\n"
 msgstr ""
 "     -l,--list           zerrendatu ataka bakoitzak orain dituen loturak\n"
 
-#: seq/aconnect/aconnect.c:74
+#: seq/aconnect/aconnect.c:67
 #, c-format
 msgid " * Remove all exported connections\n"
 msgstr ""
 " * Ezabatu esportatutako konexio guztiak\n"
 "\n"
 
-#: seq/aconnect/aconnect.c:75
+#: seq/aconnect/aconnect.c:68
 #, c-format
 msgid "     -x, --removeall\n"
 msgstr "     -x, --removeall\n"
 
-#: seq/aconnect/aconnect.c:155
+#: seq/aconnect/aconnect.c:144
 msgid "Connecting To"
 msgstr "Hona konektatzen"
 
-#: seq/aconnect/aconnect.c:156
+#: seq/aconnect/aconnect.c:145
 msgid "Connected From"
 msgstr "Hemendik konektatuta"
 
-#: seq/aconnect/aconnect.c:203
+#: seq/aconnect/aconnect.c:188
 #, c-format
 msgid "client %d: '%s' [type=%s"
 msgstr "%d bezeroa: '%s' [mota=%s"
 
-#: seq/aconnect/aconnect.c:207
+#: seq/aconnect/aconnect.c:192
 msgid "user"
 msgstr "erabiltzailea"
 
-#: seq/aconnect/aconnect.c:207
+#: seq/aconnect/aconnect.c:192
 msgid "kernel"
 msgstr "kernela"
 
-#: seq/aconnect/aconnect.c:385
+#: seq/aconnect/aconnect.c:355
 #, c-format
 msgid "can't open sequencer\n"
 msgstr "ezin da ireki sekuentziadorea\n"
 
-#: seq/aconnect/aconnect.c:413
+#: seq/aconnect/aconnect.c:383
 #, c-format
 msgid "can't get client id\n"
 msgstr "ezin da lortu bezeroaren IDa\n"
 
-#: seq/aconnect/aconnect.c:420
+#: seq/aconnect/aconnect.c:390
 #, c-format
 msgid "can't set client info\n"
 msgstr "ezin da zehaztu bezeroaren informazioa\n"
 
-#: seq/aconnect/aconnect.c:427
+#: seq/aconnect/aconnect.c:397
 #, c-format
 msgid "invalid sender address %s\n"
 msgstr "%s bidaltzaile-helbide baliogabea\n"
 
-#: seq/aconnect/aconnect.c:432 seq/aseqnet/aseqnet.c:303
+#: seq/aconnect/aconnect.c:402 seq/aseqnet/aseqnet.c:303
 #, c-format
 msgid "invalid destination address %s\n"
 msgstr "%s hartzaile-helbide baliogabea\n"
 
-#: seq/aconnect/aconnect.c:446
+#: seq/aconnect/aconnect.c:416
 #, c-format
 msgid "No subscription is found\n"
 msgstr "Ez da harpidetzarik aurkitu\n"
 
-#: seq/aconnect/aconnect.c:451
+#: seq/aconnect/aconnect.c:421
 #, c-format
 msgid "Disconnection failed (%s)\n"
 msgstr "Deskonektatzeak huts egin du (%s)\n"
 
-#: seq/aconnect/aconnect.c:457
+#: seq/aconnect/aconnect.c:427
 #, c-format
 msgid "Connection is already subscribed\n"
 msgstr "Konexioa jada harpidetua dago\n"
 
-#: seq/aconnect/aconnect.c:462
+#: seq/aconnect/aconnect.c:432
 #, c-format
 msgid "Connection failed (%s)\n"
 msgstr "Konexioak huts egin du (%s)\n"

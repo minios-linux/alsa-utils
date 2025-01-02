@@ -190,6 +190,8 @@ am__relativize = \
 ACLOCAL = @ACLOCAL@
 ALSACTL_DAEMONSWITCH = @ALSACTL_DAEMONSWITCH@
 ALSACTL_PIDFILE_DIR = @ALSACTL_PIDFILE_DIR@
+ALSACTL_UDEV_ARGS = @ALSACTL_UDEV_ARGS@
+ALSACTL_UDEV_EXTRATEST = @ALSACTL_UDEV_EXTRATEST@
 ALSA_CFLAGS = @ALSA_CFLAGS@
 ALSA_LIBS = @ALSA_LIBS@
 ALSA_TOPOLOGY_LIBS = @ALSA_TOPOLOGY_LIBS@
@@ -357,7 +359,7 @@ top_builddir = @top_builddir@
 top_srcdir = @top_srcdir@
 udevrulesdir = @udevrulesdir@
 xmlto_available = @xmlto_available@
-SUBDIRS = aconnect aplaymidi aseqdump aseqnet aseqsend
+SUBDIRS = aconnect aplaymidi aplaymidi2 aseqdump aseqnet aseqsend
 all: all-recursive
 
 .SUFFIXES:
