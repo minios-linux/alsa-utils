@@ -5,28 +5,28 @@ Index: alsa-utils/alsactl/90-alsa-restore.rules.in
 ===================================================================
 --- alsa-utils.orig/alsactl/90-alsa-restore.rules.in
 +++ alsa-utils/alsactl/90-alsa-restore.rules.in
-@@ -2,7 +2,7 @@ ACTION=="add", SUBSYSTEM=="sound", KERNE
- GOTO="alsa_restore_end"
+@@ -22,7 +22,7 @@ IMPORT{program}="/usr/bin/cat /run/udev/
+ ENV{ALSA_CARD_HDA_ANALOG}!="", ENV{ALSA_CARD_NUMBER}="$env{ALSA_CARD_HDA_ANALOG}"
  
  LABEL="alsa_restore_go"
--TEST!="@daemonswitch@", RUN+="@sbindir@/alsactl -E HOME=@alsactlhome@ restore $devnode"
--TEST=="@daemonswitch@", RUN+="@sbindir@/alsactl -E HOME=@alsactlhome@ nrestore $devnode"
-+TEST!="@daemonswitch@", RUN+="@sbindir@/alsactl -E HOME=@alsactlhome@ -E XDG_RUNTIME_DIR=@alsactlruntime@ restore $devnode"
-+TEST=="@daemonswitch@", RUN+="@sbindir@/alsactl -E HOME=@alsactlhome@ -E XDG_RUNTIME_DIR=@alsactlruntime@ nrestore $devnode"
+-TEST!="@daemonswitch@", RUN+="@sbindir@/alsactl@args@ -E HOME=@alsactlhome@ restore $env{ALSA_CARD_NUMBER}"
+-TEST=="@daemonswitch@", RUN+="@sbindir@/alsactl@args@ -E HOME=@alsactlhome@ nrestore $env{ALSA_CARD_NUMBER}"
++TEST!="@daemonswitch@", RUN+="@sbindir@/alsactl@args@ -E HOME=@alsactlhome@ -E XDG_RUNTIME_DIR=@alsactlruntime@ restore $env{ALSA_CARD_NUMBER}"
++TEST=="@daemonswitch@", RUN+="@sbindir@/alsactl@args@ -E HOME=@alsactlhome@ -E XDG_RUNTIME_DIR=@alsactlruntime@ nrestore $env{ALSA_CARD_NUMBER}"
  
  LABEL="alsa_restore_end"
 Index: alsa-utils/alsactl/Makefile.am
 ===================================================================
 --- alsa-utils.orig/alsactl/Makefile.am
 +++ alsa-utils/alsactl/Makefile.am
-@@ -46,6 +46,7 @@ edit = \
+@@ -48,6 +48,7 @@ edit = \
  	$(SED) -r -e 's,@sbindir\@,$(sbindir),g' \
  		  -e 's,@mydatadir\@,$(mydatadir),g' \
  		  -e 's,@alsactlhome\@,$(ALSACTL_HOME_DIR),g' \
 +		  -e 's,@alsactlruntime\@,$(ALSACTL_RUNTIME_DIR),g' \
  		  -e 's,@daemonswitch\@,$(ALSACTL_DAEMONSWITCH),g' \
  		  -e 's,@asoundrcfile\@,$(ASOUND_STATE_DIR)/asound.state,g' \
- 							< $< > $@ || rm $@
+ 		  -e "s;@extratest\@;$${extratest};g" \
 Index: alsa-utils/alsactl/alsa-restore.service.in
 ===================================================================
 --- alsa-utils.orig/alsactl/alsa-restore.service.in
@@ -55,7 +55,7 @@ Index: alsa-utils/configure.ac
 ===================================================================
 --- alsa-utils.orig/configure.ac
 +++ alsa-utils/configure.ac
-@@ -451,6 +451,12 @@ AC_ARG_WITH([alsactl-pidfile-dir],
+@@ -440,6 +440,12 @@ AC_ARG_WITH([alsactl-pidfile-dir],
          [ALSACTL_PIDFILE_DIR="/var/run"])
  AC_SUBST(ALSACTL_PIDFILE_DIR)
  
