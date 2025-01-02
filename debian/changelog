@@ -1,6 +1,7 @@
 alsa-utils (1.2.13-1) UNRELEASED; urgency=medium
 
   * New upstream release.
+  * Bump Build-Depends on libasound2-dev to 1.2.13, as per configure.ac.
 
  -- Jordi Mallach <jordi@debian.org>  Thu, 02 Jan 2025 01:37:36 +0100
 
