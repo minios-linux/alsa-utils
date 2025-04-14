@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alsa-utils 1.0.23\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-12 09:47+0000\n"
+"POT-Creation-Date: 2025-04-14 10:57+0200\n"
 "PO-Revision-Date: 2020-07-08 16:05+0100\n"
 "Last-Translator: Olivier Humbert <trebmuh@tuxfamily.org>\n"
 "Language-Team: French <fr@li.org>\n"
@@ -1903,7 +1903,6 @@ msgid "Transfer failed: %s\n"
 msgstr "Échec du transfer : %s\n"
 
 #: speaker-test/speaker-test.c:1290
-#, c-format
 msgid "Time per period = %lf\n"
 msgstr "Temps par période = %lf\n"
 

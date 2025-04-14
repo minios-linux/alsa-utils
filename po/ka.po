@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alsa-utils 1.2.7\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-12 09:47+0000\n"
+"POT-Creation-Date: 2025-04-14 10:57+0200\n"
 "PO-Revision-Date: 2022-09-09 10:28+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -1872,6 +1872,5 @@ msgid "Transfer failed: %s\n"
 msgstr "გადატანის შეცდომა: %s\n"
 
 #: speaker-test/speaker-test.c:1290
-#, c-format
 msgid "Time per period = %lf\n"
 msgstr "დრო თითოეულ პერიოდში = %lf\n"
