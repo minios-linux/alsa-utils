@@ -9,7 +9,7 @@ Index: alsa-utils/alsactl/90-alsa-restore.rules.in
 ===================================================================
 --- alsa-utils.orig/alsactl/90-alsa-restore.rules.in
 +++ alsa-utils/alsactl/90-alsa-restore.rules.in
-@@ -22,7 +22,7 @@ IMPORT{program}="/usr/bin/cat /run/udev/
+@@ -24,7 +24,7 @@ IMPORT{program}="/usr/bin/cat /run/udev/
  ENV{ALSA_CARD_HDA_ANALOG}!="", ENV{ALSA_CARD_NUMBER}="$env{ALSA_CARD_HDA_ANALOG}"
  
  LABEL="alsa_restore_go"

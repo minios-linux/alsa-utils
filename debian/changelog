@@ -5,6 +5,7 @@ alsa-utils (1.2.14-1) UNRELEASED; urgency=medium
   * Update Standards-Version to 4.7.2.
   * Update patch alsa-info_manpage.patch: upstream has now moved
     the manpage to section 8, like us. Adapt rules for this.
+  * Refresh all other patches.
 
  -- Jordi Mallach <jordi@debian.org>  Mon, 14 Apr 2025 20:44:49 +0200
 
