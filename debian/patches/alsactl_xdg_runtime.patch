@@ -5,12 +5,14 @@ Index: alsa-utils/alsactl/90-alsa-restore.rules.in
 ===================================================================
 --- alsa-utils.orig/alsactl/90-alsa-restore.rules.in
 +++ alsa-utils/alsactl/90-alsa-restore.rules.in
-@@ -24,7 +24,7 @@ IMPORT{program}="/usr/bin/cat /run/udev/
+@@ -23,8 +23,8 @@ TEST!="/run/udev/alsa-hda-analog-card",
+ IMPORT{program}="/usr/bin/cat /run/udev/alsa-hda-analog-card"
  ENV{ALSA_CARD_HDA_ANALOG}!="", ENV{ALSA_CARD_NUMBER}="$env{ALSA_CARD_HDA_ANALOG}"
  
- LABEL="alsa_restore_go"
+-LABEL="alsa_restore_std"
 -TEST!="@daemonswitch@", RUN+="@sbindir@/alsactl@args@ -E HOME=@alsactlhome@ restore $env{ALSA_CARD_NUMBER}"
 -TEST=="@daemonswitch@", RUN+="@sbindir@/alsactl@args@ -E HOME=@alsactlhome@ nrestore $env{ALSA_CARD_NUMBER}"
++LABEL="alsa_restore_std"
 +TEST!="@daemonswitch@", RUN+="@sbindir@/alsactl@args@ -E HOME=@alsactlhome@ -E XDG_RUNTIME_DIR=@alsactlruntime@ restore $env{ALSA_CARD_NUMBER}"
 +TEST=="@daemonswitch@", RUN+="@sbindir@/alsactl@args@ -E HOME=@alsactlhome@ -E XDG_RUNTIME_DIR=@alsactlruntime@ nrestore $env{ALSA_CARD_NUMBER}"
  

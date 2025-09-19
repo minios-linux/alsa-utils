@@ -1,3 +1,9 @@
+alsa-utils (1.2.14-2) UNRELEASED; urgency=medium
+
+  * Fix non-updated label in last patch merge (closes: #1104719).
+
+ -- Jordi Mallach <jordi@debian.org>  Fri, 19 Sep 2025 12:15:59 +0200
+
 alsa-utils (1.2.14-1) unstable; urgency=medium
 
   * New upstream release.
