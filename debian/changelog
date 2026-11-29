@@ -1,3 +1,9 @@
+alsa-utils (1.2.14-2minios1) unstable; urgency=medium
+
+  * Rebuild on Trixie to retain its runtime dependencies on i386.
+
+ -- crims0n <crims0n@minios.dev>  Sun, 29 Nov 2026 19:08:42 +0300
+
 alsa-utils (1.2.14-2) unstable; urgency=medium
 
   * Fix non-updated label in last patch merge (closes: #1104719).
